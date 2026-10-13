@@ -1,0 +1,117 @@
+/*
+ * Source detection is restricted on purpose. Tailwind's automatic detection also
+ * scans `docs/`, whose plan page carries the Tasks 6-17 component code in fenced
+ * blocks — which silently generated ~97% of the utilities layer from
+ * documentation text and coupled the shipped CSS to the wording of that doc. An
+ * allowlist cannot re-break the way a denylist does when a new doc is added.
+ */
+@import 'tailwindcss' source(none);
+@source '../**/*.{ts,tsx}';
+@source '../../index.html';
+@import './fonts.css';
+@import './theme.css';
+
+/*
+ * The self-referential entries below look like a mistake but are not. Tailwind
+ * emits its theme variables into `@layer theme`, while theme.css declares its
+ * values in an unlayered `:root` — and unlayered declarations outrank layered
+ * ones at any specificity and any source order. So `--font-mono: var(--font-mono)`
+ * resolves against theme.css's real stack instead of cycling on itself.
+ */
+@theme inline {
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-sunken: var(--surface-sunken);
+
+  --color-border: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-mark: var(--accent-mark);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-cta-ink: var(--cta-ink);
+  --color-cta-ink-hover: var(--cta-ink-hover);
+
+  --color-status-available: var(--status-available);
+  --color-status-pending: var(--status-pending);
+  --color-status-research: var(--status-research);
+
+  /* Dark research surfaces for the homepage sections beneath the hero. */
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-850: var(--navy-850);
+  --color-navy-800: var(--navy-800);
+  --color-navy-border: var(--navy-border);
+  --color-navy-border-strong: var(--navy-border-strong);
+  --color-navy-ink: var(--navy-ink);
+  --color-navy-ink-2: var(--navy-ink-2);
+  --color-navy-ink-3: var(--navy-ink-3);
+  --color-navy-accent: var(--navy-accent);
+  --color-navy-accent-bright: var(--navy-accent-bright);
+  --color-navy-accent-deep: var(--navy-accent-deep);
+
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+  --font-deva: var(--font-deva);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+
+  --spacing-section: var(--section-padding);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--brand-bg-primary);
+    color: var(--brand-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-blue-bright);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /*
+   * The dark sections override the global focus ring with the brand blue: the
+   * light accent is unreadable on navy, and a focus indicator that fails to
+   * show is worse than none. Everything below the hero opts in via
+   * `data-theme="dark"` rather than this being a global change.
+   */
+  [data-theme='dark'] :focus-visible {
+    outline-color: var(--brand-blue-bright);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

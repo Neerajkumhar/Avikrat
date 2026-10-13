@@ -1,0 +1,65 @@
+import { Link } from 'react-router-dom'
+import { brand } from '../../data/brand'
+import { footerGroups } from '../../data/navigation'
+import { Logo } from '../../assets/logo/Logo'
+
+/**
+ * Footer.
+ *
+ * Rides the same navy ground as the section above it, lifted by one step and
+ * separated by a single hairline, so it reads as the close of the page rather
+ * than a second site. The logo is inverted: it sits on dark now.
+ */
+export function Footer() {
+  return (
+    <footer
+      data-theme="dark"
+      className="border-t border-white/[0.06] bg-navy-900 text-white"
+    >
+      <div className="mx-auto w-full max-w-[1280px] px-6 sm:px-8 lg:px-12">
+        <div className="grid gap-x-10 gap-y-12 py-14 lg:grid-cols-12 lg:py-16">
+          <div className="lg:col-span-4">
+            <Logo invert />
+            <p className="mt-5 max-w-xs text-sm leading-6 text-slate-400 text-pretty">
+              {brand.positioning}
+            </p>
+            <p className="mt-6 font-deva text-sm text-white/45">{brand.tagline}</p>
+          </div>
+
+          {footerGroups.map((group) => (
+            <nav
+              key={group.title}
+              aria-label={group.title}
+              className="lg:col-span-2"
+            >
+              <h2 className="font-display uppercase tracking-[0.24em] text-[10px] text-white/55">
+                {group.title}
+              </h2>
+              <ul className="mt-4 space-y-2.5">
+                {group.links.map((link) => (
+                  <li key={link.label}>
+                    <Link
+                      to={link.to}
+                      className="text-sm text-slate-400 transition-colors duration-150 hover:text-blue-300"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
+        </div>
+
+        <div className="flex flex-col gap-3 border-t border-white/10 py-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="font-mono text-[11px] tracking-[0.14em] text-white/40 uppercase">
+            © {new Date().getFullYear()} {brand.name} — Inference systems
+          </p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-white/40 uppercase">
+            Built in {brand.location}
+          </p>
+        </div>
+      </div>
+    </footer>
+  )
+}
