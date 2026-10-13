@@ -46,6 +46,8 @@ Vite prints the local development URL after the server starts.
 
 Build with `npm run build` and publish the contents of `dist/` to a static host. Configure the host to serve `index.html` for application routes so direct visits and refreshes on paths such as `/benchmarks` and `/research` load the client-side application.
 
+For Vercel, `vercel.json` selects the **Other** framework preset, runs the Vite build, publishes `dist/`, and rewrites client-side routes to `index.html`. Set the Vercel Root Directory to the repository root (the folder containing `package.json` and `vercel.json`).
+
 Configure the contact API separately; a static host alone does not provide the `/api/contact` endpoint.
 
 ## Project layout
