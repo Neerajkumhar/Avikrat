@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useNavigate } from 'react-router-dom'
-import { Search, X, ArrowRight, FileText, Cpu, BarChart2, BookOpen, Layers, Building2 } from 'lucide-react'
+import { Search, X, ArrowRight, FileText, Cpu, BarChart2, BookOpen, Layers, Building2, Users } from 'lucide-react'
 
 interface SearchModalProps {
   open: boolean
@@ -65,6 +65,13 @@ const SEARCH_DATA: SearchEntry[] = [
     category: 'Company',
     to: '/company',
     icon: Building2,
+  },
+  {
+    title: 'Interns',
+    description: 'Students interning with AVIKRAT as AI Model Developers',
+    category: 'Company',
+    to: '/interns',
+    icon: Users,
   },
   {
     title: 'Resources & Press',

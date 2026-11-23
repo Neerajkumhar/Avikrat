@@ -48,6 +48,7 @@ export const navItems: NavItem[] = [
     to: '/company',
     children: [
       { label: 'About AVIKRAT', to: '/company', description: 'Our mission, team, and foundational principles' },
+      { label: 'Interns', to: '/interns', description: 'Students interning with AVIKRAT as AI Model Developers' },
       { label: 'Resources & Press', to: '/resources', description: 'Documentation, media kit, and publications' },
       { label: 'Contact Us', to: '/contact', description: 'Direct channel to our engineering and founders' },
     ],
@@ -99,6 +100,7 @@ export const footerGroups: FooterGroup[] = [
     title: 'Company',
     links: [
       { label: 'About AVIKRAT', to: '/company' },
+      { label: 'Interns', to: '/interns' },
       { label: 'Contact', to: '/contact' },
     ],
   },
