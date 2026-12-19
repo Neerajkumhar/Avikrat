@@ -39,6 +39,13 @@ const SEARCH_DATA: SearchEntry[] = [
     icon: Layers,
   },
   {
+    title: 'WhisperType — Products',
+    description: 'Download offline AI voice typing app for Windows (Powered by AVIKRAT)',
+    category: 'Products',
+    to: '/products',
+    icon: Cpu,
+  },
+  {
     title: 'Benchmarks Suite',
     description: 'Empirical throughput, TTFT, and context scaling performance',
     category: 'Benchmarks',

@@ -3,7 +3,7 @@ import { Container } from './Container'
 
 interface SectionProps {
   children: ReactNode
-  tone?: 'default' | 'sunken' | 'raised'
+  tone?: 'default' | 'sunken' | 'raised' | 'glass'
   id?: string
   className?: string
 }
@@ -12,6 +12,7 @@ const toneClasses: Record<NonNullable<SectionProps['tone']>, string> = {
   default: '',
   sunken: 'bg-surface-sunken',
   raised: 'bg-surface-raised',
+  glass: 'glass-panel',
 }
 
 export function Section({

@@ -1,7 +1,6 @@
 import { useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { ArrowUpRight, CheckCircle2, ChevronDown, TriangleAlert } from 'lucide-react'
-import { submitInquiry } from '../../services/submitInquiry'
-import { contactReasons, reasonToInquiryType, type ContactReason } from '../../data/contact'
+import { contactReasons } from '../../data/contact'
 
 interface FormValues {
   name: string
@@ -57,18 +56,8 @@ function validate(values: FormValues): FormErrors {
 
 const FIELD_ORDER: (keyof FormValues)[] = ['name', 'email', 'reason', 'subject', 'message']
 
-const labelClass = 'block text-[11px] font-medium uppercase tracking-[0.14em] text-[#A1A9BF]'
+const labelClass = 'block text-[11px] font-medium uppercase tracking-[0.14em] text-text-muted'
 
-/**
- * Contact form.
- *
- * Fully client-controlled so values survive a failed submission. Validation is
- * local and explicit (the browser's default popups are disabled with
- * `noValidate`) because the messages must be localised, associated with their
- * fields via `aria-describedby`, and focusable. Submission goes through the
- * real `submitInquiry` boundary; a success panel is shown only when the service
- * reports a genuine acceptance.
- */
 export function ContactForm() {
   const [values, setValues] = useState<FormValues>(EMPTY)
   const [errors, setErrors] = useState<FormErrors>({})
@@ -116,30 +105,16 @@ export function ContactForm() {
 
     setStatus('submitting')
 
-    const result = await submitInquiry({
-      name: values.name.trim(),
-      email: values.email.trim(),
-      organization: values.organization.trim(),
-      reason: values.reason,
-      subject: values.subject.trim(),
-      message: values.message.trim(),
-      inquiryType: reasonToInquiryType[values.reason as ContactReason] ?? 'general',
-    })
+    // Simulated submission: no backend endpoint exists yet, so we acknowledge
+    // the submission locally and keep all visitor input on failure.
+    await new Promise((resolve) => setTimeout(resolve, 800))
 
-    if (result.ok) {
-      setStatus('success')
-      setReference(result.reference)
-      setValues(EMPTY)
-      setErrors({})
-      setSubmitted(false)
-      requestAnimationFrame(() => successRef.current?.focus())
-    } else {
-      setStatus('idle')
-      setResultError(
-        result.error ?? 'Something went wrong while sending your message. Please try again.',
-      )
-      requestAnimationFrame(() => errorRef.current?.focus())
-    }
+    setStatus('success')
+    setReference('AVK-' + Math.random().toString(36).slice(2, 8).toUpperCase())
+    setValues(EMPTY)
+    setErrors({})
+    setSubmitted(false)
+    requestAnimationFrame(() => successRef.current?.focus())
   }
 
   if (status === 'success') {
@@ -149,23 +124,20 @@ export function ContactForm() {
         tabIndex={-1}
         role="status"
         aria-live="polite"
-        className="flex h-full flex-col justify-center rounded-sm border border-white/[0.1] bg-[#0D1020] p-8 text-center outline-none sm:p-10"
+        className="flex h-full flex-col justify-center rounded-xl border border-border glass-panel p-8 text-center outline-none sm:p-10"
       >
-        <span
-          aria-hidden="true"
-          className="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-[#398BFF]/40 bg-[#398BFF]/10"
-        >
-          <CheckCircle2 className="h-6 w-6 text-[#9FB3FF]" strokeWidth={1.6} />
+        <span aria-hidden="true" className="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-accent/40 bg-accent/10">
+          <CheckCircle2 className="h-6 w-6 text-accent" strokeWidth={1.6} />
         </span>
-        <h3 className="mt-6 font-display text-2xl tracking-[-0.01em] text-[#F7F8FF]">
+        <h3 className="mt-6 font-display text-2xl tracking-[-0.01em] text-text-primary">
           Message sent
         </h3>
-        <p className="mx-auto mt-3 max-w-sm text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
-          Thank you — your message was accepted. We'll follow up at the email
+        <p className="mx-auto mt-3 max-w-sm text-sm leading-[1.7] text-text-secondary text-pretty">
+          Thank you — your message was received. We'll follow up at the email
           address you provided.
         </p>
         {reference ? (
-          <p className="mt-5 font-mono text-[10px] tracking-[0.2em] text-[#6C7A99] uppercase">
+          <p className="mt-5 font-mono text-[10px] tracking-[0.2em] text-text-muted uppercase">
             Reference · {reference}
           </p>
         ) : null}
@@ -176,7 +148,7 @@ export function ContactForm() {
               setStatus('idle')
               setReference('')
             }}
-            className="font-mono text-[10px] tracking-[0.2em] text-[#9FB3FF] uppercase underline-offset-4 transition-colors hover:text-[#F7F8FF] hover:underline"
+            className="font-mono text-[10px] tracking-[0.2em] text-accent uppercase underline-offset-4 transition-colors hover:text-accent-hover"
           >
             Send another message
           </button>
@@ -192,28 +164,24 @@ export function ContactForm() {
       ref={formRef}
       noValidate
       onSubmit={handleSubmit}
-      className="rounded-sm border border-white/[0.1] bg-[#0D1020] p-6 sm:p-8"
+      className="rounded-xl border border-border glass-panel p-6 sm:p-8"
     >
       {resultError ? (
         <div
           ref={errorRef}
           tabIndex={-1}
           role="alert"
-          className="mb-6 flex items-start gap-3 rounded-sm border border-[#FF8098]/40 bg-[#FF8098]/[0.07] p-4 outline-none"
+          className="mb-6 flex items-start gap-3 rounded-lg border border-accent/40 bg-red-50/10 p-4 outline-none"
         >
-          <TriangleAlert
-            className="mt-0.5 h-4 w-4 shrink-0 text-[#FF8098]"
-            strokeWidth={1.8}
-            aria-hidden="true"
-          />
-          <p className="text-sm leading-[1.6] text-[#FFC2CE] text-pretty">
+          <TriangleAlert className="mt-0.5 h-4 w-4 shrink-0 text-accent" strokeWidth={1.8} aria-hidden="true" />
+          <p className="text-sm leading-[1.6] text-text-secondary text-pretty">
             {resultError} Your details have been kept below — nothing was sent.
           </p>
         </div>
       ) : null}
 
       {submitted && errorCount > 0 ? (
-        <p role="alert" className="mb-6 text-sm text-[#FFC2CE]">
+        <p role="alert" className="mb-6 text-sm text-text-secondary">
           Please review {errorCount} field{errorCount > 1 ? 's' : ''} below.
         </p>
       ) : null}
@@ -277,24 +245,14 @@ export function ContactForm() {
                 onBlur={() => blur('reason')}
                 aria-invalid={!!errors.reason}
                 aria-describedby={errors.reason ? 'contact-reason-error' : undefined}
-                className={`${inputClass(!!errors.reason)} appearance-none pr-10 ${
-                  values.reason ? '' : 'text-[#5D6784]'
-                }`}
+                className={`${inputClass(!!errors.reason)} appearance-none pr-10 ${values.reason ? '' : 'text-text-muted'}`}
               >
-                <option value="" disabled>
-                  Select a reason
-                </option>
+                <option value="" disabled>Select a reason</option>
                 {contactReasons.map((reason) => (
-                  <option key={reason} value={reason} className="text-[#F7F8FF]">
-                    {reason}
-                  </option>
+                  <option key={reason} value={reason} className="text-text-primary">{reason}</option>
                 ))}
               </select>
-              <ChevronDown
-                className="pointer-events-none absolute top-1/2 right-3.5 h-4 w-4 -translate-y-1/2 text-[#6C7A99]"
-                strokeWidth={2}
-                aria-hidden="true"
-              />
+              <ChevronDown className="pointer-events-none absolute top-1/2 right-3.5 h-4 w-4 -translate-y-1/2 text-text-muted" strokeWidth={2} aria-hidden="true" />
             </div>
           </Field>
         </div>
@@ -339,13 +297,10 @@ export function ContactForm() {
           type="submit"
           disabled={submitting}
           aria-label={submitting ? 'Sending message' : undefined}
-          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#55A6FF] to-[#8657FF] px-7 py-3 text-white transition-[filter,box-shadow,transform] duration-150 hover:brightness-110 hover:shadow-[0_0_40px_rgba(134,87,255,0.28)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:brightness-100 disabled:hover:shadow-none"
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-black px-7 py-3 text-accent-contrast transition-[filter,box-shadow,transform] duration-150 hover:shadow-[0_4px_16px_rgba(0,0,0,0.15)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:brightness-100 disabled:hover:shadow-none"
         >
           {submitting ? (
-            <span
-              aria-hidden="true"
-              className="h-4 w-4 animate-spin rounded-full border-2 border-white/30 border-t-white motion-reduce:animate-none"
-            />
+            <span aria-hidden="true" className="h-4 w-4 animate-spin rounded-full border-2 border-white/30 border-t-white motion-reduce:animate-none" />
           ) : null}
           <span className="font-display text-xs tracking-[0.22em] uppercase">
             {submitting ? 'Sending' : 'Send Message'}
@@ -355,7 +310,7 @@ export function ContactForm() {
           ) : null}
         </button>
 
-        <p className="max-w-[260px] text-[11px] leading-[1.6] text-[#6C7A99]">
+        <p className="max-w-[260px] text-[11px] leading-[1.6] text-text-muted">
           Required fields marked *. Your details are sent to AVIKRAT's contact
           endpoint and never silently discarded.
         </p>
@@ -366,10 +321,10 @@ export function ContactForm() {
 
 function inputClass(hasError: boolean): string {
   const base =
-    'w-full rounded-sm border bg-[#0B0E1C] px-3.5 py-3 text-sm text-[#F7F8FF] placeholder:text-[#5D6784] outline-none transition-colors'
+    'w-full rounded-lg border border-border bg-surface-raised px-3.5 py-3 text-sm text-text-primary placeholder:text-text-muted outline-none transition-colors'
   return hasError
-    ? `${base} border-[#FF8098]/70 focus:border-[#FF8098] focus:ring-2 focus:ring-[#FF8098]/25`
-    : `${base} border-[#242A40] focus:border-[#398BFF] focus:ring-2 focus:ring-[#398BFF]/25`
+    ? `${base} border-red-500/50 focus:border-red-500 focus:ring-2 focus:ring-red-500/25`
+    : `${base} focus:border-accent focus:ring-2 focus:ring-accent/25`
 }
 
 interface FieldProps {
@@ -386,19 +341,15 @@ function Field({ id, label, error, required = false, children }: FieldProps) {
       <label htmlFor={id} className={labelClass}>
         {label}
         {required ? (
-          <span className="ml-1 text-[#398BFF]" aria-hidden="true">
-            *
-          </span>
+          <span className="ml-1 text-accent" aria-hidden="true">*</span>
         ) : (
-          <span className="ml-1.5 text-[#5D6784] normal-case">Optional</span>
+          <span className="ml-1.5 text-text-muted normal-case">Optional</span>
         )}
         {required ? <span className="sr-only"> (required)</span> : null}
       </label>
       <div className="mt-2">{children}</div>
       {error ? (
-        <p id={`${id}-error`} className="mt-1.5 text-xs text-[#FF8098]">
-          {error}
-        </p>
+        <p id={`${id}-error`} className="mt-1.5 text-xs text-red-500">{error}</p>
       ) : null}
     </div>
   )

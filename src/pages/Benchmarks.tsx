@@ -50,7 +50,6 @@ export default function Benchmarks() {
         lede="Explore the architecture, understand the evaluation framework, and follow AVIKRAT's progress toward more efficient inference."
         primary={{ to: '/technology', label: 'Explore the Technology' }}
         secondary={{ to: '/research', label: 'Explore the Research' }}
-        surface={{ base: '#070914', accent: '#398BFF' }}
         titleClassName="text-[clamp(1.6rem,6vw,2rem)]! sm:text-5xl! lg:text-[clamp(46px,5.5vw,62px)]!"
       />
     </div>

@@ -1,14 +1,6 @@
 import type { ReactNode } from 'react'
-import { SectionShell } from './SectionShell'
+import { Section } from '../layout/Section'
 
-/**
- * Four technical line glyphs.
- *
- * These are diagrams, not icons: each draws the shape of the pressure the
- * category describes — a state machine for agents, layered session context for
- * enterprise, a constrained package for edge, a compounding pulse for
- * real-time. They inherit `currentColor`, so the hover accent is one class.
- */
 const GLYPHS: Record<string, ReactNode> = {
   agents: (
     <>
@@ -54,89 +46,59 @@ const GLYPHS: Record<string, ReactNode> = {
 }
 
 const APPLICATIONS = [
-  {
-    index: '01',
-    glyph: 'agents',
-    title: 'AI Agents',
-    body: 'Multi-step agents accumulate observations and tool history, so per-step context cost compounds as a session runs.',
-  },
-  {
-    index: '02',
-    glyph: 'enterprise',
-    title: 'Enterprise AI',
-    body: 'Assistants and retrieval workloads that must hold context across an entire working session rather than one request.',
-  },
-  {
-    index: '03',
-    glyph: 'edge',
-    title: 'Edge AI',
-    body: 'Constrained and local deployments where memory headroom, not raw compute, is the binding limit.',
-  },
-  {
-    index: '04',
-    glyph: 'realtime',
-    title: 'Real-Time AI',
-    body: 'Interactive systems where per-token latency compounds against the length of the session so far.',
-  },
+  { index: '01', glyph: 'agents', title: 'AI Agents', body: 'Multi-step agents accumulate observations and tool history, so per-step context cost compounds as a session runs.' },
+  { index: '02', glyph: 'enterprise', title: 'Enterprise AI', body: 'Assistants and retrieval workloads that must hold context across an entire working session rather than one request.' },
+  { index: '03', glyph: 'edge', title: 'Edge AI', body: 'Constrained and local deployments where memory headroom, not raw compute, is the binding limit.' },
+  { index: '04', glyph: 'realtime', title: 'Real-Time AI', body: 'Interactive systems where per-token latency compounds against the length of the session so far.' },
 ] as const
 
-/**
- * Section 7 — where persistent-state inference may matter.
- *
- * A four-part technical grid split by hairlines rather than cards. The copy
- * describes operating conditions the research targets; it does not claim
- * validated suitability in any of them.
- */
 export function ApplicationsSection() {
   return (
-    <SectionShell
-      id="applications"
-      index="06"
-      label="Applications"
-      title="Built for AI systems that don't stop."
-      lede="The operating conditions AVIKRAT's research targets — workloads where carrying context efficiently changes what is practical. These are areas of focus, not validated deployments."
-      glow="right"
-    >
-      <div className="grid grid-cols-1 border-t border-l border-white/10 sm:grid-cols-2">
-        {APPLICATIONS.map((app) => (
-          <article
-            key={app.index}
-            className="group border-r border-b border-white/10 p-6 transition-colors duration-200 hover:bg-white/[0.02] sm:p-8"
-          >
-            <div className="flex items-start justify-between gap-6">
-              <span className="font-mono text-[11px] tracking-[0.2em] text-white/40 tabular-nums">
-                {app.index}
-              </span>
+    <Section tone="glass" id="applications" className="pt-20 pb-32">
+      <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
+        <div className="mb-6 flex items-center gap-3">
+          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
+          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+            06 — Applications
+          </p>
+        </div>
+        <h2 className="font-display text-balance font-normal leading-[1.08] tracking-[-0.02em] text-text-primary text-[clamp(1.75rem,6vw,2.125rem)] sm:text-[clamp(2.125rem,4vw,2.375rem)] lg:text-[clamp(2.25rem,3.3vw,2.625rem)]">
+          Built for AI systems that don't stop.
+        </h2>
+        <p className="mt-5 max-w-[560px] text-sm leading-[1.65] text-text-secondary sm:text-[15px]">
+          The operating conditions AVIKRAT's research targets — workloads where carrying context efficiently changes what is practical.
+          These are areas of focus, not validated deployments.
+        </p>
 
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 48 48"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.25"
-                strokeLinejoin="round"
-                strokeLinecap="round"
-                className="h-11 w-11 shrink-0 text-white/30 transition-colors duration-200 group-hover:text-blue-400"
-              >
-                {GLYPHS[app.glyph]}
-              </svg>
-            </div>
-
-            <h3 className="mt-10 font-display text-xl font-normal leading-[1.05] tracking-[-0.02em] text-white sm:text-2xl lg:text-[clamp(24px,2.8vw,36px)]">
-              {app.title}
-            </h3>
-
-            <p className="mt-4 max-w-md text-sm leading-6 text-slate-400 text-pretty">
-              {app.body}
-            </p>
-
-            <span
-              aria-hidden="true"
-              className="mt-6 block h-px w-10 bg-white/15 transition-all duration-200 group-hover:w-16 group-hover:bg-blue-500"
-            />
-          </article>
-        ))}
+        <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {APPLICATIONS.map((app) => (
+            <article key={app.index} className="glass-panel p-8">
+              <div className="flex items-start justify-between gap-6">
+                <span className="font-mono text-[11px] tracking-[0.2em] text-text-muted tabular-nums">
+                  {app.index}
+                </span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 48 48"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.25"
+                  strokeLinejoin="round"
+                  strokeLinecap="round"
+                  className="h-11 w-11 shrink-0 text-text-muted transition-colors duration-200 hover:text-accent"
+                >
+                  {GLYPHS[app.glyph]}
+                </svg>
+              </div>
+              <h3 className="mt-10 font-display text-xl font-normal leading-[1.05] tracking-[-0.02em] text-text-primary sm:text-2xl lg:text-[clamp(24px,2.8vw,36px)]">
+                {app.title}
+              </h3>
+              <p className="mt-4 max-w-md text-sm leading-6 text-text-secondary text-pretty">{app.body}</p>
+              <span className="mt-6 block h-px w-10 bg-border transition-all duration-200 hover:w-16 hover:bg-accent" />
+            </article>
+          ))}
+        </div>
       </div>
-    </SectionShell>
+    </Section>
   )
 }

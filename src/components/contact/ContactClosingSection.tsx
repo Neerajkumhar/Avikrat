@@ -1,83 +1,38 @@
-import { useRef } from 'react'
-import { useReveal } from '../../hooks/useReveal'
-import { Button } from '../buttons/Button'
-import { CONTACT_SURFACE, scrollToId } from './contactSurface'
+import { Section } from '../layout/Section'
 
-/**
- * Closing call-to-action.
- *
- * Visually twins the Technology-family close (one violet radial illuminant,
- * centred Isometra headline, mono eyebrow), but its single action scrolls back
- * to the form rather than routing — the reader is already on /contact.
- */
 export function ContactClosingSection() {
-  const revealRef = useRef<HTMLDivElement>(null)
-  const reveal = useReveal(revealRef)
-
   return (
-    <section
-      data-theme="dark"
-      className="relative isolate scroll-mt-20 overflow-hidden border-t border-white/[0.06] text-white"
-      style={{ backgroundColor: CONTACT_SURFACE.base }}
-    >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${CONTACT_SURFACE.accent}0D 1px, transparent 1px), linear-gradient(to bottom, ${CONTACT_SURFACE.accent}0D 1px, transparent 1px)`,
-        }}
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(134,87,255,0.16),rgba(134,87,255,0.05)_52%,transparent_68%)]"
-      />
-
-      <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-24 sm:px-8 sm:py-28 lg:px-12 lg:py-32">
-        <div ref={revealRef} className={`mx-auto max-w-3xl text-center ${reveal}`}>
+    <Section tone="glass" className="pt-24 pb-32">
+      <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
+        <div className="mx-auto max-w-3xl text-center">
           <div className="mb-7 flex items-center justify-center gap-3">
-            <span
-              aria-hidden="true"
-              className="h-px w-10"
-              style={{ backgroundColor: `${CONTACT_SURFACE.accent}80` }}
-            />
-            <p className="font-mono text-[10px] tracking-[0.28em] text-[#9BB1FF] uppercase">
-              04 — Next steps
-            </p>
-            <span
-              aria-hidden="true"
-              className="h-px w-10"
-              style={{ backgroundColor: `${CONTACT_SURFACE.accent}80` }}
-            />
+            <span className="h-px w-10 bg-accent/40" aria-hidden="true" />
+            <p className="font-mono text-[10px] tracking-[0.28em] text-accent uppercase">04 — Next steps</p>
+            <span className="h-px w-10 bg-accent/40" aria-hidden="true" />
           </div>
 
-          <h2 className="font-display text-3xl leading-[1.06] font-normal tracking-[-0.02em] text-balance sm:text-4xl lg:text-[clamp(40px,3.6vw,52px)]">
+          <h2 className="font-display text-3xl leading-[1.06] font-normal tracking-[-0.02em] text-text-primary text-balance sm:text-4xl lg:text-[clamp(40px,3.6vw,52px)]">
             Good systems begin with better questions.
           </h2>
 
-          <p className="mx-auto mt-7 max-w-xl text-sm leading-[1.7] text-[#A1A9BF] text-pretty sm:text-[15px]">
-            If you have read this far and still have a question, that is usually the
-            one worth asking. A precise problem makes a better conversation.
+          <p className="mx-auto mt-7 max-w-xl text-sm leading-[1.7] text-text-secondary text-pretty sm:text-[15px]">
+            If you have read this far and still have a question, that is usually
+            the one worth asking. A precise problem makes a better conversation.
           </p>
 
           <div className="mt-11 flex items-center justify-center">
-            <Button variant="brand" size="lg" onClick={() => scrollToId('contact')}>
-              <span className="font-display text-xs tracking-[0.22em] uppercase">Get in Touch</span>
-            </Button>
+            <a href="mailto:research@avikrat.ai" className="btn-solid px-8 py-3.5 text-sm font-medium text-accent-contrast">
+              Get in Touch →
+            </a>
           </div>
 
-          <div aria-hidden="true" className="mx-auto mt-16 flex max-w-xs items-center gap-3">
-            <span className="h-px flex-1 bg-white/10" />
-            <span
-              className="h-[5px] w-[5px] rotate-45"
-              style={{
-                backgroundColor: CONTACT_SURFACE.accent,
-                boxShadow: `0 0 10px ${CONTACT_SURFACE.accent}B3`,
-              }}
-            />
-            <span className="h-px flex-1 bg-white/10" />
+          <div className="mx-auto mt-16 flex max-w-xs items-center gap-3">
+            <span className="h-px flex-1 bg-border" />
+            <span className="h-[5px] w-[5px] rounded-full bg-accent" />
+            <span className="h-px flex-1 bg-border" />
           </div>
         </div>
       </div>
-    </section>
+    </Section>
   )
 }

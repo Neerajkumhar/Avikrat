@@ -8,15 +8,6 @@ import { ValidationSection } from '../components/technology/ValidationSection'
 import { DemonstrationSection } from '../components/technology/DemonstrationSection'
 import { TechCtaSection } from '../components/technology/TechCtaSection'
 
-/**
- * The Technology page — one continuous argument, from the thesis to the
- * evidence bench:
- *
- * thesis → core idea → architecture → what changes → evidence → demonstration →
- * next steps. Every section carries the "midnight laboratory" vocabulary: hair-
- * line grids, mono readouts, Isometra display type, and a single blue→violet
- * gradient reserved for the ideas that must glow.
- */
 export default function Technology() {
   useSeo({
     title: `Technology — ${brand.name}`,
@@ -26,7 +17,7 @@ export default function Technology() {
   })
 
   return (
-    <div className="flex w-full flex-col bg-[#050711] text-white">
+    <div className="flex w-full flex-col bg-surface text-text-primary">
       <TechnologyHero />
       <CoreIdeaSection />
       <ArchitectureSection />

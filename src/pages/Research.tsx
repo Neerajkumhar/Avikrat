@@ -54,7 +54,6 @@ export default function Research() {
         lede="Explore the technology, examine the evaluation framework, and follow AVIKRAT's progress toward more efficient inference."
         primary={{ to: '/technology', label: 'Explore Technology' }}
         secondary={{ to: '/benchmarks', label: 'View Benchmarks' }}
-        surface={{ base: RESEARCH_SURFACE.base, accent: RESEARCH_SURFACE.accent }}
         titleClassName="text-[clamp(1.3rem,5.6vw,1.6rem)]! sm:text-4xl! lg:text-[clamp(38px,3.2vw,46px)]!"
       />
     </div>

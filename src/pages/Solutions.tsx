@@ -49,7 +49,6 @@ export default function Solutions() {
         lede="Explore the technology behind AVIKRAT's approach, examine the evaluation framework, or read the research direction behind the work."
         primary={{ to: '/technology', label: 'Explore the Technology' }}
         secondary={{ to: '/research', label: 'Read the Research' }}
-        surface={{ base: SOLUTIONS_SURFACE.base, accent: SOLUTIONS_SURFACE.accent }}
         titleClassName="text-[clamp(1.3rem,5.6vw,1.6rem)]! sm:text-4xl! lg:text-[clamp(38px,3.2vw,46px)]!"
       />
     </div>

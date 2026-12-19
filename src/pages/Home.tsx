@@ -12,12 +12,6 @@ import { RoadAheadSection } from '../components/home/RoadAheadSection'
 import { CompanySection } from '../components/home/CompanySection'
 import { FinalCtaSection } from '../components/home/FinalCtaSection'
 
-/**
- * The homepage is one continuous argument, and the order is fixed:
- * problem → insight → technology → deployment → benchmarks → applications →
- * research → expansion → company → CTA. Each section hands off to the next,
- * which is why they are composed here rather than routed.
- */
 export default function Home() {
   useSeo({
     title: brand.name,
@@ -26,7 +20,7 @@ export default function Home() {
   })
 
   return (
-    <div className="flex w-full flex-col">
+    <div className="flex w-full flex-col bg-surface text-text-primary">
       <HeroSection />
       <ProblemSection />
       <InsightSection />

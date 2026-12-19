@@ -51,7 +51,6 @@ export default function Resources() {
         lede="Start with how the inference architecture works, or reach the team directly to evaluate it, collaborate, or ask a question."
         primary={{ to: '/technology', label: 'Explore Technology' }}
         secondary={{ to: '/contact', label: 'Contact AVIKRAT' }}
-        surface={{ base: RESOURCES_SURFACE.base, accent: RESOURCES_SURFACE.accent }}
         titleClassName="text-3xl sm:text-5xl lg:text-[clamp(40px,4.6vw,60px)]"
       />
     </div>

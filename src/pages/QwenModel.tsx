@@ -52,7 +52,6 @@ export default function QwenModel() {
         lede="Follow AVIKRAT's work toward more efficient inference for long-running AI systems."
         primary={{ to: '/technology', label: 'Explore the Architecture' }}
         secondary={{ to: '/benchmarks', label: 'View Evaluation Framework' }}
-        surface={{ base: QWEN_SURFACE.base, accent: QWEN_SURFACE.accent }}
         titleClassName="text-[clamp(1.25rem,5.4vw,1.5rem)]! sm:text-4xl! lg:text-[clamp(42px,4vw,52px)]!"
       />
     </div>

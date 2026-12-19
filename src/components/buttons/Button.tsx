@@ -26,20 +26,14 @@ const base =
   'inline-flex items-center justify-center gap-2 rounded-full font-medium transition-all duration-150 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50'
 
 const variants: Record<Variant, string> = {
-  // Solid black, matching the lead CTA. Kept for the light pages.
-  primary: 'bg-cta-ink text-white hover:bg-cta-ink-hover',
+  primary: 'btn-solid',
   secondary:
-    'border border-neutral-300 bg-white text-neutral-900 hover:border-neutral-900 hover:bg-neutral-50',
-  // White on #d32027 measures 5.24:1. Not on #e63946, which is only 4.17 —
-  // that red is reserved for non-text marks.
-  accent: 'bg-accent text-accent-contrast hover:bg-accent-hover',
+    'border border-border-strong bg-white text-text-primary hover:bg-surface-sunken hover:border-text-primary',
+  accent: 'btn-accent',
   ghost: 'text-text-secondary hover:bg-surface-sunken hover:text-text-primary',
-  // Dark-section pair, matched to the hero's own buttons so the closing CTA
-  // and the opening one are literally the same control.
-  brand:
-    'bg-gradient-to-r from-[#55A6FF] to-[#8657FF] text-white hover:shadow-[0_0_40px_rgba(134,87,255,0.28)]',
-  outline:
-    'border border-white/20 bg-white/[0.02] text-white/80 hover:border-[#55A6FF]/60 hover:bg-white/[0.05] hover:text-white',
+  glass: 'btn-glass text-text-primary hover:bg-black/5',
+  brand: 'btn-accent',
+  outline: 'border border-border bg-transparent text-text-secondary hover:bg-surface-sunken hover:text-text-primary',
 }
 
 const sizes: Record<Size, string> = {
