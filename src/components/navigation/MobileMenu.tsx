@@ -76,10 +76,10 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
   }
 
   return createPortal(
-    <div className="fixed inset-0 z-50 xl:hidden" data-theme="dark">
+    <div className="fixed inset-0 z-50 xl:hidden">
       {/* Backdrop */}
       <div
-        className="absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity"
+        className="absolute inset-0 bg-black/50 backdrop-blur-sm transition-opacity"
         onClick={onClose}
         aria-hidden="true"
       />
@@ -91,24 +91,24 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
         role="dialog"
         aria-modal="true"
         aria-label="Site navigation"
-        className="absolute inset-x-0 top-0 max-h-[90vh] overflow-y-auto border-b border-white/10 bg-navy-950 p-5 shadow-2xl shadow-black/50 transition-transform"
+        className="absolute inset-x-0 top-0 max-h-[90vh] overflow-y-auto border-b border-black/10 bg-white/[0.92] p-5 shadow-[0_20px_40px_rgba(0,0,0,0.12)] backdrop-blur-xl transition-transform"
       >
         <div className="flex items-center justify-between">
           <Link to="/" onClick={onClose} aria-label="AVIKRAT home">
-            <Logo invert />
+            <Logo imgClassName="h-7 sm:h-8" />
           </Link>
           <button
             ref={closeButtonRef}
             type="button"
             onClick={onClose}
             aria-label="Close navigation menu"
-            className="-mr-2 flex h-10 w-10 items-center justify-center rounded-lg text-white/70 hover:bg-white/10 hover:text-white transition-colors"
+            className="-mr-2 flex h-10 w-10 items-center justify-center rounded-lg text-text-primary/70 hover:bg-black/5 hover:text-text-primary transition-colors"
           >
             <X size={20} aria-hidden="true" />
           </button>
         </div>
 
-        <p className="mt-1 font-mono text-xs text-white/45">{brand.tagline}</p>
+        <p className="mt-1 font-mono text-xs text-text-muted">{brand.tagline}</p>
 
         {/* Quick Search Button */}
         {onOpenSearch && (
@@ -118,11 +118,11 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
               onClose()
               onOpenSearch()
             }}
-            className="mt-5 flex w-full items-center gap-2.5 rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white/50 hover:bg-white/[0.07] transition-colors"
+            className="mt-5 flex w-full items-center gap-2.5 rounded-xl border border-black/10 bg-white/[0.6] px-3.5 py-2.5 text-sm text-text-primary hover:bg-black/5 transition-colors"
           >
-            <Search className="h-4 w-4 text-white/40" />
+            <Search className="h-4 w-4 text-text-secondary" />
             <span>Search AVIKRAT...</span>
-            <kbd className="ml-auto text-[11px] font-mono text-white/40 bg-white/5 px-1.5 py-0.5 rounded border border-white/10">
+            <kbd className="ml-auto text-[11px] font-mono text-text-muted bg-black/5 px-1.5 py-0.5 rounded border border-black/10">
               ⌘K
             </kbd>
           </button>
@@ -130,7 +130,7 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
 
         {/* Nav Items */}
         <nav aria-label="Mobile" className="mt-5">
-          <ul className="divide-y divide-white/10">
+          <ul className="divide-y divide-black/10">
             {navItems.map((item) => {
               const hasChildren = item.children && item.children.length > 0
               const isExpanded = expandedSection === item.label
@@ -141,7 +141,7 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
                     <Link
                       to={item.to}
                       onClick={onClose}
-                      className="flex-1 py-2 text-base font-medium text-white/90 hover:text-white"
+                      className="flex-1 py-2 text-base font-medium text-text-primary/90 hover:text-text-primary"
                     >
                       {item.label}
                     </Link>
@@ -151,7 +151,7 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
                         onClick={() => toggleSection(item.label)}
                         aria-expanded={isExpanded}
                         aria-label={`Toggle ${item.label} submenu`}
-                        className="p-2 text-white/50 hover:text-white"
+                        className="p-2 text-text-primary/50 hover:text-text-primary"
                       >
                         <ChevronDown
                           className={`h-4 w-4 transition-transform duration-200 ${
@@ -164,17 +164,17 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
 
                   {/* Submenu */}
                   {hasChildren && isExpanded && (
-                    <ul className="mb-2 ml-3 space-y-1 border-l border-white/10 pl-3">
+                    <ul className="mb-2 ml-3 space-y-1 border-l border-black/10 pl-3">
                       {item.children?.map((sub) => (
                         <li key={sub.label + sub.to}>
                           <Link
                             to={sub.to}
                             onClick={onClose}
-                            className="block py-1.5 text-sm text-slate-300 hover:text-white"
+                            className="block py-1.5 text-sm text-text-secondary hover:text-text-primary"
                           >
                             <span className="font-medium">{sub.label}</span>
                             {sub.description && (
-                              <span className="block text-xs text-slate-400 mt-0.5">
+                              <span className="block text-xs text-text-muted mt-0.5">
                                 {sub.description}
                               </span>
                             )}
@@ -190,11 +190,11 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
         </nav>
 
         {/* Try AVIKRAT Button with Wave Motif */}
-        <div className="mt-6 pt-4 border-t border-white/10">
+        <div className="mt-6 pt-4 border-t border-black/10">
           <Link
             to={primaryCta.to}
             onClick={onClose}
-            className="relative group overflow-hidden flex w-full items-center justify-center rounded-xl bg-gradient-to-r from-[#55A6FF] to-[#8657FF] py-3.5 text-sm font-medium text-white shadow-lg shadow-black/30 active:scale-[0.99] transition-all hover:brightness-110"
+            className="relative group overflow-hidden flex w-full items-center justify-center rounded-lg bg-text-primary px-5 py-3.5 text-sm font-medium text-text-inverse shadow-lg shadow-black/25 active:scale-[0.99] transition-all hover:bg-black hover:shadow-[0_4px_16px_rgba(0,0,0,0.35)]"
           >
             <span className="relative z-10 flex items-center gap-2 font-medium">
               <span className="font-display uppercase tracking-[0.18em] text-xs">{primaryCta.label}</span>

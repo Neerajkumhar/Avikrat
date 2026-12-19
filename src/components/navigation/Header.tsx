@@ -9,28 +9,34 @@ import { SearchModal } from './SearchModal'
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
 
   const handleCloseMenu = useCallback(() => setMenuOpen(false), [])
   const handleCloseSearch = useCallback(() => setSearchOpen(false), [])
   const handleOpenSearch = useCallback(() => setSearchOpen(true), [])
 
+  /*
+   * Glass navigation bar. When the page sits at the top the bar is a light,
+   * translucent sheet over whatever is behind it; once the user scrolls it
+   * turns more opaque so the content passing underneath stays legible — the
+   * same behaviour Apple uses across its own navigation bars.
+   */
   useEffect(() => {
-    function handleKeyDown(event: KeyboardEvent) {
-      if ((event.metaKey || event.ctrlKey) && event.key === 'k') {
-        event.preventDefault()
-        setSearchOpen((prev) => !prev)
-      }
-    }
-    window.addEventListener('keydown', handleKeyDown)
-    return () => window.removeEventListener('keydown', handleKeyDown)
+    const onScroll = () => setScrolled(window.scrollY > 8)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
   }, [])
+
+  const headerClassName = `sticky top-0 z-40 w-full border-b ${
+    scrolled
+      ? 'border-black/10 bg-white/[0.92] shadow-[0_4px_16px_rgba(0,0,0,0.08)] backdrop-blur-[20px]'
+      : 'border-border-glass bg-glass-bg backdrop-blur-xl'
+  }`
 
   return (
     <>
-      <header
-        data-theme="dark"
-        className="sticky top-0 z-40 w-full border-b border-[#22283B] bg-[#050711]/90 backdrop-blur-xl"
-      >
+      <header className={headerClassName}>
         {/*
          * Three intentional regions on one row: logo (start), primary nav
          * (centred track), actions (end). A grid rather than a single flex row
@@ -44,7 +50,7 @@ export function Header() {
             aria-label="AVIKRAT home"
             className="flex shrink-0 items-center justify-self-start transition-opacity duration-150 hover:opacity-90"
           >
-            <Logo invert imgClassName="h-7 sm:h-8 md:h-9" />
+            <Logo imgClassName="h-6 sm:h-7 md:h-8" />
           </Link>
 
           {/* Center: primary navigation (desktop) */}
@@ -60,13 +66,15 @@ export function Header() {
                     to={item.to}
                     className={({ isActive }) =>
                       `inline-flex items-center gap-1.5 text-[13px] font-medium uppercase tracking-[0.08em] transition-colors duration-150 ${
-                        isActive ? 'text-white' : 'text-white/75 hover:text-white'
+                        isActive
+                          ? 'text-text-primary'
+                          : 'text-text-primary/80 hover:text-text-primary'
                       }`
                     }
                   >
                     <span>{item.label}</span>
                     <ChevronDown
-                      className="h-3.5 w-3.5 shrink-0 text-white/45 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
+                      className="h-3.5 w-3.5 shrink-0 text-text-primary/40 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
                       strokeWidth={2}
                       aria-hidden="true"
                     />
@@ -78,18 +86,18 @@ export function Header() {
                         alignRight ? 'right-0' : 'left-1/2 -translate-x-1/2'
                       }`}
                     >
-                      <div className="overflow-hidden rounded-xl border border-white/10 bg-navy-900 p-2 shadow-xl shadow-black/50">
+                      <div className="overflow-hidden rounded-[20px] border border-black/10 bg-white/[0.88] p-2 shadow-[0_8px_32px_rgba(0,0,0,0.06)]">
                         {item.children.map((subItem) => (
                           <Link
                             key={subItem.label + subItem.to}
                             to={subItem.to}
-                            className="group/sub flex flex-col rounded-lg px-3 py-2 text-left transition-colors hover:bg-white/[0.05]"
+                            className="group/sub flex flex-col rounded-lg px-3 py-2 text-left transition-colors hover:bg-black/5"
                           >
-                            <span className="text-sm font-medium text-white group-hover/sub:text-blue-200">
+                            <span className="text-sm font-medium text-text-primary group-hover/sub:text-accent">
                               {subItem.label}
                             </span>
                             {subItem.description && (
-                              <span className="mt-0.5 line-clamp-1 text-xs text-slate-400">
+                              <span className="mt-0.5 line-clamp-1 text-xs text-text-secondary">
                                 {subItem.description}
                               </span>
                             )}
@@ -107,13 +115,13 @@ export function Header() {
           <div className="flex items-center justify-self-end gap-2">
             {/* Desktop actions */}
             <div className="hidden items-center gap-3 xl:flex xl:gap-4">
-              <div className="h-6 w-px bg-white/15" aria-hidden="true" />
+              <div className="h-6 w-px bg-black/10" aria-hidden="true" />
 
               <button
                 type="button"
                 onClick={handleOpenSearch}
                 aria-label="Search AVIKRAT"
-                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-white"
+                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-text-primary/80 transition-colors hover:bg-black/5 hover:text-text-primary"
               >
                 <Search className="h-[18px] w-[18px]" strokeWidth={1.8} aria-hidden="true" />
               </button>
@@ -121,7 +129,7 @@ export function Header() {
               {/* Try AVIKRAT Button with Wave Graphic */}
               <Link
                 to={primaryCta.to}
-                className="group relative inline-flex h-12 shrink-0 items-center justify-center gap-2 overflow-hidden whitespace-nowrap rounded-lg bg-gradient-to-r from-[#55A6FF] to-[#8657FF] pr-5 pl-5 text-white transition-[filter,box-shadow,transform] duration-150 hover:brightness-110 hover:shadow-[0_4px_18px_rgba(134,87,255,0.3)] active:scale-[0.98]"
+                className="group relative inline-flex h-12 shrink-0 items-center justify-center gap-2 overflow-hidden whitespace-nowrap rounded-lg bg-text-primary px-5 pl-5 text-text-inverse transition-[filter,box-shadow,transform] duration-150 hover:bg-black hover:shadow-[0_4px_18px_rgba(0,0,0,0.25)] active:scale-[0.98]"
               >
                 <span className="relative z-10 flex items-center gap-2">
                   <span className="font-display uppercase tracking-[0.18em] text-xs">
@@ -188,7 +196,7 @@ export function Header() {
                 type="button"
                 onClick={handleOpenSearch}
                 aria-label="Search"
-                className="hidden h-10 w-10 items-center justify-center rounded-md text-white/70 transition-colors hover:bg-white/10 hover:text-white sm:flex"
+                className="hidden h-10 w-10 items-center justify-center rounded-lg text-text-primary/80 transition-colors hover:bg-black/5 hover:text-text-primary sm:flex"
               >
                 <Search className="h-[18px] w-[18px]" strokeWidth={1.8} aria-hidden="true" />
               </button>
@@ -200,7 +208,7 @@ export function Header() {
                 aria-haspopup="dialog"
                 aria-expanded={menuOpen}
                 aria-controls="mobile-navigation"
-                className="flex h-10 w-10 items-center justify-center rounded-md text-white/70 transition-colors hover:bg-white/10 hover:text-white"
+                className="flex h-10 w-10 items-center justify-center rounded-lg text-text-primary/80 transition-colors hover:bg-black/5 hover:text-text-primary"
               >
                 <Menu size={22} aria-hidden="true" />
               </button>
