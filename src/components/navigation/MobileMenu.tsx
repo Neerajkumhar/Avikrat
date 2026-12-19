@@ -76,7 +76,7 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
   }
 
   return createPortal(
-    <div className="fixed inset-0 z-50 xl:hidden">
+    <div className="fixed inset-0 z-50 lg:hidden">
       {/* Backdrop */}
       <div
         className="absolute inset-0 bg-black/50 backdrop-blur-sm transition-opacity"

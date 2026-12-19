@@ -56,7 +56,7 @@ export function Header() {
           {/* Center: primary navigation (desktop) */}
           <nav
             aria-label="Primary"
-            className="hidden min-w-0 items-center justify-center gap-5 xl:flex 2xl:gap-8"
+            className="hidden min-w-0 items-center justify-center gap-5 lg:flex lg:gap-6 xl:gap-8"
           >
             {navItems.map((item, index) => {
               const alignRight = index >= navItems.length - 1
@@ -114,7 +114,7 @@ export function Header() {
           {/* Right: desktop actions + mobile controls (mutually exclusive) */}
           <div className="flex items-center justify-self-end gap-2">
             {/* Desktop actions */}
-            <div className="hidden items-center gap-3 xl:flex xl:gap-4">
+            <div className="hidden items-center gap-3 lg:flex lg:gap-4">
               <div className="h-6 w-px bg-black/10" aria-hidden="true" />
 
               <button
@@ -191,7 +191,7 @@ export function Header() {
             </div>
 
             {/* Mobile controls */}
-            <div className="flex items-center gap-2 xl:hidden">
+            <div className="flex items-center gap-2 lg:hidden">
               <button
                 type="button"
                 onClick={handleOpenSearch}
