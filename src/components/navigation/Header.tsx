@@ -43,7 +43,7 @@ export function Header() {
          * so the nav owns its own space and can never be pushed under the CTA.
          * `min-w-0` on the middle track lets it shrink instead of overflowing.
          */}
-        <div className="mx-auto grid h-[72px] w-full max-w-[1400px] grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 px-5 sm:px-6 lg:px-8 xl:gap-5">
+        <div className="mx-auto grid h-[64px] sm:h-[72px] w-full max-w-[1400px] grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 sm:gap-3 lg:gap-5 xl:gap-5 px-4 sm:px-5 md:px-6 lg:px-8">
           {/* Left: brand */}
           <Link
             to="/"
@@ -56,7 +56,7 @@ export function Header() {
           {/* Center: primary navigation (desktop) */}
           <nav
             aria-label="Primary"
-            className="hidden min-w-0 items-center justify-center gap-5 lg:flex lg:gap-6 xl:gap-8"
+            className="hidden min-w-0 items-center justify-center gap-4 lg:flex lg:gap-6 xl:gap-8"
           >
             {navItems.map((item, index) => {
               const alignRight = index >= navItems.length - 1
@@ -114,7 +114,7 @@ export function Header() {
           {/* Right: desktop actions + mobile controls (mutually exclusive) */}
           <div className="flex items-center justify-self-end gap-2">
             {/* Desktop actions */}
-            <div className="hidden items-center gap-3 lg:flex lg:gap-4">
+            <div className="hidden items-center gap-2 lg:flex lg:gap-3 xl:gap-4">
               <div className="h-6 w-px bg-black/10" aria-hidden="true" />
 
               <button
@@ -196,7 +196,7 @@ export function Header() {
                 type="button"
                 onClick={handleOpenSearch}
                 aria-label="Search"
-                className="hidden h-10 w-10 items-center justify-center rounded-lg text-text-primary/80 transition-colors hover:bg-black/5 hover:text-text-primary sm:flex"
+                className="flex h-10 w-10 items-center justify-center rounded-lg text-text-primary/80 transition-colors hover:bg-black/5 hover:text-text-primary"
               >
                 <Search className="h-[18px] w-[18px]" strokeWidth={1.8} aria-hidden="true" />
               </button>
