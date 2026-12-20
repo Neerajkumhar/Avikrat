@@ -9,6 +9,7 @@ import {
   Mic,
   Monitor,
   ShieldCheck,
+  Terminal,
 } from 'lucide-react'
 import { useSeo } from '../hooks/useSeo'
 import { brand } from '../data/brand'
@@ -26,16 +27,18 @@ const HIGHLIGHT_ICONS: Record<ProductHighlight['icon'], typeof Mic> = {
 export default function Products() {
   const product = whisperTypeProduct
   const [copiedSha, setCopiedSha] = useState(false)
+  const [shaPlatform, setShaPlatform] = useState<'windows' | 'linux'>('windows')
+  const activeSha = shaPlatform === 'windows' ? product.pakSha256 : product.linuxPakSha256
 
   useSeo({
     title: `Products — ${product.name}`,
-    description: `${product.name}: ${product.tagline} Created by ${product.creator}, powered by ${brand.name}. Download the Windows installer with 6 offline Whisper & Hinglish models.`,
+    description: `${product.name}: ${product.tagline} Created by ${product.creator}, powered by ${brand.name}. Download Windows or Linux installers with 6 offline Whisper & Hinglish models.`,
     path: '/products',
   })
 
   function handleCopySha() {
     if (navigator.clipboard?.writeText) {
-      navigator.clipboard.writeText(product.pakSha256).then(() => {
+      navigator.clipboard.writeText(activeSha).then(() => {
         setCopiedSha(true)
         setTimeout(() => setCopiedSha(false), 1800)
       })
@@ -99,7 +102,7 @@ export default function Products() {
                 Created by {product.creator} · Powered by {product.poweredBy}
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-wrap items-center gap-3.5">
                 <a
                   href={product.installerUrl}
                   download={product.installerFileName}
@@ -107,6 +110,15 @@ export default function Products() {
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
                   <span>Download for Windows ({product.installerSize})</span>
+                </a>
+
+                <a
+                  href={product.linuxInstallerUrl}
+                  download={product.linuxInstallerFileName}
+                  className="btn-accent inline-flex min-h-12 items-center justify-center gap-2.5 px-6 text-sm font-medium shadow-[0_6px_22px_rgba(0,113,227,0.22)] active:scale-[0.98]"
+                >
+                  <Terminal className="h-4 w-4" aria-hidden="true" />
+                  <span>Download for Linux ({product.linuxInstallerSize})</span>
                 </a>
 
                 <a
@@ -121,7 +133,8 @@ export default function Products() {
               </div>
 
               <p className="mt-3 text-xs text-text-muted">
-                Downloads <span className="font-mono text-text-secondary">{product.installerFileName}</span> ({product.installerSize}). Setup automatically fetches &amp; verifies the {product.fullPackSize} offline model kit.
+                Windows: <span className="font-mono text-text-secondary">{product.installerFileName}</span> ({product.installerSize}) · Linux:{' '}
+                <span className="font-mono text-text-secondary">chmod +x {product.linuxInstallerFileName} &amp;&amp; ./{product.linuxInstallerFileName}</span>
               </p>
             </div>
 
@@ -161,10 +174,19 @@ export default function Products() {
                 <div className="flex items-center justify-between py-3">
                   <dt className="flex items-center gap-2 text-text-secondary">
                     <Download className="h-4 w-4 text-accent" aria-hidden="true" />
-                    Web Installer
+                    Windows Installer
                   </dt>
                   <dd className="font-mono text-xs font-medium text-text-primary">
                     {product.installerFileName} ({product.installerSize})
+                  </dd>
+                </div>
+                <div className="flex items-center justify-between py-3">
+                  <dt className="flex items-center gap-2 text-text-secondary">
+                    <Terminal className="h-4 w-4 text-accent" aria-hidden="true" />
+                    Linux Installer
+                  </dt>
+                  <dd className="font-mono text-xs font-medium text-text-primary">
+                    {product.linuxInstallerFileName} ({product.linuxInstallerSize})
                   </dd>
                 </div>
                 <div className="flex items-center justify-between py-3">
@@ -173,7 +195,7 @@ export default function Products() {
                     Offline AI Pack
                   </dt>
                   <dd className="font-medium text-text-primary">
-                    {product.fullPackSize} (6 Models)
+                    {product.fullPackSize} Win / {product.linuxFullPackSize} Linux (6 Models)
                   </dd>
                 </div>
                 <div className="flex items-center justify-between py-3">
@@ -194,10 +216,34 @@ export default function Products() {
               </dl>
 
               <div className="mt-5 rounded-xl border border-border bg-surface-raised p-3.5">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono text-[10px] tracking-[0.16em] text-text-muted uppercase">
-                    Data Pack SHA-256
-                  </span>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-1.5">
+                    <span className="font-mono text-[10px] tracking-[0.16em] text-text-muted uppercase">
+                      Pack SHA-256
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => setShaPlatform('windows')}
+                      className={`rounded px-1.5 py-0.5 font-mono text-[10px] transition-colors ${
+                        shaPlatform === 'windows'
+                          ? 'bg-accent text-white'
+                          : 'border border-border bg-white text-text-secondary hover:text-text-primary'
+                      }`}
+                    >
+                      Win
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setShaPlatform('linux')}
+                      className={`rounded px-1.5 py-0.5 font-mono text-[10px] transition-colors ${
+                        shaPlatform === 'linux'
+                          ? 'bg-accent text-white'
+                          : 'border border-border bg-white text-text-secondary hover:text-text-primary'
+                      }`}
+                    >
+                      Linux
+                    </button>
+                  </div>
                   <button
                     type="button"
                     onClick={handleCopySha}
@@ -217,7 +263,7 @@ export default function Products() {
                   </button>
                 </div>
                 <p className="mt-1.5 break-all font-mono text-[11px] leading-relaxed text-text-secondary">
-                  {product.pakSha256}
+                  {activeSha}
                 </p>
               </div>
             </div>
@@ -274,14 +320,24 @@ export default function Products() {
               Switch between speed, high-accuracy multilingual transcription, or Roman-script Hinglish anytime without extra downloads.
             </p>
           </div>
-          <a
-            href={product.installerUrl}
-            download={product.installerFileName}
-            className="btn-accent inline-flex min-h-11 items-center gap-2 px-5 text-sm font-medium"
-          >
-            <Download className="h-4 w-4" aria-hidden="true" />
-            <span>Download Full Kit</span>
-          </a>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href={product.installerUrl}
+              download={product.installerFileName}
+              className="btn-solid inline-flex min-h-11 items-center gap-2 px-5 text-sm font-medium"
+            >
+              <Download className="h-4 w-4" aria-hidden="true" />
+              <span>Windows Kit</span>
+            </a>
+            <a
+              href={product.linuxInstallerUrl}
+              download={product.linuxInstallerFileName}
+              className="btn-accent inline-flex min-h-11 items-center gap-2 px-5 text-sm font-medium"
+            >
+              <Terminal className="h-4 w-4" aria-hidden="true" />
+              <span>Linux Kit</span>
+            </a>
+          </div>
         </div>
 
         <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -343,8 +399,8 @@ export default function Products() {
 
       <TechCtaBrand
         eyebrowTitle="Get started"
-        title="Dictate locally on Windows."
-        lede={`Download ${product.name} v${product.version} (${product.installerSize}) — crafted by ${product.creator} and powered by ${brand.name}.`}
+        title="Dictate locally on Windows & Linux."
+        lede={`Download ${product.name} v${product.version} for Windows (${product.installerSize}) or Linux (${product.linuxInstallerSize}) — crafted by ${product.creator} and powered by ${brand.name}.`}
         primary={{ to: '/contact', label: 'Contact Engineering' }}
         secondary={{ to: '/models', label: 'Explore Models' }}
         titleClassName="text-[clamp(1.25rem,5.4vw,1.5rem)] sm:text-4xl lg:text-[clamp(42px,4vw,52px)]"

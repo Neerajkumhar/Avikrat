@@ -22,7 +22,7 @@ export const navItems: NavItem[] = [
     label: 'Products',
     to: '/products',
     children: [
-      { label: 'WhisperType for Windows', to: '/products#whispertype', description: 'Offline AI voice typing app powered by AVIKRAT' },
+      { label: 'WhisperType (Win / Linux)', to: '/products#whispertype', description: 'Offline AI voice typing app powered by AVIKRAT' },
       { label: 'Bundled Model Pack', to: '/products#bundled-models', description: '6 local Whisper & Hinglish models included' },
     ],
   },

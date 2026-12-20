@@ -33,6 +33,12 @@ export interface ProductListing {
   installerSize: string
   fullPackSize: string
   installerUrl: string
+  linuxInstallerFileName: string
+  linuxInstallerSize: string
+  linuxFullPackSize: string
+  linuxInstallerUrl: string
+  linuxManifestUrl: string
+  linuxPakSha256: string
   repoUrl: string
   manifestUrl: string
   pakSha256: string
@@ -45,17 +51,23 @@ export const whisperTypeProduct: ProductListing = {
   id: 'whispertype',
   name: 'WhisperType',
   logoSrc: '/img/whispertype-logo.png',
-  tagline: 'Offline AI Voice Typing for Windows.',
+  tagline: 'Offline AI Voice Typing for Windows & Linux.',
   description:
-    'A fast, Wispr Flow-style local voice dictation app for Windows 10 and 11. Hold a push-to-talk key in any application, speak naturally in English or Hinglish, and release to type — processed 100% locally on your PC.',
+    'A fast, Wispr Flow-style local voice dictation app for Windows 10/11 and Linux (X11 + Wayland). Hold a push-to-talk key in any application, speak naturally in English or Hinglish, and release to type — processed 100% locally on your PC.',
   version: '1.0.0',
   creator: 'Neeraj Kumhar',
   poweredBy: 'AVIKRAT',
-  platform: 'Windows 10 / 11 (64-bit)',
+  platform: 'Windows 10/11 & Linux (64-bit)',
   installerFileName: 'WhisperType-Setup.exe',
   installerSize: '17.8 MB',
   fullPackSize: '4.13 GB',
   installerUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/WhisperType-Setup.exe',
+  linuxInstallerFileName: 'WhisperType-Setup-Linux.run',
+  linuxInstallerSize: '56 KB',
+  linuxFullPackSize: '4.11 GB',
+  linuxInstallerUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/WhisperType-Setup-Linux.run',
+  linuxManifestUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/whispertype-linux-manifest.json',
+  linuxPakSha256: 'a00b8ba9c692546474baa13fb13109e0aeb4af52ae6f2adac6bf9b7570c6a2b3',
   repoUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type',
   manifestUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/whispertype-manifest.json',
   pakSha256: 'c3d28323562deb9fd7c48767bbbbff62484a07025c8d185a200b3e22c33a2e29',
@@ -81,7 +93,7 @@ export const whisperTypeProduct: ProductListing = {
     {
       title: 'Zero-Dependency Setup',
       description:
-        'No Python, pip, or manual model downloads. The 17.8 MB setup wizard automatically fetches, SHA-256 verifies, and installs everything.',
+        'Animated setup wizard for Windows (.exe) and Linux (.run) that automatically fetches, SHA-256 verifies, and installs the 6-model pack.',
       icon: 'download',
     },
   ],
@@ -133,21 +145,21 @@ export const whisperTypeProduct: ProductListing = {
   installSteps: [
     {
       step: '01',
-      title: 'Download WhisperType-Setup.exe',
+      title: 'Download Windows or Linux Installer',
       description:
-        'Click Download for Windows to grab the 17.8 MB standalone installer. Windows SmartScreen may ask for confirmation on new releases — click More info → Run anyway.',
+        'Grab WhisperType-Setup.exe (Windows) or WhisperType-Setup-Linux.run (Linux: run chmod +x WhisperType-Setup-Linux.run && ./WhisperType-Setup-Linux.run).',
     },
     {
       step: '02',
       title: 'Automatic Model Pack Setup',
       description:
-        'Launch the setup wizard. It automatically downloads the 4.13 GB Balanced Model Pack from HuggingFace Hub with pause/resume support and SHA-256 verification.',
+        'Launch the animated setup wizard. It automatically downloads the Balanced Model Pack (~4.1 GB) from HuggingFace Hub with pause/resume support and SHA-256 verification.',
     },
     {
       step: '03',
       title: 'Hold Left Ctrl & Dictate',
       description:
-        'Click into any text box across Windows, hold Left Ctrl while speaking, and release to insert transcribed text instantly.',
+        'Click into any text box across Windows or Linux (X11/Wayland), hold Left Ctrl while speaking, and release to insert transcribed text instantly.',
     },
   ],
 }

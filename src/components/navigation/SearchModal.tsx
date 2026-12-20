@@ -40,7 +40,7 @@ const SEARCH_DATA: SearchEntry[] = [
   },
   {
     title: 'WhisperType — Products',
-    description: 'Download offline AI voice typing app for Windows (Powered by AVIKRAT)',
+    description: 'Download offline AI voice typing app for Windows & Linux (Powered by AVIKRAT)',
     category: 'Products',
     to: '/products',
     icon: Cpu,
