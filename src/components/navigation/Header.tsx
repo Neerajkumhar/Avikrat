@@ -56,7 +56,7 @@ export function Header() {
           {/* Center: primary navigation (desktop) */}
           <nav
             aria-label="Primary"
-            className="hidden min-w-0 items-center justify-center gap-4 lg:flex lg:gap-6 xl:gap-8"
+            className="hidden min-w-0 flex items-center justify-center gap-4 lg:flex lg:gap-5 xl:gap-8 overflow-x-auto"
           >
             {navItems.map((item, index) => {
               const alignRight = index >= navItems.length - 1
@@ -72,7 +72,7 @@ export function Header() {
                       }`
                     }
                   >
-                    <span>{item.label}</span>
+                    <span className="whitespace-nowrap">{item.label}</span>
                     <ChevronDown
                       className="h-3.5 w-3.5 shrink-0 text-text-primary/40 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
                       strokeWidth={2}
