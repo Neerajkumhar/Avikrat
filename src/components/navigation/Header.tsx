@@ -56,7 +56,7 @@ export function Header() {
           {/* Center: primary navigation (desktop) */}
           <nav
             aria-label="Primary"
-            className="hidden min-w-0 flex items-center justify-center gap-4 lg:flex lg:gap-5 xl:gap-8 overflow-x-auto"
+            className="hidden min-w-0 flex items-center justify-center gap-4 lg:flex lg:gap-5 xl:gap-8"
           >
             {navItems.map((item, index) => {
               const alignRight = index >= navItems.length - 1
@@ -124,6 +124,19 @@ export function Header() {
                 className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-text-primary/80 transition-colors hover:bg-black/5 hover:text-text-primary"
               >
                 <Search className="h-[18px] w-[18px]" strokeWidth={1.8} aria-hidden="true" />
+              </button>
+
+              {/* Side nav button — opens the side drawer menu on all screen sizes */}
+              <button
+                type="button"
+                onClick={() => setMenuOpen(true)}
+                aria-label="Open side navigation menu"
+                aria-haspopup="dialog"
+                aria-expanded={menuOpen}
+                aria-controls="mobile-navigation"
+                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-text-primary/80 transition-colors hover:bg-black/5 hover:text-text-primary"
+              >
+                <Menu size={20} aria-hidden="true" />
               </button>
 
               {/* Try AVIKRAT Button with Wave Graphic */}

@@ -76,7 +76,7 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
   }
 
   return createPortal(
-    <div className="fixed inset-0 z-50 lg:hidden">
+    <div className="fixed inset-0 z-50">
       {/* Backdrop */}
       <div
         className="absolute inset-0 bg-black/50 backdrop-blur-sm transition-opacity"
@@ -91,7 +91,7 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
         role="dialog"
         aria-modal="true"
         aria-label="Site navigation"
-        className="absolute inset-x-0 top-0 max-h-[90vh] overflow-y-auto border-b border-black/10 bg-white/[0.92] p-5 shadow-[0_20px_40px_rgba(0,0,0,0.12)] backdrop-blur-xl transition-transform"
+        className="fixed top-0 right-0 h-full w-full sm:w-[280px] md:w-[320px] lg:w-[400px] overflow-y-auto border-l border-black/10 bg-white/[0.92] p-5 shadow-[0_20px_40px_rgba(0,0,0,0.12)] backdrop-blur-xl transition-transform"
       >
         <div className="flex items-center justify-between">
           <Link to="/" onClick={onClose} aria-label="AVIKRAT home">
