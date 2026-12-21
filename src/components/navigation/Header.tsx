@@ -48,9 +48,9 @@ export function Header() {
           <Link
             to="/"
             aria-label="AVIKRAT home"
-            className="flex shrink-0 items-center justify-self-start w-[150px] sm:w-[170px] lg:w-[190px] transition-opacity duration-150 hover:opacity-90"
+            className="flex shrink-0 items-center justify-self-start w-[132px] sm:w-[150px] lg:w-[168px] pr-2 transition-opacity duration-150 hover:opacity-90"
           >
-            <Logo imgClassName="h-6 lg:h-7" />
+            <Logo imgClassName="h-5 lg:h-6" />
           </Link>
 
           {/* Center: primary navigation (desktop) */}
