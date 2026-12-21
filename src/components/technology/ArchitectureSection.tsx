@@ -27,6 +27,21 @@ export function ArchitectureSection() {
           and decodes against the recent local context — without re-reading the beginning of the conversation.
         </p>
 
+        <div className="mt-10 flex flex-col items-center justify-center gap-4">
+          <img
+            src="/img/02-technology-flow.png"
+            alt="Five-step inference flow: global context, process once, persistent state, local decode, next token."
+            width={1800}
+            height={520}
+            className="w-full max-w-[900px] shrink-0 opacity-90 hover:opacity-100 transition-opacity"
+            loading="lazy"
+            decoding="async"
+          />
+          <p className="mt-3 text-[11px] leading-relaxed text-text-muted text-center sm:text-[12px]">
+            Five-step persistent-state inference flow — conceptual diagram, validation in progress.
+          </p>
+        </div>
+
         <ol className="mt-14 relative grid grid-cols-1 gap-3 pl-8 sm:gap-4 md:grid-cols-5 md:gap-4 md:pl-0 lg:gap-6">
           {STAGES.map((stage) => (
             <li key={stage.index} className="relative min-w-0">

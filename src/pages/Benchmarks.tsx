@@ -21,7 +21,7 @@ import { BenchDemoSection } from '../components/benchmarks/BenchDemoSection'
  */
 export default function Benchmarks() {
   useSeo({
-    title: `Benchmarks — ${brand.name}`,
+    title: `Benchmarks - ${brand.name}`,
     description:
       'AVIKRAT evaluates persistent-state inference against conventional inference on the same underlying model, with a transparent six-dimension evaluation framework. Results are published as measurements become available.',
     path: '/benchmarks',

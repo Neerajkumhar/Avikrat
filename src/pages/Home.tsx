@@ -14,7 +14,7 @@ import { FinalCtaSection } from '../components/home/FinalCtaSection'
 
 export default function Home() {
   useSeo({
-    title: brand.name,
+    title: 'AVIKRAT - Persistent-state AI inference',
     description: brand.positioning,
     path: '/',
   })

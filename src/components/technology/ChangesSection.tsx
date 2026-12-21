@@ -57,6 +57,21 @@ export function ChangesSection() {
           The same model, the same assistant — but the history no longer needs to travel with every token it produces.
         </p>
 
+        <div className="mt-10 flex flex-col items-center justify-center gap-4">
+          <img
+            src="/img/03-memory-comparison.png"
+            alt="Conceptual comparison of memory usage between conventional and persistent-state inference."
+            width={1600}
+            height={900}
+            className="w-full max-w-[800px] shrink-0 opacity-90 hover:opacity-100 transition-opacity"
+            loading="lazy"
+            decoding="async"
+          />
+          <p className="mt-3 text-[11px] leading-relaxed text-text-muted text-center sm:text-[12px]">
+            Conceptual comparison — implementation and performance remain under evaluation. Not measured data.
+          </p>
+        </div>
+
         <div className="mt-14 grid grid-cols-1 gap-10 lg:grid-cols-3 lg:gap-0 lg:divide-x lg:divide-border">
           {COLUMNS.map((col) => (
             <article key={col.index} className="lg:pr-10 lg:pl-10 lg:first:pl-0 lg:last:pr-0">

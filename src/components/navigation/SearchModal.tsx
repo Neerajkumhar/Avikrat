@@ -25,8 +25,8 @@ const SEARCH_DATA: SearchEntry[] = [
     icon: Cpu,
   },
   {
-    title: 'Qwen3-1.7B × AVIKRAT',
-    description: 'High-efficiency edge and server inference deployment benchmark',
+    title: 'Qwen3-1.7B x AVIKRAT',
+    description: 'Research demonstration of persistent-state inference with Qwen3-1.7B — validation in progress.',
     category: 'Models',
     to: '/models/qwen3-1.7b',
     icon: Cpu,
@@ -51,6 +51,13 @@ const SEARCH_DATA: SearchEntry[] = [
     category: 'Benchmarks',
     to: '/benchmarks',
     icon: BarChart2,
+  },
+  {
+    title: 'Solutions & Applications',
+    description: 'Workload areas where efficient inference may matter — areas of investigation, not shipped products.',
+    category: 'Solutions',
+    to: '/solutions',
+    icon: Layers,
   },
   {
     title: 'Research & Publications',

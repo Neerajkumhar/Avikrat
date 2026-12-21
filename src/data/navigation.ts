@@ -69,7 +69,7 @@ export const navItems: NavItem[] = [
  */
 export const primaryCta = {
   label: 'Explore the research',
-  to: '/research',
+  to: '/technology',
   status: 'pending' as const,
 }
 
@@ -110,6 +110,8 @@ export const footerGroups: FooterGroup[] = [
       { label: 'About AVIKRAT', to: '/company' },
       { label: 'Interns', to: '/interns' },
       { label: 'Contact', to: '/contact' },
+      { label: 'Privacy', to: '/privacy' },
+      { label: 'Terms', to: '/terms' },
     ],
   },
 ]

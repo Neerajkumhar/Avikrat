@@ -12,6 +12,8 @@ export function RootLayout() {
         Skip to main content
       </a>
 
+      <Head />
+
       <Header />
 
       <main id="main" className="flex-1">
@@ -20,5 +22,16 @@ export function RootLayout() {
 
       <Footer />
     </div>
+  )
+}
+
+function Head() {
+  return (
+    <>
+      <link rel="icon" type="image/svg+xml" href="/img/12-favicon.svg" />
+      <link rel="icon" type="image/png" href="/img/12-favicon.png" sizes="32x32" />
+      <link rel="apple-touch-icon" href="/img/12-favicon.png" sizes="180x180" />
+      <link rel="manifest" href="/site.webmanifest" />
+    </>
   )
 }

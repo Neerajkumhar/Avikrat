@@ -12,6 +12,8 @@ import Company from '../pages/Company'
 import Interns from '../pages/Interns'
 import Resources from '../pages/Resources'
 import Contact from '../pages/Contact'
+import Privacy from '../pages/Privacy'
+import Terms from '../pages/Terms'
 import NotFound from '../pages/NotFound'
 
 export const AppRoutes: RouteObject[] = [
@@ -29,5 +31,7 @@ export const AppRoutes: RouteObject[] = [
   { path: 'interns', element: <Interns /> },
   { path: 'resources', element: <Resources /> },
   { path: 'contact', element: <Contact /> },
+  { path: 'privacy', element: <Privacy /> },
+  { path: 'terms', element: <Terms /> },
   { path: '*', element: <NotFound /> },
 ]

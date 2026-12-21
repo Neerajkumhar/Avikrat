@@ -1,0 +1,16 @@
+{
+  "name": "AVIKRAT",
+  "short_name": "AVIKRAT",
+  "description": "AI inference, carried more efficiently.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1D1D1F",
+  "icons": [
+    {
+      "src": "/img/12-favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

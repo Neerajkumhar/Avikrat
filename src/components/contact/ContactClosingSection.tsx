@@ -21,7 +21,7 @@ export function ContactClosingSection() {
           </p>
 
           <div className="mt-11 flex items-center justify-center">
-            <a href="mailto:research@avikrat.ai" className="btn-solid px-8 py-3.5 text-sm font-medium text-accent-contrast">
+            <a href="mailto:contact@avikrat.com" className="btn-solid px-8 py-3.5 text-sm font-medium text-accent-contrast">
               Get in Touch →
             </a>
           </div>

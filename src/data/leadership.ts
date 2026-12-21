@@ -58,6 +58,8 @@ export interface LeaderProfile {
   bio: string | null
   /** Verified responsibility at AVIKRAT. */
   focus: string | null
+  /** Verified professional background (education, prior work). TODO: populate from founders. */
+  background: string | null
   linkedin: string | null
   website: string | null
   socials: LeaderSocialLink[]
@@ -74,6 +76,7 @@ export const leadership: LeaderProfile[] = [
     photoAlt: 'Portrait of Vipin Sou, Founder & CTO of AVIKRAT',
     bio: 'Vipin leads inference architecture research at AVIKRAT, focusing on persistent-state systems and memory-efficient decoding for long-context AI workloads.',
     focus: 'Inference architecture, persistent-state systems, long-context decoding',
+    background: null, // TODO: Add verified education and prior work for Vipin Sou
     linkedin: 'https://www.linkedin.com/in/vipin-sou-74b203310/',
     website: null,
     socials: [],
@@ -88,6 +91,7 @@ export const leadership: LeaderProfile[] = [
     photoAlt: 'Portrait of Neeraj Kumhar, Co-Founder & CEO of AVIKRAT',
     bio: 'Neeraj leads company and engineering at AVIKRAT, overseeing product strategy, deployment infrastructure, and research collaboration.',
     focus: 'Engineering leadership, deployment infrastructure, research collaboration',
+    background: null, // TODO: Add verified education and prior work for Neeraj Kumhar
     linkedin: 'https://in.linkedin.com/in/neeraj-kumhar',
     website: null,
     socials: [],

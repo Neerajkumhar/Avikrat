@@ -9,6 +9,7 @@ export interface SeoInput {
 }
 
 const SITE_URL = 'https://avikrat.ai'
+const OG_IMAGE = '/img/11-og-image.png'
 
 function upsertMeta(
   selector: string,
@@ -50,9 +51,8 @@ export function useSeo({
   ogType = 'website',
 }: SeoInput): void {
   useEffect(() => {
-    const fullTitle = title.includes(brand.name)
-      ? title
-      : `${title} — ${brand.name}`
+    const suffix = title.includes(brand.name) ? '' : ` - ${brand.name}`
+    const fullTitle = title + suffix
     const url = `${SITE_URL}${path}`
 
     document.title = fullTitle
@@ -61,8 +61,13 @@ export function useSeo({
     upsertMeta('meta[property="og:description"]', 'property', 'og:description', description)
     upsertMeta('meta[property="og:type"]', 'property', 'og:type', ogType)
     upsertMeta('meta[property="og:url"]', 'property', 'og:url', url)
+    upsertMeta('meta[property="og:image"]', 'property', 'og:image', `${SITE_URL}${OG_IMAGE}`)
+    upsertMeta('meta[property="og:image:width"]', 'property', 'og:image:width', '1200')
+    upsertMeta('meta[property="og:image:height"]', 'property', 'og:image:height', '630')
+    upsertMeta('meta[name="twitter:card"]', 'name', 'twitter:card', 'summary_large_image')
     upsertMeta('meta[name="twitter:title"]', 'name', 'twitter:title', fullTitle)
     upsertMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description)
+    upsertMeta('meta[name="twitter:image"]', 'name', 'twitter:image', `${SITE_URL}${OG_IMAGE}`)
     upsertCanonical(url)
   }, [title, description, path, ogType])
 }

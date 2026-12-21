@@ -10,7 +10,7 @@ import { TechCtaSection } from '../components/technology/TechCtaSection'
 
 export default function Technology() {
   useSeo({
-    title: `Technology — ${brand.name}`,
+    title: `Technology - ${brand.name}`,
     description:
       'AVIKRAT is researching an inference architecture that separates historical information from the active local context used during decoding.',
     path: '/technology',

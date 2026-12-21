@@ -22,7 +22,7 @@ import { RelatedResourcesSection } from '../components/qwen/RelatedResourcesSect
  */
 export default function QwenModel() {
   useSeo({
-    title: 'Qwen3-1.7B × AVIKRAT',
+    title: 'Qwen3-1.7B x AVIKRAT',
     description:
       'A model demonstration exploring persistent-state inference with Qwen3-1.7B as the base model and AVIKRAT as an alternative inference architecture for processing historical context and retaining state across long-running interactions.',
     path: '/models/qwen3-1.7b',

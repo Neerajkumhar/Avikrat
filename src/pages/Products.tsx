@@ -20,7 +20,7 @@ export default function Products() {
   const product = whisperTypeProduct
 
   useSeo({
-    title: `Products — ${product.name}`,
+    title: product.name,
     description: `${product.name}: ${product.tagline} Created by ${product.creator}, powered by ${brand.name}. A proof of the AVIKRAT inference architecture, not yet released for public use.`,
     path: '/products',
   })
@@ -60,12 +60,14 @@ export default function Products() {
                   className="h-16 w-16 shrink-0 rounded-2xl shadow-[0_10px_28px_rgba(94,92,230,0.22)] sm:h-[76px] sm:w-[76px]"
                 />
                 <div>
-                  <div className="inline-flex items-center gap-2 rounded-full border border-border bg-surface-raised px-3.5 py-1">
-                    <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-                    <span className="font-mono text-[10px] tracking-[0.16em] text-text-secondary uppercase">
-                      v{product.version} · {product.platform}
-                    </span>
-                  </div>
+                  {product.version && (
+                    <div className="inline-flex items-center gap-2 rounded-full border border-border bg-surface-raised px-3.5 py-1">
+                      <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+                      <span className="font-mono text-[10px] tracking-[0.16em] text-text-secondary uppercase">
+                        v{product.version} · {product.platform}
+                      </span>
+                    </div>
+                  )}
                 </div>
               </div>
 
@@ -81,6 +83,21 @@ export default function Products() {
               <p className="mt-4 font-mono text-[11px] tracking-[0.14em] text-text-muted uppercase">
                 Created by {product.creator} · Powered by {product.poweredBy}
               </p>
+
+              <div className="mt-10 flex flex-col items-center justify-center gap-4">
+                <img
+                  src="/img/05-whispertype-how-it-works.png"
+                  alt="How WhisperType works: push-to-talk dictation processed locally on your device."
+                  width={1600}
+                  height={700}
+                  className="w-full max-w-[720px] shrink-0 opacity-90 hover:opacity-100 transition-opacity"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <p className="mt-3 text-[11px] leading-relaxed text-text-muted text-center sm:text-[12px]">
+                  WhisperType is AVIKRAT's offline voice-typing product, built by Neeraj Kumhar. It runs entirely on your device.
+                </p>
+              </div>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a

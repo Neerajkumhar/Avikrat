@@ -25,17 +25,23 @@ export interface ProductListing {
   logoSrc: string
   tagline: string
   description: string
-  version: string
+  version: string | null
   creator: string
   poweredBy: string
   platform: string
-  installerFileName: string
-  installerSize: string
-  fullPackSize: string
-  installerUrl: string
-  repoUrl: string
-  manifestUrl: string
-  pakSha256: string
+  installerFileName: string | null
+  installerSize: string | null
+  fullPackSize: string | null
+  installerUrl: string | null
+  repoUrl: string | null
+  manifestUrl: string | null
+  pakSha256: string | null
+  linuxInstallerFileName: string | null
+  linuxInstallerSize: string | null
+  linuxFullPackSize: string | null
+  linuxInstallerUrl: string | null
+  linuxManifestUrl: string | null
+  linuxPakSha256: string | null
   highlights: ProductHighlight[]
   bundledModels: ProductBundledModel[]
   installSteps: ProductInstallStep[]
@@ -44,7 +50,7 @@ export interface ProductListing {
 export const whisperTypeProduct: ProductListing = {
   id: 'whispertype',
   name: 'WhisperType',
-  logoSrc: '/img/whispertype-logo.png',
+  logoSrc: '/img/06-whispertype-icon.png',
   tagline: 'Coming soon — private beta.',
   description:
     'A local voice dictation app for Windows 10 and 11. Hold a push-to-talk key in any application, speak naturally in English or Hinglish, and release to type — processed 100% locally on your PC. WhisperType is a proof of the AVIKRAT inference architecture, not yet released for public use.',
@@ -52,13 +58,19 @@ export const whisperTypeProduct: ProductListing = {
   creator: 'Neeraj Kumhar',
   poweredBy: 'AVIKRAT',
   platform: 'Windows 10 / 11 (64-bit)',
-  installerFileName: null,
-  installerSize: null,
-  fullPackSize: null,
-  installerUrl: null,
-  repoUrl: null,
-  manifestUrl: null,
-  pakSha256: null,
+  installerFileName: 'WhisperType-Setup.exe',
+  installerSize: '23.2 MB',
+  fullPackSize: '4.13 GB',
+  installerUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/WhisperType-Setup.exe',
+  linuxInstallerFileName: 'WhisperType-Setup-Linux.run',
+  linuxInstallerSize: '31.1 KB',
+  linuxFullPackSize: '4.11 GB',
+  linuxInstallerUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/WhisperType-Setup-Linux.run',
+  linuxManifestUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/whispertype-linux-manifest.json',
+  linuxPakSha256: 'a00b8ba9c692546474baa13fb13109e0aeb4af52ae6f2adac6bf9b7570c6a2b3',
+  repoUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type',
+  manifestUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/whispertype-manifest.json',
+  pakSha256: 'c3d28323562deb9fd7c48767bbbbff62484a07025c8d185a200b3e22c33a2e29',
   highlights: [
     {
       title: 'Push-to-Talk Anywhere',

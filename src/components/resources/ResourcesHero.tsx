@@ -53,8 +53,8 @@ export function ResourcesHero() {
         <div className="mt-10 grid gap-12 lg:mt-14 lg:grid-cols-12 lg:items-center lg:gap-16">
           <div className="lg:col-span-6">
             <p className="max-w-[560px] text-[15px] leading-[1.7] text-[#C4CBE0] text-pretty sm:text-base">
-              A central index of AVIKRAT&apos;s technical material — architecture,
-              research, benchmarks, and demonstrations.
+              Guides, glossary and research notes — a central index of AVIKRAT&apos;s
+              technical material: architecture, research, benchmarks, and demonstrations.
             </p>
 
             <p className="mt-5 max-w-[600px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">

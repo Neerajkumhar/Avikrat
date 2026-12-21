@@ -69,6 +69,7 @@ function ValueCell({
 function statusLabel(status: DataStatus) {
   if (status === 'available') return 'Measured'
   if (status === 'research') return 'In research'
+  if (status === 'planned') return 'Planned, later'
   return 'Pending validation'
 }
 
@@ -93,8 +94,23 @@ export function ComparisonSection() {
       lede="AVIKRAT is evaluated against a conventional inference baseline using the same underlying model wherever applicable, so the difference being measured is the architecture — not the model."
       surface={BM_SURFACE}
     >
+      <div className="mt-10 flex flex-col items-center justify-center gap-4">
+        <img
+          src="/img/07-benchmark-methodology.png"
+          alt="Benchmark methodology diagram showing how persistent-state inference is measured against conventional inference."
+          width={1600}
+          height={800}
+          className="w-full max-w-[800px] shrink-0 opacity-90 hover:opacity-100 transition-opacity"
+          loading="lazy"
+          decoding="async"
+        />
+        <p className="mt-3 text-[11px] leading-relaxed text-[#6C7A99] text-center sm:text-[12px]">
+          Benchmark methodology — results pending validation.
+        </p>
+      </div>
+
       {/* Desktop: semantic table */}
-      <div className="hidden lg:block">
+      <div className="hidden lg:block mt-16">
         <table className="w-full border-collapse border-b border-white/[0.08] text-left">
           <caption className="sr-only">
             AVIKRAT benchmark dimensions, the conventional baseline, the AVIKRAT

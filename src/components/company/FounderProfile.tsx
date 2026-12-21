@@ -78,6 +78,10 @@ export function FounderProfile({ profile, aspectClass = 'aspect-[4/5]' }: Founde
           <p className="mt-3 text-sm text-[#9FB3FF]">{profile.focus}</p>
         ) : null}
 
+        {profile.background ? (
+          <p className="mt-3 text-sm leading-relaxed text-[#A1A9BF]">{profile.background}</p>
+        ) : null}
+
         {published ? (
           profile.bio ? (
             <p className="mt-4 max-w-[520px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">

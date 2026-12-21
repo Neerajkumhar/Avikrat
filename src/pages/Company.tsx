@@ -11,7 +11,7 @@ import { TechCtaBrand } from '../components/technology/TechCtaBrand'
 
 export default function Company() {
   useSeo({
-    title: `Company — ${brand.name}`,
+    title: `Company - ${brand.name}`,
     description:
       'AVIKRAT is an AI inference infrastructure and systems research company exploring persistent-state architectures for more efficient long-context and long-running AI inference.',
     path: '/company',
