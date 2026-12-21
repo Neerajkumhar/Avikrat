@@ -50,15 +50,15 @@ const ROWS: StatusRow[] = [
 const STATUS_TAG: Record<DataStatus, { label: string; className: string }> = {
   available: {
     label: 'Available',
-    className: 'border-[#398BFF]/40 bg-[#398BFF]/10 text-[#9FB3FF]',
+    className: 'border-[#0071E3]/40 bg-[#0071E3]/10 text-[#0071E3]',
   },
   pending: {
     label: 'Pending',
-    className: 'border-[#242A40] bg-white/[0.02] text-[#6C7A99]',
+    className: 'border-[#D2D2D7] bg-white/[0.02] text-[#6E6E73]',
   },
   research: {
     label: 'Research stage',
-    className: 'border-[#8657FF]/40 bg-[#8657FF]/10 text-[#C3ACFF]',
+    className: 'border-[#0071E3]/40 bg-[#0071E3]/10 text-[#C3ACFF]',
   },
 }
 
@@ -79,14 +79,14 @@ export function ResearchStatusPanelSection() {
       lede="Rather than a dated changelog, the honest picture is a status board: what is a prototype, what is pending measurement, and what remains research."
       surface={RESOURCES_SURFACE}
     >
-      <ul className="grid gap-px overflow-hidden border border-white/[0.06] bg-white/[0.06] lg:grid-cols-2">
+      <ul className="grid gap-px overflow-hidden border border-border bg-[#F5F5F7] lg:grid-cols-2">
         {ROWS.map((row) => {
           const tag = STATUS_TAG[row.status]
           return (
-            <li key={row.title} className="bg-[#0A0E1C]">
+            <li key={row.title} className="bg-[#F5F5F7]">
               <Link
                 to={row.to}
-                className="group flex h-full flex-col justify-between gap-8 p-7 transition-colors duration-200 hover:bg-[#0D1020] focus-visible:bg-[#0D1020] sm:p-8"
+                className="group flex h-full flex-col justify-between gap-8 p-7 transition-colors duration-200 hover:bg-[#F5F5F7] focus-visible:bg-[#F5F5F7] sm:p-8"
               >
                 <div>
                   <span
@@ -94,17 +94,17 @@ export function ResearchStatusPanelSection() {
                   >
                     {tag.label}
                   </span>
-                  <h3 className="mt-4 font-display text-xl leading-snug font-normal tracking-[-0.01em] text-[#F7F8FF] text-balance transition-colors duration-200 group-hover:text-[#9FB3FF]">
+                  <h3 className="mt-4 font-display text-xl leading-snug font-normal tracking-[-0.01em] text-[#1D1D1F] text-balance transition-colors duration-200 group-hover:text-[#0071E3]">
                     {row.title}
                   </h3>
-                  <p className="mt-3 max-w-[460px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+                  <p className="mt-3 max-w-[460px] text-sm leading-[1.7] text-[#555555] text-pretty">
                     {row.description}
                   </p>
                 </div>
 
                 <span
                   aria-hidden="true"
-                  className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase transition-colors duration-200 group-hover:text-[#9FB3FF]"
+                  className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
                 >
                   Where this lives
                   <svg

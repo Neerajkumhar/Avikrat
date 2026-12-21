@@ -23,8 +23,8 @@ export function InitialDemonstrationSection() {
       title={
         <>
           {model.baseModel}{' '}
-          <span className="text-[#5D6784]">×</span>{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="text-[#6E6E73]">×</span>{' '}
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             AVIKRAT
           </span>
         </>
@@ -35,12 +35,12 @@ export function InitialDemonstrationSection() {
     >
       <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-6">
-          <p className="max-w-[520px] text-[15px] leading-[1.75] text-[#C4CBE0] text-pretty sm:text-base">
+          <p className="max-w-[520px] text-[15px] leading-[1.75] text-[#555555] text-pretty sm:text-base">
             An initial demonstration exploring persistent-state inference with
             an existing open-weight language model.
           </p>
 
-          <dl className="mt-10 border-t border-white/[0.06]">
+          <dl className="mt-10 border-t border-border">
             {[
               ['Base model', model.baseModel],
               ['Research architecture', 'AVIKRAT'],
@@ -48,19 +48,19 @@ export function InitialDemonstrationSection() {
             ].map(([term, value]) => (
               <div
                 key={term}
-                className="flex items-baseline justify-between gap-6 border-b border-white/[0.06] py-4"
+                className="flex items-baseline justify-between gap-6 border-b border-border py-4"
               >
-                <dt className="font-mono text-[10px] tracking-[0.18em] text-[#6C7A99] uppercase">
+                <dt className="font-mono text-[10px] tracking-[0.18em] text-[#6E6E73] uppercase">
                   {term}
                 </dt>
-                <dd className="text-right font-display text-base font-normal text-[#F7F8FF] sm:text-lg">
+                <dd className="text-right font-display text-base font-normal text-[#1D1D1F] sm:text-lg">
                   {value}
                 </dd>
               </div>
             ))}
           </dl>
 
-          <p className="mt-8 max-w-[520px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+          <p className="mt-8 max-w-[520px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
             The model and the inference architecture are separate components.
             AVIKRAT is an inference approach applied to the model — it is not
             itself a foundation model, and production-scale validation is not
@@ -94,23 +94,23 @@ function DemonstrationDiagram({ baseModel }: { baseModel: string }) {
     >
       <defs>
         <linearGradient id="rd-grad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#398BFF" />
-          <stop offset="100%" stopColor="#8657FF" />
+          <stop offset="0%" stopColor="#0071E3" />
+          <stop offset="100%" stopColor="#0071E3" />
         </linearGradient>
       </defs>
 
       {/* base model — the constant */}
-      <rect x="30" y="30" width="400" height="58" rx="3" fill="#0D1020" stroke="#242A40" />
-      <text x="230" y="55" textAnchor="middle" fontSize="13" letterSpacing="1.5" fill="#E8EBFF">
+      <rect x="30" y="30" width="400" height="58" rx="3" fill="#F5F5F7" stroke="#D2D2D7" />
+      <text x="230" y="55" textAnchor="middle" fontSize="13" letterSpacing="1.5" fill="#1D1D1F">
         {baseModel.toUpperCase()}
       </text>
-      <text x="230" y="74" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#6C7A99">
+      <text x="230" y="74" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#6E6E73">
         BASE MODEL · LEARNED PARAMETERS
       </text>
 
       {/* hand-off */}
-      <line x1="230" y1="88" x2="230" y2="106" stroke="#398BFF66" strokeWidth="1.5" />
-      <path d="M225 106 L230 114 L235 106 Z" fill="#398BFF66" />
+      <line x1="230" y1="88" x2="230" y2="106" stroke="#0071E366" strokeWidth="1.5" />
+      <path d="M225 106 L230 114 L235 106 Z" fill="#0071E366" />
 
       {/* inference architecture — the research layer */}
       <rect
@@ -119,27 +119,27 @@ function DemonstrationDiagram({ baseModel }: { baseModel: string }) {
         width="400"
         height="66"
         rx="3"
-        fill="#398BFF14"
+        fill="#0071E314"
         stroke="url(#rd-grad)"
       />
-      <text x="230" y="145" textAnchor="middle" fontSize="12" letterSpacing="1.5" fill="#CFD6FF">
+      <text x="230" y="145" textAnchor="middle" fontSize="12" letterSpacing="1.5" fill="#0071E3">
         AVIKRAT
       </text>
-      <text x="230" y="165" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#9FB3FF">
+      <text x="230" y="165" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#0071E3">
         INFERENCE ARCHITECTURE · RESEARCH
       </text>
 
       {/* hand-off to output */}
-      <line x1="230" y1="184" x2="230" y2="202" stroke="#8657FF99" strokeWidth="1.5" />
-      <path d="M225 202 L230 210 L235 202 Z" fill="#8657FF99" />
+      <line x1="230" y1="184" x2="230" y2="202" stroke="#0071E399" strokeWidth="1.5" />
+      <path d="M225 202 L230 210 L235 202 Z" fill="#0071E399" />
 
       {/* output */}
-      <rect x="110" y="214" width="240" height="42" rx="3" fill="#0D1020" stroke="#8657FF99" />
-      <text x="230" y="240" textAnchor="middle" fontSize="10" letterSpacing="1.5" fill="#E8EBFF">
+      <rect x="110" y="214" width="240" height="42" rx="3" fill="#F5F5F7" stroke="#0071E399" />
+      <text x="230" y="240" textAnchor="middle" fontSize="10" letterSpacing="1.5" fill="#1D1D1F">
         NEXT TOKEN
       </text>
 
-      <text x="230" y="288" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#5D6784">
+      <text x="230" y="288" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#6E6E73">
         MODEL UNCHANGED · INFERENCE UNDER INVESTIGATION
       </text>
     </svg>

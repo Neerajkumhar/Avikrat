@@ -36,41 +36,41 @@ export function ResearchNotesSection() {
       surface={RESEARCH_SURFACE}
     >
       <div className="grid gap-6 lg:grid-cols-12 lg:gap-16">
-        <p className="max-w-[560px] border-l border-[#398BFF]/50 pl-5 text-[15px] leading-[1.75] text-[#C4CBE0] text-pretty lg:col-span-7">
+        <p className="max-w-[560px] border-l border-[#0071E3]/50 pl-5 text-[15px] leading-[1.75] text-[#555555] text-pretty lg:col-span-7">
           Research documentation and validated findings will be published here as
           they become available. No papers, reports, or citations are published
           yet.
         </p>
-        <p className="max-w-[420px] font-mono text-[10px] leading-[1.9] tracking-[0.12em] text-[#5D6784] uppercase lg:col-span-5">
+        <p className="max-w-[420px] font-mono text-[10px] leading-[1.9] tracking-[0.12em] text-[#6E6E73] uppercase lg:col-span-5">
           Nothing below is a publication. These are drafts in preparation, with
           no download links.
         </p>
       </div>
 
-      <h3 className="mt-14 flex items-center gap-3 font-mono text-[10px] tracking-[0.22em] text-[#9FB3FF] uppercase">
-        <span aria-hidden="true" className="h-px w-8 bg-[#398BFF]/50" />
+      <h3 className="mt-14 flex items-center gap-3 font-mono text-[10px] tracking-[0.22em] text-[#0071E3] uppercase">
+        <span aria-hidden="true" className="h-px w-8 bg-[#0071E3]/50" />
         In preparation
       </h3>
 
-      <ul className="mt-8 border-t border-white/[0.06]">
+      <ul className="mt-8 border-t border-border">
         {resources.map((entry) => (
           <li
             key={entry.id}
-            className="grid gap-3 border-b border-white/[0.06] py-7 sm:grid-cols-12 sm:gap-8"
+            className="grid gap-3 border-b border-border py-7 sm:grid-cols-12 sm:gap-8"
           >
             <div className="sm:col-span-5">
-              <p className="font-mono text-[10px] tracking-[0.18em] text-[#5D6784] uppercase">
+              <p className="font-mono text-[10px] tracking-[0.18em] text-[#6E6E73] uppercase">
                 {KIND_LABEL[entry.kind] ?? entry.kind}
               </p>
-              <h4 className="mt-2 font-display text-lg leading-snug font-normal tracking-[-0.01em] text-[#F7F8FF] text-balance">
+              <h4 className="mt-2 font-display text-lg leading-snug font-normal tracking-[-0.01em] text-[#1D1D1F] text-balance">
                 {entry.title}
               </h4>
             </div>
             <div className="sm:col-span-7">
-              <p className="max-w-[520px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty sm:text-[15px]">
+              <p className="max-w-[520px] text-sm leading-[1.7] text-[#555555] text-pretty sm:text-[15px]">
                 {entry.description}
               </p>
-              <span className="mt-4 inline-flex items-center rounded-sm border border-[#242A40] bg-white/[0.02] px-2 py-0.5 font-mono text-[10px] tracking-[0.1em] text-[#6C7A99] uppercase">
+              <span className="mt-4 inline-flex items-center rounded-sm border border-[#D2D2D7] bg-white/[0.02] px-2 py-0.5 font-mono text-[10px] tracking-[0.1em] text-[#6E6E73] uppercase">
                 {draftStatus(entry.status)}
               </span>
             </div>

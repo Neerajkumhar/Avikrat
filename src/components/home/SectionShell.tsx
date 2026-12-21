@@ -23,8 +23,8 @@ interface SectionShellProps {
 }
 
 const toneClasses = {
-  default: 'bg-navy-950',
-  raised: 'bg-navy-900',
+  default: 'bg-white',
+  raised: 'bg-[#F5F5F7]',
 } as const
 
 /**
@@ -57,10 +57,10 @@ export function SectionShell({
   return (
     <section
       id={id}
-      data-theme="dark"
-      className={`relative isolate scroll-mt-20 overflow-hidden text-white ${
+     
+      className={`relative isolate scroll-mt-20 overflow-hidden text-text-primary ${
         toneClasses[tone]
-      } ${rule ? 'border-t border-white/[0.06]' : ''}`}
+      } ${rule ? 'border-t border-border' : ''}`}
     >
       <div
         aria-hidden="true"
@@ -93,12 +93,12 @@ export function SectionShell({
                 <div className="mb-6 flex items-center gap-3">
                   <span
                     aria-hidden="true"
-                    className="h-[5px] w-[5px] bg-[#286BFF] shadow-[0_0_12px_rgba(40,107,255,0.85)]"
+                    className="h-[5px] w-[5px] bg-[#0071E3] shadow-[0_0_12px_rgba(40,107,255,0.85)]"
                   />
                   <p className="font-mono text-[9px] tracking-[0.25em] text-blue-400 uppercase sm:text-[10px]">
                     {index ? <span>{index}</span> : null}
-                    {index && label ? <span className="text-white/25"> / </span> : null}
-                    {label ? <span className="text-white/55">{label}</span> : null}
+                    {index && label ? <span className="text-text-muted"> / </span> : null}
+                    {label ? <span className="text-text-secondary">{label}</span> : null}
                   </p>
                 </div>
               ) : null}

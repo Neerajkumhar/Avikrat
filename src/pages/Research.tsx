@@ -9,6 +9,7 @@ import { ResearchStatusSection } from '../components/research/ResearchStatusSect
 import { ResearchEvaluationSection } from '../components/research/ResearchEvaluationSection'
 import { InitialDemonstrationSection } from '../components/research/InitialDemonstrationSection'
 import { ResearchNotesSection } from '../components/research/ResearchNotesSection'
+import { IconSheetFigure, StateFlowMotif } from '../components/graphics/StateMotif'
 
 /**
  * Research — the programme behind the architecture.
@@ -31,12 +32,13 @@ export default function Research() {
 
   return (
     <div
-      className="flex w-full flex-col text-white"
+      className="flex w-full flex-col text-text-primary"
       style={{ backgroundColor: RESEARCH_SURFACE.base }}
     >
       <ResearchHero />
       <CentralQuestionSection />
       <ResearchPillarsSection />
+      <div className="bg-white"><IconSheetFigure src="/img/08-research-icons.png" alt="" caption="Research areas: state, memory, long context, edge, agents and evaluation." /><StateFlowMotif className="mx-auto w-full max-w-[720px] px-6 pb-10" /></div>
       <ExperimentalProcessSection />
       <ResearchStatusSection />
       <ResearchEvaluationSection />

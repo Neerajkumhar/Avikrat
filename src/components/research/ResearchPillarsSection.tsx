@@ -54,15 +54,15 @@ export function ResearchPillarsSection() {
             <div className="flex items-baseline gap-5">
               <span
                 aria-hidden="true"
-                className="font-display text-[clamp(2.6rem,7vw,3.4rem)] leading-none font-normal tracking-[-0.02em] text-[#398BFF]/60 lg:text-[clamp(48px,3.6vw,64px)]"
+                className="font-display text-[clamp(2.6rem,7vw,3.4rem)] leading-none font-normal tracking-[-0.02em] text-[#0071E3]/60 lg:text-[clamp(48px,3.6vw,64px)]"
               >
                 {pillar.index}
               </span>
-              <h3 className="font-display text-xl leading-[1.15] font-normal tracking-[-0.01em] text-[#F7F8FF] text-balance sm:text-[22px] lg:text-[26px]">
+              <h3 className="font-display text-xl leading-[1.15] font-normal tracking-[-0.01em] text-[#1D1D1F] text-balance sm:text-[22px] lg:text-[26px]">
                 {pillar.title}
               </h3>
             </div>
-            <p className="mt-5 max-w-[440px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+            <p className="mt-5 max-w-[440px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
               {pillar.body}
             </p>
           </article>

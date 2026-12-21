@@ -30,7 +30,7 @@ export default function QwenModel() {
 
   return (
     <div
-      className="flex w-full flex-col text-white"
+      className="flex w-full flex-col text-text-primary"
       style={{ backgroundColor: QWEN_SURFACE.base }}
     >
       <QwenHero />

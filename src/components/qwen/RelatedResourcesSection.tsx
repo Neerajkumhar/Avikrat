@@ -38,28 +38,28 @@ export function RelatedResourcesSection() {
       lede="This demonstration is one thread of a larger research program. Follow it through the architecture, the evaluation framework, or the models overview."
       surface={{ base: QWEN_SURFACE.base, raised: QWEN_SURFACE.secondary, accent: QWEN_SURFACE.accent }}
     >
-      <div className="grid grid-cols-1 gap-px overflow-hidden border border-white/[0.06] bg-white/[0.06] sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-px overflow-hidden border border-border bg-[#F5F5F7] sm:grid-cols-2 lg:grid-cols-3">
         {RESOURCES.map((r, i) => (
           <Link
             key={r.to}
             to={r.to}
-            className="group flex flex-col justify-between gap-8 bg-[#0A0E1C] p-7 transition-colors duration-200 hover:bg-[#0D1020] focus-visible:bg-[#0D1020] focus-visible:outline-none sm:p-8"
+            className="group flex flex-col justify-between gap-8 bg-[#F5F5F7] p-7 transition-colors duration-200 hover:bg-[#F5F5F7] focus-visible:bg-[#F5F5F7] focus-visible:outline-none sm:p-8"
           >
             <div>
-              <p className="font-mono text-[9px] tracking-[0.22em] text-[#5D6784] uppercase">
+              <p className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
                 {String(i + 1).padStart(2, '0')}
               </p>
-              <h3 className="mt-4 font-display text-2xl leading-tight font-normal tracking-[-0.02em] text-[#F7F8FF] transition-colors duration-200 group-hover:text-[#9FB3FF]">
+              <h3 className="mt-4 font-display text-2xl leading-tight font-normal tracking-[-0.02em] text-[#1D1D1F] transition-colors duration-200 group-hover:text-[#0071E3]">
                 {r.title}
               </h3>
-              <p className="mt-3 max-w-[280px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+              <p className="mt-3 max-w-[280px] text-sm leading-[1.7] text-[#555555] text-pretty">
                 {r.body}
               </p>
             </div>
 
             <span
               aria-hidden="true"
-              className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase transition-colors duration-200 group-hover:text-[#9FB3FF]"
+              className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
             >
               Open
               <svg

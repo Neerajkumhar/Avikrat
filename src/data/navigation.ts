@@ -5,17 +5,17 @@ export const navItems: NavItem[] = [
     label: 'Technology',
     to: '/technology',
     children: [
-      { label: 'Architecture Overview', to: '/technology', description: 'Next-generation context-carrying inference runtime' },
-      { label: 'Hardware & Efficiency', to: '/technology', description: 'Memory optimization and compute-saving execution' },
-      { label: 'Benchmarks', to: '/benchmarks', description: 'Empirical verification and latency comparisons' },
+      { label: 'Architecture Overview', to: '/technology', description: 'Persistent-state inference architecture, under research' },
+      { label: 'Hardware & Efficiency', to: '/technology', description: 'How persistent state may reduce memory and compute' },
+      { label: 'Benchmarks', to: '/benchmarks', description: 'Evaluation framework - results pending validation' },
     ],
   },
   {
     label: 'Models',
     to: '/models',
     children: [
-      { label: 'All Models', to: '/models', description: 'Explore supported foundation and open-weight models' },
-      { label: 'Qwen3-1.7B × AVIKRAT', to: '/models/qwen3-1.7b', description: 'Persistent-state inference demonstration' },
+      { label: 'All Models', to: '/models', description: 'Models integrated so far and what is planned' },
+      { label: 'Qwen3-1.7B × AVIKRAT', to: '/models/qwen3-1.7b', description: 'Research prototype - validation in progress' },
     ],
   },
   {
@@ -30,15 +30,15 @@ export const navItems: NavItem[] = [
     label: 'Benchmarks',
     to: '/benchmarks',
     children: [
-      { label: 'Benchmark Suite', to: '/benchmarks#what-we-measure', description: 'Standardized throughput, memory, and TTFT metrics' },
-      { label: 'Context Scaling', to: '/benchmarks#comparison', description: 'Performance curves across increasing prompt lengths' },
+      { label: 'Benchmark Suite', to: '/benchmarks#what-we-measure', description: 'Memory, cost and long-context evaluation framework' },
+      { label: 'Context Scaling', to: '/benchmarks#comparison', description: 'How long-context performance will be measured' },
     ],
   },
   {
     label: 'Research',
     to: '/research',
     children: [
-      { label: 'Research Topics', to: '/research#pillars', description: 'Foundational investigations and architecture specs' },
+      { label: 'Research Topics', to: '/research#pillars', description: 'Research directions and open questions' },
       { label: 'Notes & Status', to: '/research#status', description: 'How ongoing research is documented, evaluated, and validated' },
     ],
   },
@@ -46,8 +46,8 @@ export const navItems: NavItem[] = [
     label: 'Solutions',
     to: '/solutions',
     children: [
-      { label: 'Enterprise Inference', to: '/solutions', description: 'High-throughput dedicated infrastructure' },
-      { label: 'Custom Deployments', to: '/customdeployments', description: 'Discuss on-premise and private cloud requirements' },
+      { label: 'Enterprise Inference', to: '/solutions', description: 'Workload areas under investigation' },
+      { label: 'Custom Deployments', to: '/customdeployments', description: 'Discuss research collaboration and deployment questions' },
       { label: 'Contact Engineering', to: '/contact', description: 'Schedule a deep-tech architecture discussion' },
     ],
   },
@@ -57,7 +57,7 @@ export const navItems: NavItem[] = [
     children: [
       { label: 'About AVIKRAT', to: '/company', description: 'Our mission, team, and foundational principles' },
       { label: 'Interns', to: '/interns', description: 'Students interning with AVIKRAT as AI Model Developers' },
-      { label: 'Resources & Press', to: '/resources', description: 'Documentation, media kit, and publications' },
+      { label: 'Resources & Press', to: '/resources', description: 'Guides, glossary and research notes' },
       { label: 'Contact Us', to: '/contact', description: 'Direct channel to our engineering and founders' },
     ],
   },
@@ -85,7 +85,7 @@ export const footerGroups: FooterGroup[] = [
   {
     title: 'Technology',
     links: [
-      { label: 'Architecture', to: '/technology' },
+      { label: 'Technology', to: '/technology' },
       { label: 'Models', to: '/models' },
       { label: 'Benchmarks', to: '/benchmarks' },
     ],
@@ -107,7 +107,7 @@ export const footerGroups: FooterGroup[] = [
   {
     title: 'Company',
     links: [
-      { label: 'About AVIKRAT', to: '/company' },
+      { label: 'Company', to: '/company' },
       { label: 'Interns', to: '/interns' },
       { label: 'Contact', to: '/contact' },
       { label: 'Privacy', to: '/privacy' },

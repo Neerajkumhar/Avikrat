@@ -15,8 +15,8 @@ import { RESEARCH_SURFACE } from './researchSurface'
 export function ResearchHero() {
   return (
     <section
-      data-theme="dark"
-      className="relative isolate overflow-hidden border-b border-white/[0.06] text-white"
+     
+      className="relative isolate overflow-hidden border-b border-border text-text-primary"
       style={{ backgroundColor: RESEARCH_SURFACE.base }}
     >
       <div
@@ -25,10 +25,6 @@ export function ResearchHero() {
         style={{
           backgroundImage: `linear-gradient(to right, ${RESEARCH_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${RESEARCH_SURFACE.accent}12 1px, transparent 1px)`,
         }}
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-48 top-0 h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(57,143,255,0.14),rgba(134,87,255,0.07)_55%,transparent_72%)] sm:-right-40"
       />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pt-16 pb-14 sm:px-8 sm:pt-24 sm:pb-16 lg:px-12 lg:pt-28 lg:pb-20">
@@ -41,30 +37,30 @@ export function ResearchHero() {
               boxShadow: `0 0 12px ${RESEARCH_SURFACE.accent}80`,
             }}
           />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase sm:text-[10px]">
+          <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
             Avikrat / Research
           </p>
         </div>
 
         <div className="mt-8 grid gap-12 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <div className="lg:col-span-8">
-            <h1 className="font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(1.6rem,7.2vw,2.1rem)] text-[#F7F8FF] sm:text-[clamp(2.8rem,7.4vw,3.6rem)] lg:text-[clamp(52px,4.2vw,64px)]">
+            <h1 className="font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(1.6rem,7.2vw,2.1rem)] text-[#1D1D1F] sm:text-[clamp(2.8rem,7.4vw,3.6rem)] lg:text-[clamp(52px,4.2vw,64px)]">
               The architecture{' '}
               <br className="sm:hidden" />
               is the{' '}
-              <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+              <span className="bg-[#0071E3] bg-clip-text text-transparent">
                 question
               </span>
               .
             </h1>
 
-            <p className="mt-7 max-w-[580px] text-[15px] leading-[1.7] text-[#C4CBE0] text-pretty sm:text-base">
+            <p className="mt-7 max-w-[580px] text-[15px] leading-[1.7] text-[#555555] text-pretty sm:text-base">
               AVIKRAT investigates whether persistent-state architectures can
               make long-context and long-running AI inference more memory- and
               cost-efficient.
             </p>
 
-            <p className="mt-8 max-w-[560px] border-l border-[#398BFF]/50 pl-5 text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+            <p className="mt-8 max-w-[560px] border-l border-[#0071E3]/50 pl-5 text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
               We focus on the architecture, the measurements, and the
               limitations—not claims ahead of evidence.
             </p>
@@ -95,13 +91,13 @@ export function ResearchHero() {
               className="h-[5px] w-[5px]"
               style={{ backgroundColor: RESEARCH_SURFACE.accent }}
             />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6C7A99] uppercase sm:text-[9px]">
+            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
               Direction · persistent state
             </p>
           </div>
           <div className="flex items-center gap-3">
             <span aria-hidden="true" className="h-px w-8 bg-white/10" />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6C7A99] uppercase sm:text-[9px]">
+            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
               Evidence · measured, not claimed
             </p>
           </div>
@@ -134,23 +130,23 @@ function ResearchFieldDiagram() {
     >
       <defs>
         <linearGradient id="rs-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#398BFF" />
-          <stop offset="100%" stopColor="#8657FF" />
+          <stop offset="0%" stopColor="#0071E3" />
+          <stop offset="100%" stopColor="#0071E3" />
         </linearGradient>
         <radialGradient id="rs-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#398BFF" stopOpacity="0.28" />
-          <stop offset="100%" stopColor="#398BFF" stopOpacity="0" />
+          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.28" />
+          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
         </radialGradient>
       </defs>
 
       {/* latent field */}
-      <circle cx="240" cy="232" r="150" fill="none" stroke="#398BFF12" />
-      <circle cx="240" cy="232" r="108" fill="none" stroke="#398BFF10" />
+      <circle cx="240" cy="232" r="150" fill="none" stroke="#0071E312" />
+      <circle cx="240" cy="232" r="108" fill="none" stroke="#0071E310" />
 
-      <text x="40" y="26" fontSize="8" letterSpacing="2.5" fill="#6C7A99">
+      <text x="40" y="26" fontSize="8" letterSpacing="2.5" fill="#6E6E73">
         HISTORICAL CONTEXT
       </text>
-      <text x="440" y="26" textAnchor="end" fontSize="8" letterSpacing="2.5" fill="#6C7A99">
+      <text x="440" y="26" textAnchor="end" fontSize="8" letterSpacing="2.5" fill="#6E6E73">
         RECENT LOCAL
       </text>
 
@@ -172,21 +168,21 @@ function ResearchFieldDiagram() {
       <path
         d="M70 82 C 150 82 160 200 194 220"
         fill="none"
-        stroke="#398BFF"
+        stroke="#0071E3"
         strokeOpacity="0.35"
         strokeWidth="1.2"
       />
       <path
         d="M74 134 C 150 134 168 210 196 226"
         fill="none"
-        stroke="#398BFF"
+        stroke="#0071E3"
         strokeOpacity="0.28"
         strokeWidth="1.2"
       />
       <path
         d="M78 186 C 150 186 176 222 198 230"
         fill="none"
-        stroke="#398BFF"
+        stroke="#0071E3"
         strokeOpacity="0.2"
         strokeWidth="1.2"
       />
@@ -199,16 +195,16 @@ function ResearchFieldDiagram() {
         height="84"
         rx="2"
         fill="none"
-        stroke="#398BFF59"
+        stroke="#0071E359"
         strokeDasharray="3 3"
       />
-      <line x1="362" y1="170" x2="428" y2="170" stroke="#9FB3FF" strokeWidth="1.5" />
-      <line x1="362" y1="192" x2="428" y2="192" stroke="#9FB3FF" strokeWidth="1.5" />
-      <line x1="362" y1="214" x2="428" y2="214" stroke="#9FB3FF" strokeWidth="1.5" />
+      <line x1="362" y1="170" x2="428" y2="170" stroke="#0071E3" strokeWidth="1.5" />
+      <line x1="362" y1="192" x2="428" y2="192" stroke="#0071E3" strokeWidth="1.5" />
+      <line x1="362" y1="214" x2="428" y2="214" stroke="#0071E3" strokeWidth="1.5" />
       <path
         d="M350 192 C 320 192 306 214 288 226"
         fill="none"
-        stroke="#398BFF"
+        stroke="#0071E3"
         strokeOpacity="0.4"
         strokeWidth="1.5"
       />
@@ -222,7 +218,7 @@ function ResearchFieldDiagram() {
           width="68"
           height="68"
           transform="rotate(45)"
-          fill="#0D1020"
+          fill="#F5F5F7"
           stroke="url(#rs-core)"
           strokeWidth="1.5"
         />
@@ -234,38 +230,38 @@ function ResearchFieldDiagram() {
         textAnchor="middle"
         fontSize="9"
         letterSpacing="2"
-        fill="#CFD6FF"
+        fill="#0071E3"
       >
         PERSISTENT STATE
       </text>
 
       {/* decode path */}
-      <line x1="240" y1="280" x2="240" y2="316" stroke="#398BFF80" strokeWidth="1.5" />
-      <path d="M235 316 L240 324 L245 316 Z" fill="#398BFF80" />
+      <line x1="240" y1="280" x2="240" y2="316" stroke="#0071E380" strokeWidth="1.5" />
+      <path d="M235 316 L240 324 L245 316 Z" fill="#0071E380" />
 
-      <rect x="150" y="326" width="180" height="38" rx="2" fill="#398BFF14" stroke="#398BFF80" />
+      <rect x="150" y="326" width="180" height="38" rx="2" fill="#0071E314" stroke="#0071E380" />
       <text
         x="240"
         y="349"
         textAnchor="middle"
         fontSize="10"
         letterSpacing="1.5"
-        fill="#9FB3FF"
+        fill="#0071E3"
       >
         MODEL DECODING
       </text>
 
-      <line x1="240" y1="364" x2="240" y2="392" stroke="#8657FF99" strokeWidth="1.5" />
-      <path d="M235 392 L240 400 L245 392 Z" fill="#8657FF99" />
+      <line x1="240" y1="364" x2="240" y2="392" stroke="#0071E399" strokeWidth="1.5" />
+      <path d="M235 392 L240 400 L245 392 Z" fill="#0071E399" />
 
-      <rect x="165" y="402" width="150" height="34" rx="2" fill="#0D1020" stroke="#8657FF99" />
+      <rect x="165" y="402" width="150" height="34" rx="2" fill="#F5F5F7" stroke="#0071E399" />
       <text
         x="240"
         y="423"
         textAnchor="middle"
         fontSize="10"
         letterSpacing="1.5"
-        fill="#E8EBFF"
+        fill="#1D1D1F"
       >
         NEXT TOKEN
       </text>

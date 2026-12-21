@@ -18,63 +18,63 @@ export function ContextToStateDiagram() {
     >
       <defs>
         <linearGradient id="ci-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#398BFF" />
-          <stop offset="100%" stopColor="#8657FF" />
+          <stop offset="0%" stopColor="#0071E3" />
+          <stop offset="100%" stopColor="#0071E3" />
         </linearGradient>
         <radialGradient id="ci-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#398BFF" stopOpacity="0.28" />
-          <stop offset="100%" stopColor="#398BFF" stopOpacity="0" />
+          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.28" />
+          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
         </radialGradient>
       </defs>
 
       {/* inputs */}
-      <rect x="30" y="26" width="180" height="42" rx="2" fill="#398BFF12" stroke="#398BFF66" />
-      <text x="120" y="52" textAnchor="middle" fontSize="9.5" letterSpacing="1.4" fill="#9FB3FF">
+      <rect x="30" y="26" width="180" height="42" rx="2" fill="#0071E312" stroke="#0071E366" />
+      <text x="120" y="52" textAnchor="middle" fontSize="9.5" letterSpacing="1.4" fill="#0071E3">
         LONG HISTORY
       </text>
 
-      <rect x="250" y="26" width="180" height="42" rx="2" fill="#0D1020" stroke="#242A40" strokeDasharray="4 3" />
-      <text x="340" y="52" textAnchor="middle" fontSize="9.5" letterSpacing="1.4" fill="#A1A9BF">
+      <rect x="250" y="26" width="180" height="42" rx="2" fill="#F5F5F7" stroke="#D2D2D7" strokeDasharray="4 3" />
+      <text x="340" y="52" textAnchor="middle" fontSize="9.5" letterSpacing="1.4" fill="#555555">
         RECENT CONTEXT
       </text>
 
       {/* history -> process once -> core */}
-      <line x1="120" y1="68" x2="120" y2="100" stroke="#398BFF99" strokeWidth="1.5" className={FLOW_PULSE} />
-      <path d="M115 100 L120 108 L125 100 Z" fill="#398BFF99" />
-      <text x="132" y="90" fontSize="8" letterSpacing="1.4" fill="#6C7A99">
+      <line x1="120" y1="68" x2="120" y2="100" stroke="#0071E399" strokeWidth="1.5" className={FLOW_PULSE} />
+      <path d="M115 100 L120 108 L125 100 Z" fill="#0071E399" />
+      <text x="132" y="90" fontSize="8" letterSpacing="1.4" fill="#6E6E73">
         PROCESSED ONCE
       </text>
 
       <circle cx="120" cy="152" r="54" fill="url(#ci-glow)" />
-      <polygon points="160,152 140,117.4 100,117.4 80,152 100,186.6 140,186.6" fill="#0D1020" stroke="url(#ci-core)" strokeWidth="1.5" />
-      <text x="120" y="149" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#CFD6FF">
+      <polygon points="160,152 140,117.4 100,117.4 80,152 100,186.6 140,186.6" fill="#F5F5F7" stroke="url(#ci-core)" strokeWidth="1.5" />
+      <text x="120" y="149" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#0071E3">
         PERSISTENT
       </text>
-      <text x="120" y="161" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#CFD6FF">
+      <text x="120" y="161" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#0071E3">
         STATE
       </text>
 
       {/* recent window straight down */}
-      <line x1="340" y1="68" x2="340" y2="270" stroke="#242A40" strokeWidth="1.5" />
-      <text x="352" y="150" fontSize="8" letterSpacing="1.4" fill="#6C7A99">
+      <line x1="340" y1="68" x2="340" y2="270" stroke="#D2D2D7" strokeWidth="1.5" />
+      <text x="352" y="150" fontSize="8" letterSpacing="1.4" fill="#6E6E73">
         KEPT VERBATIM
       </text>
 
       {/* both into the bounded active window */}
-      <line x1="120" y1="188" x2="120" y2="288" stroke="#398BFF99" strokeWidth="1.5" className={FLOW_PULSE} />
-      <path d="M115 288 L120 296 L125 288 Z" fill="#398BFF99" />
-      <path d="M335 288 L340 296 L345 288 Z" fill="#242A40" />
+      <line x1="120" y1="188" x2="120" y2="288" stroke="#0071E399" strokeWidth="1.5" className={FLOW_PULSE} />
+      <path d="M115 288 L120 296 L125 288 Z" fill="#0071E399" />
+      <path d="M335 288 L340 296 L345 288 Z" fill="#D2D2D7" />
 
-      <rect x="60" y="298" width="340" height="46" rx="2" fill="#398BFF14" stroke="#398BFF80" />
-      <text x="230" y="326" textAnchor="middle" fontSize="10" letterSpacing="1.2" fill="#9FB3FF">
+      <rect x="60" y="298" width="340" height="46" rx="2" fill="#0071E314" stroke="#0071E380" />
+      <text x="230" y="326" textAnchor="middle" fontSize="10" letterSpacing="1.2" fill="#0071E3">
         BOUNDED ACTIVE INFERENCE WINDOW
       </text>
 
-      <line x1="230" y1="344" x2="230" y2="368" stroke="#8657FF99" strokeWidth="1.5" className={FLOW_PULSE} />
-      <path d="M225 368 L230 376 L235 368 Z" fill="#8657FF99" />
+      <line x1="230" y1="344" x2="230" y2="368" stroke="#0071E399" strokeWidth="1.5" className={FLOW_PULSE} />
+      <path d="M225 368 L230 376 L235 368 Z" fill="#0071E399" />
 
-      <rect x="150" y="378" width="160" height="36" rx="2" fill="#0D1020" stroke="#8657FF99" />
-      <text x="230" y="400" textAnchor="middle" fontSize="10" letterSpacing="1.5" fill="#E8EBFF">
+      <rect x="150" y="378" width="160" height="36" rx="2" fill="#F5F5F7" stroke="#0071E399" />
+      <text x="230" y="400" textAnchor="middle" fontSize="10" letterSpacing="1.5" fill="#1D1D1F">
         NEXT TOKEN
       </text>
 

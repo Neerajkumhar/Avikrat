@@ -19,8 +19,8 @@ export function DeploymentFinalCta() {
 
   return (
     <section
-      data-theme="dark"
-      className="relative isolate scroll-mt-20 overflow-hidden border-t border-white/[0.06] text-white"
+     
+      className="relative isolate scroll-mt-20 overflow-hidden border-t border-border text-text-primary"
       style={{ backgroundColor: DEPLOY_SURFACE.base }}
     >
       <div
@@ -29,10 +29,6 @@ export function DeploymentFinalCta() {
         style={{
           backgroundImage: `linear-gradient(to right, ${accent}0D 1px, transparent 1px), linear-gradient(to bottom, ${accent}0D 1px, transparent 1px)`,
         }}
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(134,87,255,0.16),rgba(134,87,255,0.05)_52%,transparent_68%)]"
       />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-24 sm:px-8 sm:py-28 lg:px-12 lg:py-32">
@@ -49,7 +45,7 @@ export function DeploymentFinalCta() {
             Bring the workload. Define the evidence.
           </h2>
 
-          <p className="mx-auto mt-7 max-w-xl text-sm leading-[1.7] text-[#A1A9BF] text-pretty sm:text-[15px]">
+          <p className="mx-auto mt-7 max-w-xl text-sm leading-[1.7] text-[#555555] text-pretty sm:text-[15px]">
             The most useful starting point is a clear description of the
             workload, the constraint, and the question you are trying to answer.
             The rest we can work through together.

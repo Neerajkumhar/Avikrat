@@ -5,36 +5,27 @@ import { contact } from '../../data/contact'
 import { Logo } from '../../assets/logo/Logo'
 import { ExternalLink } from 'lucide-react'
 
-/**
- * Footer.
- *
- * Rides the same navy ground as the section above it, lifted by one step and
- * separated by a single hairline, so it reads as the close of the page rather
- * than a second site. The logo is inverted: it sits on dark now.
- */
+/** Footer - light, consistent on every page. */
 export function Footer() {
   return (
-    <footer
-      data-theme="dark"
-      className="border-t border-white/[0.06] bg-navy-900 text-white"
-    >
+    <footer className="border-t border-border bg-[#F5F5F7] text-text-primary">
       <div className="mx-auto w-full max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="grid gap-x-10 gap-y-12 py-14 lg:grid-cols-12 lg:py-16">
           <div className="lg:col-span-4">
-            <Logo invert />
-            <p className="mt-5 max-w-xs text-sm leading-6 text-slate-400 text-pretty">
+            <Logo />
+            <p className="mt-5 max-w-xs text-sm leading-6 text-text-secondary text-pretty">
               {brand.positioning}
             </p>
-            <p className="mt-6 font-deva text-sm text-white/45">{brand.tagline}</p>
+            <p className="mt-6 font-deva text-sm text-text-muted">{brand.tagline}</p>
 
             {contact.email && (
               <div className="mt-8">
-                <p className="font-display uppercase tracking-[0.24em] text-[10px] text-white/55 mb-3">
+                <p className="font-display uppercase tracking-[0.24em] text-[10px] text-text-muted mb-3">
                   Contact
                 </p>
                 <a
                   href={`mailto:${contact.email}`}
-                  className="text-sm text-slate-400 transition-colors duration-150 hover:text-blue-300"
+                  className="text-sm text-text-secondary transition-colors duration-150 hover:text-accent"
                 >
                   {contact.email}
                 </a>
@@ -49,7 +40,7 @@ export function Footer() {
                     href={profile.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.05] text-white/60 transition-colors hover:bg-white/[0.12] hover:text-white"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-border bg-white text-text-secondary transition-colors hover:border-accent hover:text-accent"
                     aria-label={profile.label}
                   >
                     <ExternalLink className="h-5 w-5" aria-hidden="true" />
@@ -65,7 +56,7 @@ export function Footer() {
               aria-label={group.title}
               className="lg:col-span-2"
             >
-              <h2 className="font-display uppercase tracking-[0.24em] text-[10px] text-white/55">
+              <h2 className="font-display uppercase tracking-[0.24em] text-[10px] text-text-muted">
                 {group.title}
               </h2>
               <ul className="mt-4 space-y-2.5">
@@ -73,7 +64,7 @@ export function Footer() {
                   <li key={link.label}>
                     <Link
                       to={link.to}
-                      className="text-sm text-slate-400 transition-colors duration-150 hover:text-blue-300"
+                      className="text-sm text-text-secondary transition-colors duration-150 hover:text-accent"
                     >
                       {link.label}
                     </Link>
@@ -84,11 +75,11 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="flex flex-col gap-3 border-t border-white/10 py-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-white/40 uppercase">
+        <div className="flex flex-col gap-3 border-t border-border py-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="font-mono text-[11px] tracking-[0.14em] text-text-muted uppercase">
             © {new Date().getFullYear()} {brand.name} — Inference systems
           </p>
-          <p className="font-mono text-[11px] tracking-[0.14em] text-white/40 uppercase">
+          <p className="font-mono text-[11px] tracking-[0.14em] text-text-muted uppercase">
             Built in {brand.location}
           </p>
         </div>

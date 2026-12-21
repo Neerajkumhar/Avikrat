@@ -40,7 +40,7 @@ export function TechSectionShell({
   tone = 'default',
   split = false,
   titleClassName = '',
-  surface = { base: '#050711', raised: '#0A0D1B', accent: '#286BFF' },
+  surface = { base: '#050711', raised: '#0A0D1B', accent: '#0071E3' },
 }: TechSectionShellProps) {
   const headerRef = useRef<HTMLDivElement>(null)
   const bodyRef = useRef<HTMLDivElement>(null)
@@ -52,7 +52,7 @@ export function TechSectionShell({
   return (
     <section
       id={id}
-      className={`relative isolate scroll-mt-20 overflow-hidden border-t border-white/[0.06] text-white`}
+      className={`relative isolate scroll-mt-20 overflow-hidden border-t border-border text-text-primary`}
       style={{ backgroundColor: tone === 'raised' ? raised : base }}
     >
       <div
@@ -74,13 +74,13 @@ export function TechSectionShell({
                 boxShadow: `0 0 12px ${accent}80`,
               }}
             />
-            <p className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase sm:text-[10px]">
+            <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
               {index} — {label}
             </p>
           </div>
 
           <h2
-            className={`font-display text-balance font-normal leading-[1.02] tracking-[-0.02em] text-[clamp(1.5rem,4.6vw,4rem)] text-white ${titleClassName}`}
+            className={`font-display text-balance font-normal leading-[1.02] tracking-[-0.02em] text-[clamp(1.5rem,4.6vw,4rem)] text-text-primary ${titleClassName}`}
           >
             {title}
           </h2>

@@ -52,17 +52,17 @@ export function ResearchStatusSection() {
       titleClassName="text-[clamp(1.5rem,5.4vw,3.6rem)]! sm:text-[clamp(2rem,4.8vw,3.4rem)]! lg:text-[clamp(40px,3.8vw,54px)]!"
       surface={RESEARCH_SURFACE}
     >
-      <div className="border-t border-white/[0.06]">
+      <div className="border-t border-border">
         {rows.map((row) => (
           <div
             key={row.name}
-            className="grid gap-3 border-b border-white/[0.06] py-7 sm:grid-cols-12 sm:items-baseline sm:gap-8"
+            className="grid gap-3 border-b border-border py-7 sm:grid-cols-12 sm:items-baseline sm:gap-8"
           >
             <div className="sm:col-span-7 lg:col-span-8">
-              <h3 className="font-display text-lg leading-snug font-normal tracking-[-0.01em] text-[#F7F8FF] text-balance sm:text-xl">
+              <h3 className="font-display text-lg leading-snug font-normal tracking-[-0.01em] text-[#1D1D1F] text-balance sm:text-xl">
                 {row.name}
               </h3>
-              <p className="mt-2 max-w-[560px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty sm:text-[15px]">
+              <p className="mt-2 max-w-[560px] text-sm leading-[1.7] text-[#555555] text-pretty sm:text-[15px]">
                 {row.detail}
               </p>
             </div>
@@ -70,8 +70,8 @@ export function ResearchStatusSection() {
               <span
                 className={`inline-flex items-center rounded-sm border px-2 py-0.5 font-mono text-[10px] tracking-[0.1em] uppercase ${
                   row.tone === 'active'
-                    ? 'border-[#398BFF]/30 bg-[#398BFF]/10 text-[#9FB3FF]'
-                    : 'border-[#242A40] bg-white/[0.02] text-[#6C7A99]'
+                    ? 'border-[#0071E3]/30 bg-[#0071E3]/10 text-[#0071E3]'
+                    : 'border-[#D2D2D7] bg-white/[0.02] text-[#6E6E73]'
                 }`}
               >
                 {row.status}
@@ -81,7 +81,7 @@ export function ResearchStatusSection() {
         ))}
       </div>
 
-      <p className="mt-8 max-w-[720px] text-sm leading-[1.7] text-[#6C7A99] text-pretty sm:text-[15px]">
+      <p className="mt-8 max-w-[720px] text-sm leading-[1.7] text-[#6E6E73] text-pretty sm:text-[15px]">
         {hiddenStateSimulator.disclaimer}
       </p>
     </TechSectionShell>

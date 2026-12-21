@@ -42,18 +42,18 @@ const ROWS: { metric: string; evaluates: string; m: Metric }[] = [
 const STATUS_CONFIG: Record<DataStatus, { label: string; cls: string; dot: string }> = {
   available: {
     label: 'Verified',
-    cls: 'border-[#398BFF]/40 bg-[#398BFF]/[0.06] text-[#9FB3FF]',
-    dot: 'bg-[#398BFF] shadow-[0_0_8px_rgba(57,143,255,0.7)]',
+    cls: 'border-[#0071E3]/40 bg-[#0071E3]/[0.06] text-[#0071E3]',
+    dot: 'bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.7)]',
   },
   pending: {
     label: 'Pending validation',
-    cls: 'border-[#B9A45C]/40 bg-[#B9A45C]/[0.06] text-[#C9B368]',
-    dot: 'bg-[#B9A45C] shadow-[0_0_8px_rgba(185,164,92,0.7)]',
+    cls: 'border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] text-[#6E6E73]',
+    dot: 'bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]',
   },
   research: {
     label: 'Research stage',
-    cls: 'border-[#8657FF]/40 bg-[#8657FF]/[0.06] text-[#C6B9FF]',
-    dot: 'bg-[#8657FF] shadow-[0_0_8px_rgba(134,87,255,0.7)]',
+    cls: 'border-[#0071E3]/40 bg-[#0071E3]/[0.06] text-[#C6B9FF]',
+    dot: 'bg-[#0071E3] shadow-[0_0_8px_rgba(134,87,255,0.7)]',
   },
 }
 
@@ -66,7 +66,7 @@ function MetricCell({ m }: { m: Metric }) {
 
   if (m.status === 'available' && m.value !== null) {
     return (
-      <span className="font-mono text-[11px] tracking-[0.08em] text-[#F7F8FF]">
+      <span className="font-mono text-[11px] tracking-[0.08em] text-[#1D1D1F]">
         {m.value}
         {m.unit ? ` ${m.unit}` : ''}
       </span>
@@ -106,27 +106,27 @@ export function EvaluationFrameworkSection() {
         <table className="w-full border-collapse">
           <thead>
             <tr className="border-b border-white/[0.14]">
-              <th className="w-[26%] pb-4 text-left font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase">
+              <th className="w-[26%] pb-4 text-left font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
                 Metric
               </th>
-              <th className="w-[46%] pb-4 text-left font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase">
+              <th className="w-[46%] pb-4 text-left font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
                 What it evaluates
               </th>
-              <th className="w-[28%] pb-4 text-left font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase">
+              <th className="w-[28%] pb-4 text-left font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
                 Current status
               </th>
             </tr>
           </thead>
           <tbody>
             {ROWS.map((row) => (
-              <tr key={row.metric} className="border-b border-white/[0.06] align-top">
+              <tr key={row.metric} className="border-b border-border align-top">
                 <td className="py-6 pr-8">
-                  <span className="font-display text-[17px] leading-tight font-normal tracking-[-0.01em] text-[#F7F8FF]">
+                  <span className="font-display text-[17px] leading-tight font-normal tracking-[-0.01em] text-[#1D1D1F]">
                     {row.metric}
                   </span>
                 </td>
                 <td className="py-6 pr-8">
-                  <p className="max-w-[440px] text-[13px] leading-[1.6] text-[#A1A9BF]">
+                  <p className="max-w-[440px] text-[13px] leading-[1.6] text-[#555555]">
                     {row.evaluates}
                   </p>
                 </td>
@@ -144,20 +144,20 @@ export function EvaluationFrameworkSection() {
         {ROWS.map((row) => (
           <li key={row.metric} className="border-t border-white/[0.08] py-6 first:border-t-0 first:pt-0">
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <span className="font-display text-[17px] leading-tight font-normal tracking-[-0.01em] text-[#F7F8FF]">
+              <span className="font-display text-[17px] leading-tight font-normal tracking-[-0.01em] text-[#1D1D1F]">
                 {row.metric}
               </span>
               <MetricCell m={row.m} />
             </div>
-            <p className="mt-3 max-w-[440px] text-[13px] leading-[1.6] text-[#A1A9BF]">
+            <p className="mt-3 max-w-[440px] text-[13px] leading-[1.6] text-[#555555]">
               {row.evaluates}
             </p>
           </li>
         ))}
       </ul>
 
-      <div className="mt-12 flex flex-wrap items-center justify-between gap-6 border-t border-white/[0.06] pt-8">
-        <p className="max-w-[460px] font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#5D6784] uppercase">
+      <div className="mt-12 flex flex-wrap items-center justify-between gap-6 border-t border-border pt-8">
+        <p className="max-w-[460px] font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
           Full methodology, definitions, and measurement conditions live on the
           Benchmarks page.
         </p>

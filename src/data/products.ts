@@ -51,19 +51,19 @@ export const whisperTypeProduct: ProductListing = {
   id: 'whispertype',
   name: 'WhisperType',
   logoSrc: '/img/06-whispertype-icon.png',
-  tagline: 'Coming soon — private beta.',
+  tagline: 'Offline AI voice typing for Windows & Linux.',
   description:
-    'A local voice dictation app for Windows 10 and 11. Hold a push-to-talk key in any application, speak naturally in English or Hinglish, and release to type — processed 100% locally on your PC. WhisperType is a proof of the AVIKRAT inference architecture, not yet released for public use.',
+    'A local voice dictation app for Windows 10 and 11. Hold a push-to-talk key in any application, speak naturally in English or Hinglish, and release to type — processed 100% locally on your PC. WhisperType is an early release from AVIKRAT, available to download for Windows and Linux.',
   version: null,
   creator: 'Neeraj Kumhar',
   poweredBy: 'AVIKRAT',
-  platform: 'Windows 10 / 11 (64-bit)',
+  platform: 'Windows 10 / 11 & Linux (64-bit)',
   installerFileName: 'WhisperType-Setup.exe',
   installerSize: '23.2 MB',
   fullPackSize: '4.13 GB',
   installerUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/WhisperType-Setup.exe',
   linuxInstallerFileName: 'WhisperType-Setup-Linux.run',
-  linuxInstallerSize: '31.1 KB',
+  linuxInstallerSize: '31.1 MB',
   linuxFullPackSize: '4.11 GB',
   linuxInstallerUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/WhisperType-Setup-Linux.run',
   linuxManifestUrl: 'https://huggingface.co/AVIKRAT/Whisper-Type/resolve/main/whispertype-linux-manifest.json',
@@ -93,7 +93,7 @@ export const whisperTypeProduct: ProductListing = {
     {
       title: 'Zero-Dependency Setup',
       description:
-        'No Python, pip, or manual model downloads. The 17.8 MB setup wizard automatically fetches, SHA-256 verifies, and installs everything.',
+        'No Python, pip, or manual model downloads. The 23.2 MB setup wizard automatically fetches, SHA-256 verifies, and installs everything.',
       icon: 'download',
     },
   ],
@@ -147,7 +147,7 @@ export const whisperTypeProduct: ProductListing = {
       step: '01',
       title: 'Download WhisperType-Setup.exe',
       description:
-        'Click Download for Windows to grab the 17.8 MB standalone installer. Windows SmartScreen may ask for confirmation on new releases — click More info → Run anyway.',
+        'Click Download for Windows to grab the 23.2 MB standalone installer. Windows SmartScreen may ask for confirmation on new releases — click More info → Run anyway.',
     },
     {
       step: '02',

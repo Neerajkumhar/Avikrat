@@ -48,28 +48,28 @@ export function InferencePathSection() {
               aria-hidden="true"
               className={`absolute top-[22px] left-0 h-[9px] w-[9px] rounded-[1px] border first:top-0 ${
                 step.core
-                  ? 'border-transparent bg-gradient-to-br from-[#398BFF] to-[#8657FF] shadow-[0_0_12px_rgba(57,143,255,0.7)]'
-                  : 'border-[#398BFF]/60 bg-[#0D1020]'
+                  ? 'border-transparent bg-[#0071E3] shadow-[0_0_12px_rgba(57,143,255,0.7)]'
+                  : 'border-[#0071E3]/60 bg-[#F5F5F7]'
               }`}
             />
-            <p className="font-mono text-[9px] tracking-[0.2em] text-[#5D6784] uppercase">
+            <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
               {String(i + 1).padStart(2, '0')}
             </p>
             <p
               className={`mt-1 font-display text-lg leading-snug font-normal tracking-[-0.02em] ${
                 step.core
-                  ? 'bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent'
-                  : 'text-[#F7F8FF]'
+                  ? 'bg-[#0071E3] bg-clip-text text-transparent'
+                  : 'text-[#1D1D1F]'
               }`}
             >
               {step.label}
             </p>
-            <p className="mt-1 text-[13px] leading-[1.6] text-[#A1A9BF]">{step.detail}</p>
+            <p className="mt-1 text-[13px] leading-[1.6] text-[#555555]">{step.detail}</p>
           </li>
         ))}
       </ol>
 
-      <p className="mt-10 font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#5D6784] uppercase">
+      <p className="mt-10 font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
         Conceptual representation of the persistent-state inference research
         direction — not a documented implementation detail.
       </p>
@@ -87,54 +87,54 @@ function InferenceGraph() {
     >
       <defs>
         <linearGradient id="ip-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#398BFF" />
-          <stop offset="100%" stopColor="#8657FF" />
+          <stop offset="0%" stopColor="#0071E3" />
+          <stop offset="100%" stopColor="#0071E3" />
         </linearGradient>
       </defs>
 
       {/* column headers */}
-      <text x="60" y="34" fontSize="8" letterSpacing="2" fill="#6C7A99">
+      <text x="60" y="34" fontSize="8" letterSpacing="2" fill="#6E6E73">
         01
       </text>
-      <text x="310" y="34" fontSize="8" letterSpacing="2" fill="#6C7A99">
+      <text x="310" y="34" fontSize="8" letterSpacing="2" fill="#6E6E73">
         02
       </text>
-      <text x="560" y="34" fontSize="8" letterSpacing="2" fill="#6C7A99">
+      <text x="560" y="34" fontSize="8" letterSpacing="2" fill="#6E6E73">
         03
       </text>
-      <text x="790" y="34" fontSize="8" letterSpacing="2" fill="#6C7A99">
+      <text x="790" y="34" fontSize="8" letterSpacing="2" fill="#6E6E73">
         06
       </text>
 
       {/* top lane — the historical path, processed once */}
-      <Node x={60} y={56} w={180} label="HISTORICAL CONTEXT" fill="#398BFF12" stroke="#398BFF66" textFill="#9FB3FF" />
+      <Node x={60} y={56} w={180} label="HISTORICAL CONTEXT" fill="#0071E312" stroke="#0071E366" textFill="#0071E3" />
       <Arrow x1={240} y1={78} x2={306} y2={78} />
-      <Node x={310} y={56} w={180} label="CONTEXT PROCESSING" fill="#398BFF1F" stroke="#398BFF80" textFill="#9FB3FF" />
+      <Node x={310} y={56} w={180} label="CONTEXT PROCESSING" fill="#0071E31F" stroke="#0071E380" textFill="#0071E3" />
       <Arrow x1={490} y1={78} x2={556} y2={78} />
-      <Node x={560} y={56} w={180} label="PERSISTENT STATE" stroke="url(#ip-core)" textFill="#CFD6FF" />
+      <Node x={560} y={56} w={180} label="PERSISTENT STATE" stroke="url(#ip-core)" textFill="#0071E3" />
 
       {/* persistent state → decoding */}
-      <line x1="650" y1="100" x2="650" y2="172" stroke="#398BFF80" strokeWidth="1.5" />
-      <path d="M645 172 L650 180 L655 172 Z" fill="#398BFF80" />
-      <text x="664" y="140" fontSize="8" letterSpacing="1.5" fill="#6C7A99">
+      <line x1="650" y1="100" x2="650" y2="172" stroke="#0071E380" strokeWidth="1.5" />
+      <path d="M645 172 L650 180 L655 172 Z" fill="#0071E380" />
+      <text x="664" y="140" fontSize="8" letterSpacing="1.5" fill="#6E6E73">
         RETAINED
       </text>
 
       {/* bottom lane — recent local context joins the retained state */}
-      <Node x={310} y={180} w={180} label="RECENT LOCAL CONTEXT" fill="#398BFF12" stroke="#398BFF59" textFill="#9FB3FF" />
+      <Node x={310} y={180} w={180} label="RECENT LOCAL CONTEXT" fill="#0071E312" stroke="#0071E359" textFill="#0071E3" />
       <Arrow x1={490} y1={202} x2={556} y2={202} />
-      <Node x={560} y={180} w={180} label="MODEL DECODING" fill="#398BFF14" stroke="#398BFF80" textFill="#9FB3FF" />
+      <Node x={560} y={180} w={180} label="MODEL DECODING" fill="#0071E314" stroke="#0071E380" textFill="#0071E3" />
       <Arrow x1={740} y1={202} x2={786} y2={202} />
-      <Node x={790} y={180} w={180} label="NEXT TOKEN" stroke="#8657FF99" textFill="#E8EBFF" />
+      <Node x={790} y={180} w={180} label="NEXT TOKEN" stroke="#0071E399" textFill="#1D1D1F" />
 
       {/* lane notes */}
-      <text x="60" y="128" fontSize="8" letterSpacing="1.5" fill="#5D6784">
+      <text x="60" y="128" fontSize="8" letterSpacing="1.5" fill="#6E6E73">
         PROCESS ONCE
       </text>
-      <text x="310" y="252" fontSize="8" letterSpacing="1.5" fill="#5D6784">
+      <text x="310" y="252" fontSize="8" letterSpacing="1.5" fill="#6E6E73">
         ACTIVE WINDOW
       </text>
-      <text x="60" y="284" fontSize="8" letterSpacing="1.8" fill="#5D6784">
+      <text x="60" y="284" fontSize="8" letterSpacing="1.8" fill="#6E6E73">
         HISTORY RETAINED AS COMPACT STATE — RECENT CONTEXT DECODED LOCALLY
       </text>
     </svg>
@@ -146,9 +146,9 @@ function Node({
   y,
   w,
   label,
-  fill = '#0D1020',
-  stroke = '#242A40',
-  textFill = '#E8EBFF',
+  fill = '#F5F5F7',
+  stroke = '#D2D2D7',
+  textFill = '#1D1D1F',
 }: {
   x: number
   y: number
@@ -179,8 +179,8 @@ function Node({
 function Arrow({ x1, y1, x2, y2 }: { x1: number; y1: number; x2: number; y2: number }) {
   return (
     <>
-      <line x1={x1} y1={y1} x2={x2 - 6} y2={y2} stroke="#398BFF80" strokeWidth="1.5" />
-      <path d={`M${x2 - 6} ${y2 - 3.5} L${x2} ${y2} L${x2 - 6} ${y2 + 3.5} Z`} fill="#398BFF80" />
+      <line x1={x1} y1={y1} x2={x2 - 6} y2={y2} stroke="#0071E380" strokeWidth="1.5" />
+      <path d={`M${x2 - 6} ${y2 - 3.5} L${x2} ${y2} L${x2 - 6} ${y2 + 3.5} Z`} fill="#0071E380" />
     </>
   )
 }

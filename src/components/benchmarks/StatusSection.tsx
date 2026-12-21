@@ -30,23 +30,23 @@ function StatusTag({ status }: { status: MilestoneStatus }) {
   const config: Record<MilestoneStatus, { label: string; cls: string; dot: string }> = {
     defined: {
       label: 'Defined',
-      cls: 'border-[#398BFF]/40 bg-[#398BFF]/[0.06] text-[#9FB3FF]',
-      dot: 'bg-[#398BFF] shadow-[0_0_8px_rgba(57,143,255,0.7)]',
+      cls: 'border-[#0071E3]/40 bg-[#0071E3]/[0.06] text-[#0071E3]',
+      dot: 'bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.7)]',
     },
     developing: {
       label: 'In development',
-      cls: 'border-[#B9A45C]/40 bg-[#B9A45C]/[0.06] text-[#C9B368]',
-      dot: 'bg-[#B9A45C] shadow-[0_0_8px_rgba(185,164,92,0.7)]',
+      cls: 'border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] text-[#6E6E73]',
+      dot: 'bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]',
     },
     pending: {
       label: 'Pending',
-      cls: 'border-[#B9A45C]/40 bg-[#B9A45C]/[0.06] text-[#C9B368]',
-      dot: 'bg-[#B9A45C] shadow-[0_0_8px_rgba(185,164,92,0.7)]',
+      cls: 'border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] text-[#6E6E73]',
+      dot: 'bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]',
     },
     planned: {
       label: 'Planned',
-      cls: 'border-[#2A3350] bg-white/[0.02] text-[#8E9AB2]',
-      dot: 'bg-[#5D6784]',
+      cls: 'border-[#D2D2D7] bg-white/[0.02] text-[#6E6E73]',
+      dot: 'bg-[#6E6E73]',
     },
   }
   const c = config[status]
@@ -84,20 +84,20 @@ export function StatusSection() {
         {MILESTONES.map((m) => (
           <li
             key={m.title}
-            className="flex items-start justify-between gap-6 border-t border-white/[0.06] py-5 first:border-t-0 first:pt-0"
+            className="flex items-start justify-between gap-6 border-t border-border py-5 first:border-t-0 first:pt-0"
           >
             <div className="min-w-0">
-              <h3 className="text-[15px] leading-snug font-medium text-[#F7F8FF]">
+              <h3 className="text-[15px] leading-snug font-medium text-[#1D1D1F]">
                 {m.title}
               </h3>
-              <p className="mt-1 text-[13px] leading-[1.6] text-[#A1A9BF]">{m.body}</p>
+              <p className="mt-1 text-[13px] leading-[1.6] text-[#555555]">{m.body}</p>
             </div>
             <StatusTag status={m.status} />
           </li>
         ))}
       </ul>
 
-      <p className="mt-8 max-w-[560px] font-mono text-[9px] leading-[1.7] tracking-[0.12em] text-[#5D6784] uppercase">
+      <p className="mt-8 max-w-[560px] font-mono text-[9px] leading-[1.7] tracking-[0.12em] text-[#6E6E73] uppercase">
         Status key — defined · in development · pending · planned.
         <br />
         Only the evaluation framework is marked complete.

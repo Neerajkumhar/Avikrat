@@ -27,25 +27,25 @@ export function ModelOverviewSection() {
         />
         <span
           aria-hidden="true"
-          className="absolute top-1/2 left-1/2 hidden h-[9px] w-[9px] -translate-x-1/2 -translate-y-1/2 rotate-45 border border-[#398BFF] bg-[#0D1020] lg:block"
+          className="absolute top-1/2 left-1/2 hidden h-[9px] w-[9px] -translate-x-1/2 -translate-y-1/2 rotate-45 border border-[#0071E3] bg-[#F5F5F7] lg:block"
         />
 
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-24">
           {/* Base model — the constant */}
           <div>
-            <p className="font-mono text-[9px] tracking-[0.22em] text-[#6C7A99] uppercase">
+            <p className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
               01 — Base model
             </p>
-            <h3 className="mt-4 font-display text-xl leading-tight font-normal tracking-[-0.02em] text-[#F7F8FF] sm:text-[26px]">
+            <h3 className="mt-4 font-display text-xl leading-tight font-normal tracking-[-0.02em] text-[#1D1D1F] sm:text-[26px]">
               Base model
             </h3>
-            <p className="mt-4 max-w-[420px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+            <p className="mt-4 max-w-[420px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
               Qwen3-1.7B is the existing language model used for the
               demonstration. Its learned parameters are fixed and used as-is.
             </p>
-            <p className="mt-6 inline-flex items-center gap-2 border border-[#242A40] bg-white/[0.02] px-2.5 py-1">
-              <span aria-hidden="true" className="h-[5px] w-[5px] rounded-[1px] bg-[#5D6784]" />
-              <span className="font-mono text-[9px] tracking-[0.14em] text-[#8E9AB2] uppercase">
+            <p className="mt-6 inline-flex items-center gap-2 border border-[#D2D2D7] bg-white/[0.02] px-2.5 py-1">
+              <span aria-hidden="true" className="h-[5px] w-[5px] rounded-[1px] bg-[#6E6E73]" />
+              <span className="font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
                 Unchanged · trained externally
               </span>
             </p>
@@ -53,23 +53,23 @@ export function ModelOverviewSection() {
 
           {/* AVIKRAT architecture — the explored layer */}
           <div>
-            <p className="font-mono text-[9px] tracking-[0.22em] text-[#9FB3FF] uppercase">
+            <p className="font-mono text-[9px] tracking-[0.22em] text-[#0071E3] uppercase">
               02 — AVIKRAT architecture
             </p>
-            <h3 className="mt-4 bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text font-display text-xl leading-tight font-normal tracking-[-0.02em] text-transparent sm:text-[26px]">
+            <h3 className="mt-4 bg-[#0071E3] bg-clip-text font-display text-xl leading-tight font-normal tracking-[-0.02em] text-transparent sm:text-[26px]">
               AVIKRAT architecture
             </h3>
-            <p className="mt-4 max-w-[440px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+            <p className="mt-4 max-w-[440px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
               A research approach exploring how historical information can be
               processed into a compact persistent representation and combined
               with recent local context during decoding.
             </p>
-            <p className="mt-6 inline-flex items-center gap-2 border border-[#398BFF]/40 bg-[#398BFF]/[0.06] px-2.5 py-1">
+            <p className="mt-6 inline-flex items-center gap-2 border border-[#0071E3]/40 bg-[#0071E3]/[0.06] px-2.5 py-1">
               <span
                 aria-hidden="true"
-                className="h-[5px] w-[5px] rounded-[1px] bg-[#398BFF] shadow-[0_0_8px_rgba(57,143,255,0.7)]"
+                className="h-[5px] w-[5px] rounded-[1px] bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.7)]"
               />
-              <span className="font-mono text-[9px] tracking-[0.14em] text-[#9FB3FF] uppercase">
+              <span className="font-mono text-[9px] tracking-[0.14em] text-[#0071E3] uppercase">
                 Explored · inference layer
               </span>
             </p>
@@ -77,7 +77,7 @@ export function ModelOverviewSection() {
         </div>
       </div>
 
-      <p className="mt-12 max-w-[680px] border-t border-white/[0.06] pt-8 text-[13px] leading-[1.75] text-[#8E9AB2] text-pretty">
+      <p className="mt-12 max-w-[680px] border-t border-border pt-8 text-[13px] leading-[1.75] text-[#6E6E73] text-pretty">
         AVIKRAT is not the base language model. It does not replace Qwen3-1.7B's
         learned parameters — it is an inference architecture applied on top of
         them, and this demonstration is a research exercise, not a released

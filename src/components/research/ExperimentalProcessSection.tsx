@@ -49,19 +49,19 @@ const STAGES: {
 
 const TONE: Record<Tone, { label: string; node: string; text: string }> = {
   established: {
-    label: 'border-[#398BFF]/30 bg-[#398BFF]/10 text-[#9FB3FF]',
-    node: 'border-transparent bg-gradient-to-br from-[#398BFF] to-[#8657FF] shadow-[0_0_14px_rgba(57,143,255,0.7)]',
-    text: 'text-[#F7F8FF]',
+    label: 'border-[#0071E3]/30 bg-[#0071E3]/10 text-[#0071E3]',
+    node: 'border-transparent bg-[#0071E3] shadow-[0_0_14px_rgba(57,143,255,0.7)]',
+    text: 'text-[#1D1D1F]',
   },
   active: {
-    label: 'border-[#398BFF]/30 bg-[#398BFF]/10 text-[#9FB3FF]',
-    node: 'border-[#398BFF] bg-[#0D1020] shadow-[0_0_12px_rgba(57,143,255,0.45)]',
-    text: 'text-[#E8EBFF]',
+    label: 'border-[#0071E3]/30 bg-[#0071E3]/10 text-[#0071E3]',
+    node: 'border-[#0071E3] bg-[#F5F5F7] shadow-[0_0_12px_rgba(57,143,255,0.45)]',
+    text: 'text-[#1D1D1F]',
   },
   pending: {
-    label: 'border-[#242A40] bg-white/[0.02] text-[#6C7A99]',
-    node: 'border-[#2A3350] bg-[#0A0E1C]',
-    text: 'text-[#9AA5BC]',
+    label: 'border-[#D2D2D7] bg-white/[0.02] text-[#6E6E73]',
+    node: 'border-[#D2D2D7] bg-[#F5F5F7]',
+    text: 'text-[#86868B]',
   },
 }
 
@@ -88,7 +88,7 @@ export function ExperimentalProcessSection() {
       <div className="relative">
         <span
           aria-hidden="true"
-          className="absolute top-2 bottom-2 left-[5px] w-px bg-gradient-to-b from-[#398BFF66] via-[#398BFF33] to-transparent"
+          className="absolute top-2 bottom-2 left-[5px] w-px bg-gradient-to-b from-[#0071E366] via-[#0071E333] to-transparent"
         />
 
         <ol className="space-y-10 sm:space-y-12">
@@ -102,7 +102,7 @@ export function ExperimentalProcessSection() {
                 />
                 <div className="grid gap-3 sm:grid-cols-12 sm:gap-8">
                   <div className="sm:col-span-5">
-                    <p className="font-mono text-[10px] tracking-[0.22em] text-[#5D6784] uppercase">
+                    <p className="font-mono text-[10px] tracking-[0.22em] text-[#6E6E73] uppercase">
                       {stage.index}
                     </p>
                     <h3
@@ -112,7 +112,7 @@ export function ExperimentalProcessSection() {
                     </h3>
                   </div>
                   <div className="sm:col-span-7">
-                    <p className="max-w-[520px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+                    <p className="max-w-[520px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
                       {stage.body}
                     </p>
                     <span
@@ -128,7 +128,7 @@ export function ExperimentalProcessSection() {
         </ol>
       </div>
 
-      <p className="mt-12 max-w-[720px] font-mono text-[9px] leading-[1.9] tracking-[0.16em] text-[#5D6784] uppercase sm:text-[10px]">
+      <p className="mt-12 max-w-[720px] font-mono text-[9px] leading-[1.9] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[10px]">
         Status reflects AVIKRAT's current stage — not a claim that later stages
         are complete.
       </p>

@@ -32,7 +32,7 @@ export function StartingPointSection() {
       title={
         <>
           Start with{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             Qwen3-1.7B.
           </span>
         </>
@@ -46,34 +46,34 @@ export function StartingPointSection() {
             {rows.map((row) => (
               <div
                 key={row.label}
-                className="grid gap-1 border-b border-white/[0.06] py-5 sm:grid-cols-[180px_1fr] sm:gap-6"
+                className="grid gap-1 border-b border-border py-5 sm:grid-cols-[180px_1fr] sm:gap-6"
               >
-                <dt className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase sm:pt-0.5">
+                <dt className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:pt-0.5">
                   {row.label}
                 </dt>
-                <dd className="text-sm leading-[1.6] text-[#F7F8FF] text-pretty">
+                <dd className="text-sm leading-[1.6] text-[#1D1D1F] text-pretty">
                   {row.value}
                 </dd>
               </div>
             ))}
 
-            <div className="grid gap-1 border-b border-white/[0.06] py-5 sm:grid-cols-[180px_1fr] sm:gap-6">
-              <dt className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase sm:pt-0.5">
+            <div className="grid gap-1 border-b border-border py-5 sm:grid-cols-[180px_1fr] sm:gap-6">
+              <dt className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:pt-0.5">
                 Status
               </dt>
               <dd className="flex flex-wrap items-center gap-3">
-                <span className="text-sm leading-[1.6] text-[#F7F8FF]">
+                <span className="text-sm leading-[1.6] text-[#1D1D1F]">
                   Research and validation
                 </span>
-                <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-dashed border-[#3A4159] px-2.5 py-1 font-mono text-[8px] tracking-[0.18em] text-[#8C95AE] uppercase">
-                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#4A5470]" />
+                <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-dashed border-[#D2D2D7] px-2.5 py-1 font-mono text-[8px] tracking-[0.18em] text-[#86868B] uppercase">
+                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#86868B]" />
                   Pending validation
                 </span>
               </dd>
             </div>
           </dl>
 
-          <p className="mt-7 max-w-[560px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty">
+          <p className="mt-7 max-w-[560px] text-sm leading-[1.75] text-[#555555] text-pretty">
             The demonstration does not modify the base model's weights. It
             applies the research architecture to an existing model so that any
             future efficiency and quality results can be compared against a
@@ -107,21 +107,21 @@ function ModelLayerDiagram() {
     >
       <defs>
         <linearGradient id="sol-layer" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stopColor="#398BFF" />
-          <stop offset="100%" stopColor="#8657FF" />
+          <stop offset="0%" stopColor="#0071E3" />
+          <stop offset="100%" stopColor="#0071E3" />
         </linearGradient>
         <radialGradient id="sol-layer-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#398BFF" stopOpacity="0.22" />
-          <stop offset="100%" stopColor="#398BFF" stopOpacity="0" />
+          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.22" />
+          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
         </radialGradient>
       </defs>
 
       {/* base model */}
-      <rect x="40" y="30" width="280" height="56" rx="3" fill="#0D1020" stroke="#242A40" />
-      <text x="180" y="54" textAnchor="middle" fontSize="8" letterSpacing="2.5" fill="#6C7A99">
+      <rect x="40" y="30" width="280" height="56" rx="3" fill="#F5F5F7" stroke="#D2D2D7" />
+      <text x="180" y="54" textAnchor="middle" fontSize="8" letterSpacing="2.5" fill="#6E6E73">
         BASE MODEL
       </text>
-      <text x="180" y="72" textAnchor="middle" fontSize="12" letterSpacing="1.5" fill="#E8EBFF">
+      <text x="180" y="72" textAnchor="middle" fontSize="12" letterSpacing="1.5" fill="#1D1D1F">
         QWEN3-1.7B
       </text>
 
@@ -130,19 +130,19 @@ function ModelLayerDiagram() {
         y1="86"
         x2="180"
         y2="104"
-        stroke="#398BFF99"
+        stroke="#0071E399"
         strokeWidth="1.5"
         className={FLOW_PULSE}
       />
-      <path d="M175 104 L180 112 L185 104 Z" fill="#398BFF99" />
+      <path d="M175 104 L180 112 L185 104 Z" fill="#0071E399" />
 
       {/* research layer — highlighted */}
       <circle cx="180" cy="146" r="70" fill="url(#sol-layer-glow)" />
-      <rect x="40" y="116" width="280" height="60" rx="3" fill="#0D1020" stroke="url(#sol-layer)" />
-      <text x="180" y="140" textAnchor="middle" fontSize="8" letterSpacing="2.5" fill="#9FB3FF">
+      <rect x="40" y="116" width="280" height="60" rx="3" fill="#F5F5F7" stroke="url(#sol-layer)" />
+      <text x="180" y="140" textAnchor="middle" fontSize="8" letterSpacing="2.5" fill="#0071E3">
         RESEARCH LAYER
       </text>
-      <text x="180" y="158" textAnchor="middle" fontSize="11" letterSpacing="1.2" fill="#CFD6FF">
+      <text x="180" y="158" textAnchor="middle" fontSize="11" letterSpacing="1.2" fill="#0071E3">
         AVIKRAT PERSISTENT STATE
       </text>
 
@@ -151,11 +151,11 @@ function ModelLayerDiagram() {
         y1="176"
         x2="180"
         y2="194"
-        stroke="#398BFF66"
+        stroke="#0071E366"
         strokeWidth="1.5"
         className={FLOW_PULSE}
       />
-      <path d="M175 194 L180 202 L185 194 Z" fill="#398BFF66" />
+      <path d="M175 194 L180 202 L185 194 Z" fill="#0071E366" />
 
       {/* evaluation */}
       <rect
@@ -164,18 +164,18 @@ function ModelLayerDiagram() {
         width="280"
         height="56"
         rx="3"
-        fill="#398BFF12"
-        stroke="#398BFF59"
+        fill="#0071E312"
+        stroke="#0071E359"
         strokeDasharray="5 4"
       />
-      <text x="180" y="228" textAnchor="middle" fontSize="8" letterSpacing="2.5" fill="#6C7A99">
+      <text x="180" y="228" textAnchor="middle" fontSize="8" letterSpacing="2.5" fill="#6E6E73">
         EVALUATION
       </text>
-      <text x="180" y="246" textAnchor="middle" fontSize="11" letterSpacing="1.2" fill="#9FB3FF">
+      <text x="180" y="246" textAnchor="middle" fontSize="11" letterSpacing="1.2" fill="#0071E3">
         CONTROLLED FRAMEWORK
       </text>
 
-      <text x="180" y="288" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#5D6784">
+      <text x="180" y="288" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#6E6E73">
         WEIGHTS UNCHANGED · ARCHITECTURE UNDER STUDY
       </text>
     </svg>

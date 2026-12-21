@@ -97,7 +97,7 @@ export function ResourceExplorerSection() {
           <div className="lg:max-w-[320px]">
             <label
               htmlFor="resource-search"
-              className="font-mono text-[10px] tracking-[0.22em] text-[#9FB3FF] uppercase"
+              className="font-mono text-[10px] tracking-[0.22em] text-[#0071E3] uppercase"
             >
               Search resources
             </label>
@@ -109,16 +109,16 @@ export function ResourceExplorerSection() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="e.g. context, benchmark, qwen3"
-                className="w-full border border-white/[0.12] bg-[#0A0E1C] px-4 py-3 font-mono text-[12px] tracking-[0.05em] text-[#E8EBFF] placeholder:text-[#5D6784]"
+                className="w-full border border-white/[0.12] bg-[#F5F5F7] px-4 py-3 font-mono text-[12px] tracking-[0.05em] text-[#1D1D1F] placeholder:text-[#6E6E73]"
               />
             </div>
 
             <div
               role="group"
               aria-label="Filter by area"
-              className="mt-8 border-t border-white/[0.06] pt-6"
+              className="mt-8 border-t border-border pt-6"
             >
-              <p className="font-mono text-[10px] tracking-[0.22em] text-[#9FB3FF] uppercase">
+              <p className="font-mono text-[10px] tracking-[0.22em] text-[#0071E3] uppercase">
                 Area
               </p>
               <div className="mt-4 flex flex-wrap gap-2">
@@ -140,9 +140,9 @@ export function ResourceExplorerSection() {
             <div
               role="group"
               aria-label="Filter by material type"
-              className="mt-8 border-t border-white/[0.06] pt-6"
+              className="mt-8 border-t border-border pt-6"
             >
-              <p className="font-mono text-[10px] tracking-[0.22em] text-[#9FB3FF] uppercase">
+              <p className="font-mono text-[10px] tracking-[0.22em] text-[#0071E3] uppercase">
                 Type
               </p>
               <div className="mt-4 flex flex-wrap gap-2">
@@ -160,11 +160,11 @@ export function ResourceExplorerSection() {
         </div>
 
         <div className="lg:col-span-8">
-          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/[0.06] pb-4">
+          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border pb-4">
             <p
               role="status"
               aria-live="polite"
-              className="font-mono text-[10px] tracking-[0.18em] text-[#5D6784] uppercase"
+              className="font-mono text-[10px] tracking-[0.18em] text-[#6E6E73] uppercase"
             >
               {filtered.length} {filtered.length === 1 ? 'resource' : 'resources'}
               {hasFilters ? ` · of ${resourceLibrary.length}` : ''}
@@ -174,7 +174,7 @@ export function ResourceExplorerSection() {
               <button
                 type="button"
                 onClick={clearFilters}
-                className="font-mono text-[10px] tracking-[0.18em] text-[#9FB3FF] uppercase transition-colors duration-150 hover:text-[#CBD8FF]"
+                className="font-mono text-[10px] tracking-[0.18em] text-[#0071E3] uppercase transition-colors duration-150 hover:text-[#0071E3]"
               >
                 Clear filters
               </button>
@@ -187,24 +187,24 @@ export function ResourceExplorerSection() {
                 <li key={item.id}>
                   <Link
                     to={item.href}
-                    className="group grid gap-3 border-b border-white/[0.06] py-6 transition-colors duration-200 hover:bg-white/[0.02] focus-visible:bg-white/[0.03] sm:grid-cols-12 sm:gap-6 sm:px-3"
+                    className="group grid gap-3 border-b border-border py-6 transition-colors duration-200 hover:bg-white/[0.02] focus-visible:bg-[#F5F5F7] sm:grid-cols-12 sm:gap-6 sm:px-3"
                   >
                     <div className="sm:col-span-5">
-                      <p className="font-mono text-[9px] tracking-[0.18em] text-[#6C7A99] uppercase">
+                      <p className="font-mono text-[9px] tracking-[0.18em] text-[#6E6E73] uppercase">
                         {resourceCategoryLabels[item.category]} · {resourceTypeLabels[item.type]}
                       </p>
-                      <h3 className="mt-2 font-display text-lg leading-snug font-normal tracking-[-0.01em] text-[#F7F8FF] text-balance transition-colors duration-200 group-hover:text-[#9FB3FF]">
+                      <h3 className="mt-2 font-display text-lg leading-snug font-normal tracking-[-0.01em] text-[#1D1D1F] text-balance transition-colors duration-200 group-hover:text-[#0071E3]">
                         {item.title}
                       </h3>
                     </div>
 
                     <div className="sm:col-span-7">
-                      <p className="max-w-[520px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+                      <p className="max-w-[520px] text-sm leading-[1.7] text-[#555555] text-pretty">
                         {item.description}
                       </p>
                       <span
                         aria-hidden="true"
-                        className="mt-4 inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase transition-colors duration-200 group-hover:text-[#9FB3FF]"
+                        className="mt-4 inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
                       >
                         Open
                         <svg
@@ -233,10 +233,10 @@ export function ResourceExplorerSection() {
                 className={`h-[5px] w-[5px] ${FLOW_PULSE}`}
                 style={{ backgroundColor: RESOURCES_SURFACE.accent }}
               />
-              <p className="font-display text-2xl leading-tight font-normal tracking-[-0.02em] text-[#F7F8FF]">
+              <p className="font-display text-2xl leading-tight font-normal tracking-[-0.02em] text-[#1D1D1F]">
                 No resources match.
               </p>
-              <p className="max-w-[440px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+              <p className="max-w-[440px] text-sm leading-[1.7] text-[#555555] text-pretty">
                 Nothing in the index matches
                 {query.trim() ? ` “${query.trim()}”` : ' these filters'}. Try a
                 broader term, choose a different area, or clear the filters to see
@@ -271,8 +271,8 @@ function Chip({
       onClick={onClick}
       className={`rounded-full border px-3 py-1.5 font-mono text-[10px] tracking-[0.1em] uppercase transition-colors duration-150 ${
         active
-          ? 'border-[#398BFF] bg-[#398BFF]/12 text-[#CBD8FF]'
-          : 'border-white/[0.12] bg-white/[0.02] text-[#8C97B4] hover:border-white/25 hover:text-[#C4CBE0]'
+          ? 'border-[#0071E3] bg-[#0071E3]/12 text-[#0071E3]'
+          : 'border-white/[0.12] bg-white/[0.02] text-[#86868B] hover:border-white/25 hover:text-[#555555]'
       }`}
     >
       {children}

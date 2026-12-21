@@ -19,7 +19,7 @@ interface SearchEntry {
 const SEARCH_DATA: SearchEntry[] = [
   {
     title: 'Technology & Architecture',
-    description: 'Inference runtime and memory optimization engine for long context',
+    description: 'Persistent-state inference architecture - research and validation stage',
     category: 'Technology',
     to: '/technology',
     icon: Cpu,
@@ -32,8 +32,8 @@ const SEARCH_DATA: SearchEntry[] = [
     icon: Cpu,
   },
   {
-    title: 'All Models',
-    description: 'Explore our catalog of supported foundation models and architectures',
+    title: 'Models',
+    description: 'Models integrated so far - Qwen3-1.7B research prototype',
     category: 'Models',
     to: '/models',
     icon: Layers,
@@ -61,17 +61,10 @@ const SEARCH_DATA: SearchEntry[] = [
   },
   {
     title: 'Research & Publications',
-    description: 'Foundational investigations and deep-tech architecture specifications',
+    description: 'Research directions, open questions and status',
     category: 'Research',
     to: '/research',
     icon: BookOpen,
-  },
-  {
-    title: 'Solutions & Applications',
-    description: 'Workload areas where efficient inference may matter — areas of investigation, not shipped products.',
-    category: 'Solutions',
-    to: '/solutions',
-    icon: Layers,
   },
   {
     title: 'About AVIKRAT',
@@ -88,15 +81,15 @@ const SEARCH_DATA: SearchEntry[] = [
     icon: Users,
   },
   {
-    title: 'Resources & Press',
-    description: 'Documentation, media kit, and architectural whitepapers',
+    title: 'Resources',
+    description: 'Guides, glossary and research notes',
     category: 'Company',
     to: '/resources',
     icon: FileText,
   },
   {
     title: 'Contact Engineering',
-    description: 'Direct inquiry channel to discuss deployment or research partnerships',
+    description: 'Contact AVIKRAT about research collaboration and partnerships',
     category: 'Contact',
     to: '/contact',
     icon: ArrowRight,
@@ -171,34 +164,34 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
       role="dialog"
       aria-modal="true"
       aria-label="Search AVIKRAT"
-      data-theme="dark"
+     
     >
       <div
-        className="w-full max-w-xl overflow-hidden rounded-2xl bg-navy-900 shadow-2xl shadow-black/50 border border-white/10 transition-all animate-in fade-in zoom-in-95 duration-150"
+        className="w-full max-w-xl overflow-hidden rounded-2xl bg-[#F5F5F7] shadow-2xl shadow-black/50 border border-border transition-all animate-in fade-in zoom-in-95 duration-150"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Search Input Bar */}
-        <div className="flex items-center gap-3 border-b border-white/10 px-4 py-3.5">
-          <Search className="h-5 w-5 text-white/40 shrink-0" />
+        <div className="flex items-center gap-3 border-b border-border px-4 py-3.5">
+          <Search className="h-5 w-5 text-text-muted shrink-0" />
           <input
             ref={inputRef}
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search technology, models, benchmarks, research..."
-            className="w-full bg-transparent text-sm text-white placeholder-white/40 outline-none"
+            className="w-full bg-transparent text-sm text-text-primary placeholder-text-muted outline-none"
           />
           {query ? (
             <button
               type="button"
               onClick={() => setQuery('')}
-              className="rounded p-1 text-white/40 hover:text-white"
+              className="rounded p-1 text-text-muted hover:text-text-primary"
               aria-label="Clear query"
             >
               <X className="h-4 w-4" />
             </button>
           ) : (
-            <kbd className="hidden sm:inline-flex items-center px-2 py-0.5 text-[11px] font-medium text-white/40 bg-white/5 rounded border border-white/10">
+            <kbd className="hidden sm:inline-flex items-center px-2 py-0.5 text-[11px] font-medium text-text-muted bg-[#F5F5F7] rounded border border-border">
               ESC
             </kbd>
           )}
@@ -226,20 +219,20 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
                     onMouseEnter={() => setSelectedIndex(idx)}
                     className={`flex w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-left text-sm transition-colors ${
                       isSelected
-                        ? 'bg-white/[0.07] text-white'
+                        ? 'bg-[#EEF5FE] text-text-primary'
                         : 'text-slate-300 hover:bg-white/[0.04]'
                     }`}
                   >
                     <div className="flex items-center gap-3 min-w-0">
                       <div
                         className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${
-                          isSelected ? 'bg-blue-500 text-white' : 'bg-white/[0.06] text-white/60'
+                          isSelected ? 'bg-[#0071E3] text-white' : 'bg-[#F5F5F7] text-text-secondary'
                         }`}
                       >
                         <IconComponent className="h-4 w-4" />
                       </div>
                       <div className="truncate">
-                        <div className="font-medium text-white truncate">
+                        <div className="font-medium text-text-primary truncate">
                           {item.title}
                         </div>
                         <div className="text-xs text-slate-400 truncate">
@@ -247,7 +240,7 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
                         </div>
                       </div>
                     </div>
-                    <span className="ml-3 shrink-0 text-[11px] font-medium tracking-wide uppercase text-white/40">
+                    <span className="ml-3 shrink-0 text-[11px] font-medium tracking-wide uppercase text-text-muted">
                       {item.category}
                     </span>
                   </button>
@@ -258,7 +251,7 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
         </div>
 
         {/* Footer info */}
-        <div className="flex items-center justify-between border-t border-white/10 bg-white/[0.03] px-4 py-2 text-xs text-white/40">
+        <div className="flex items-center justify-between border-t border-border bg-[#F5F5F7] px-4 py-2 text-xs text-text-muted">
           <span>Navigate with arrows and Enter</span>
           <span className="font-mono text-[11px]">AVIKRAT</span>
         </div>

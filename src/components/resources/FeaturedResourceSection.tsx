@@ -18,8 +18,8 @@ export function FeaturedResourceSection() {
 
   return (
     <section
-      data-theme="dark"
-      className="relative isolate overflow-hidden border-t border-white/[0.06] text-white"
+     
+      className="relative isolate overflow-hidden border-t border-border text-text-primary"
       style={{ backgroundColor: RESOURCES_SURFACE.base }}
     >
       <div
@@ -28,10 +28,6 @@ export function FeaturedResourceSection() {
         style={{
           backgroundImage: `linear-gradient(to right, ${RESOURCES_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${RESOURCES_SURFACE.accent}12 1px, transparent 1px)`,
         }}
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-40 top-1/4 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(134,87,255,0.13),transparent_70%)]"
       />
 
       <div
@@ -49,23 +45,23 @@ export function FeaturedResourceSection() {
                   boxShadow: `0 0 12px ${RESOURCES_SURFACE.violet}80`,
                 }}
               />
-              <p className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase sm:text-[10px]">
+              <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
                 Featured / Architecture
               </p>
             </div>
 
-            <h2 className="mt-6 font-display font-normal leading-[1.05] tracking-[-0.02em] text-[clamp(1.7rem,5.6vw,3.4rem)] text-[#F7F8FF] text-balance sm:text-[clamp(2.1rem,5vw,3.2rem)] lg:text-[clamp(40px,3.8vw,56px)]">
+            <h2 className="mt-6 font-display font-normal leading-[1.05] tracking-[-0.02em] text-[clamp(1.7rem,5.6vw,3.4rem)] text-[#1D1D1F] text-balance sm:text-[clamp(2.1rem,5vw,3.2rem)] lg:text-[clamp(40px,3.8vw,56px)]">
               A different way to think about inference state.
             </h2>
 
-            <p className="mt-6 max-w-[560px] text-[15px] leading-[1.75] text-[#C4CBE0] text-pretty">
+            <p className="mt-6 max-w-[560px] text-[15px] leading-[1.75] text-[#555555] text-pretty">
               A conventional model re-reads its whole context on every step, so
               the cost of memory and compute grows with the conversation. AVIKRAT
               explores processing that history once and carrying it forward as a
               compact persistent state.
             </p>
 
-            <p className="mt-5 max-w-[560px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+            <p className="mt-5 max-w-[560px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
               This is the idea the rest of the library elaborates. Start with the
               architecture, then follow it into the research that tests it.
             </p>
@@ -112,20 +108,20 @@ function FeaturedStateDiagram() {
     >
       <defs>
         <linearGradient id="feat-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#398BFF" />
-          <stop offset="100%" stopColor="#8657FF" />
+          <stop offset="0%" stopColor="#0071E3" />
+          <stop offset="100%" stopColor="#0071E3" />
         </linearGradient>
         <radialGradient id="feat-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#8657FF" stopOpacity="0.3" />
-          <stop offset="100%" stopColor="#8657FF" stopOpacity="0" />
+          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.3" />
+          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
         </radialGradient>
       </defs>
 
       {/* Conventional path */}
-      <text x="20" y="20" fontSize="8" letterSpacing="2.5" fill="#6C7A99">
+      <text x="20" y="20" fontSize="8" letterSpacing="2.5" fill="#6E6E73">
         CONVENTIONAL
       </text>
-      <text x="20" y="38" fontSize="9" letterSpacing="1" fill="#8C97B4">
+      <text x="20" y="38" fontSize="9" letterSpacing="1" fill="#86868B">
         context re-read every step
       </text>
       {ticks.map((_, i) => (
@@ -136,11 +132,11 @@ function FeaturedStateDiagram() {
           width="2.5"
           height="18"
           rx="0.5"
-          fill="#5D6784"
+          fill="#6E6E73"
           opacity={0.4 + (i / 21) * 0.45}
         />
       ))}
-      <line x1="20" y1="84" x2="480" y2="84" stroke="#242A40" strokeWidth="1" />
+      <line x1="20" y1="84" x2="480" y2="84" stroke="#D2D2D7" strokeWidth="1" />
 
       {/* the shift */}
       <line
@@ -148,34 +144,34 @@ function FeaturedStateDiagram() {
         y1="96"
         x2="250"
         y2="130"
-        stroke="#8657FF99"
+        stroke="#0071E399"
         strokeWidth="1.5"
         className={FLOW_PULSE}
       />
-      <path d="M244 130 L250 140 L256 130 Z" fill="#8657FF99" />
-      <text x="266" y="120" fontSize="8" letterSpacing="1.6" fill="#9FB3FF">
+      <path d="M244 130 L250 140 L256 130 Z" fill="#0071E399" />
+      <text x="266" y="120" fontSize="8" letterSpacing="1.6" fill="#0071E3">
         PROCESS ONCE
       </text>
 
       {/* AVIKRAT path */}
-      <text x="20" y="170" fontSize="8" letterSpacing="2.5" fill="#6C7A99">
+      <text x="20" y="170" fontSize="8" letterSpacing="2.5" fill="#6E6E73">
         AVIKRAT
       </text>
-      <text x="20" y="188" fontSize="9" letterSpacing="1" fill="#8C97B4">
+      <text x="20" y="188" fontSize="9" letterSpacing="1" fill="#86868B">
         compact state carried forward
       </text>
 
       <circle cx="120" cy="248" r="46" fill="url(#feat-glow)" />
       <polygon
         points="120,212 156,248 120,284 84,248"
-        fill="#0D1020"
+        fill="#F5F5F7"
         stroke="url(#feat-core)"
         strokeWidth="1.5"
       />
-      <text x="120" y="246" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#CFD6FF">
+      <text x="120" y="246" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#0071E3">
         PERSISTENT
       </text>
-      <text x="120" y="258" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#CFD6FF">
+      <text x="120" y="258" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#0071E3">
         STATE
       </text>
 
@@ -184,11 +180,11 @@ function FeaturedStateDiagram() {
         y1="248"
         x2="196"
         y2="248"
-        stroke="#398BFF99"
+        stroke="#0071E399"
         strokeWidth="1.5"
         className={FLOW_PULSE}
       />
-      <path d="M196 243 L204 248 L196 253 Z" fill="#398BFF99" />
+      <path d="M196 243 L204 248 L196 253 Z" fill="#0071E399" />
 
       <rect
         x="210"
@@ -196,22 +192,22 @@ function FeaturedStateDiagram() {
         width="130"
         height="44"
         rx="2"
-        fill="#398BFF12"
-        stroke="#398BFF59"
+        fill="#0071E312"
+        stroke="#0071E359"
         strokeDasharray="4 3"
       />
-      <text x="275" y="245" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#9FB3FF">
+      <text x="275" y="245" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#0071E3">
         RECENT CONTEXT
       </text>
-      <text x="275" y="258" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#6C7A99">
+      <text x="275" y="258" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#6E6E73">
         WINDOW (BOUNDED)
       </text>
 
-      <line x1="20" y1="308" x2="480" y2="308" stroke="#242A40" strokeWidth="1" />
-      <text x="250" y="342" textAnchor="middle" fontSize="8.5" letterSpacing="1.4" fill="#9FB3FF">
+      <line x1="20" y1="308" x2="480" y2="308" stroke="#D2D2D7" strokeWidth="1" />
+      <text x="250" y="342" textAnchor="middle" fontSize="8.5" letterSpacing="1.4" fill="#0071E3">
         COST SET ONCE · NOT PER STEP
       </text>
-      <text x="250" y="372" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#5D6784">
+      <text x="250" y="372" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#6E6E73">
         A RESEARCH DIRECTION · NOT MEASURED RESULTS
       </text>
     </svg>

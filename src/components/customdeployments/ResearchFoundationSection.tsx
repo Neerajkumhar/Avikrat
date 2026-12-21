@@ -29,7 +29,7 @@ export function ResearchFoundationSection() {
       title={
         <>
           Start with a{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             measurable baseline.
           </span>
         </>
@@ -43,10 +43,10 @@ export function ResearchFoundationSection() {
           <dl className="divide-y divide-white/[0.08] border-y border-white/[0.08]">
             {FOCUS.map((row) => (
               <div key={row.label} className="flex flex-col gap-1.5 py-4 sm:flex-row sm:gap-6">
-                <dt className="w-40 shrink-0 font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase sm:pt-0.5">
+                <dt className="w-40 shrink-0 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase sm:pt-0.5">
                   {row.label}
                 </dt>
-                <dd className="text-sm leading-[1.6] text-[#F7F8FF] text-pretty">{row.value}</dd>
+                <dd className="text-sm leading-[1.6] text-[#1D1D1F] text-pretty">{row.value}</dd>
               </div>
             ))}
           </dl>
@@ -61,17 +61,17 @@ export function ResearchFoundationSection() {
         </div>
 
         <div className="lg:col-span-6">
-          <div className="rounded-sm border border-white/[0.08] bg-[#0D1020] p-6 sm:p-8">
-            <p className="font-mono text-[9px] tracking-[0.22em] text-[#6C7A99] uppercase">
+          <div className="rounded-sm border border-white/[0.08] bg-[#F5F5F7] p-6 sm:p-8">
+            <p className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
               What the baseline gives us
             </p>
-            <p className="mt-5 text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+            <p className="mt-5 text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
               With a known open-weight model as the starting point, the question
               becomes empirical: how does the architecture behave on a real
               workload, and how does that compare with the conventional path run
               under the same conditions?
             </p>
-            <p className="mt-4 text-sm leading-[1.75] text-[#8C95AE] text-pretty">
+            <p className="mt-4 text-sm leading-[1.75] text-[#86868B] text-pretty">
               AVIKRAT does not claim to have trained this model, and the
               architecture does not replace its weights — it changes how context
               and state are carried around them.

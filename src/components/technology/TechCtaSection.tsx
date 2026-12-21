@@ -11,7 +11,7 @@ export function TechCtaSection() {
       }
       lede="The architecture is in research. Follow the work, evaluate the approach, and be part of what comes next."
       primary={{ to: '/research', label: 'Explore the Research' }}
-      secondary={{ to: '/models/qwen3-1.7b', label: 'Try AVIKRAT' }}
+      secondary={{ to: '/models/qwen3-1.7b', label: 'See the prototype' }}
     />
   )
 }

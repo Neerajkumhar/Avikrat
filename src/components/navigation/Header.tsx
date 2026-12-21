@@ -48,15 +48,15 @@ export function Header() {
           <Link
             to="/"
             aria-label="AVIKRAT home"
-            className="flex shrink-0 items-center justify-self-start min-w-[180px] transition-opacity duration-150 hover:opacity-90"
+            className="flex shrink-0 items-center justify-self-start w-[150px] sm:w-[170px] lg:w-[190px] transition-opacity duration-150 hover:opacity-90"
           >
-            <Logo imgClassName="h-6 sm:h-7 md:h-8" />
+            <Logo imgClassName="h-6 lg:h-7" />
           </Link>
 
           {/* Center: primary navigation (desktop) */}
           <nav
             aria-label="Primary"
-            className="hidden min-w-0 flex items-center justify-center gap-4 lg:flex lg:gap-5 xl:gap-8"
+            className="hidden min-w-0 flex items-center justify-center gap-4 lg:flex lg:gap-4 xl:gap-6"
           >
             {navItems.map((item, index) => {
               const alignRight = index >= navItems.length - 1
@@ -65,7 +65,7 @@ export function Header() {
                   <NavLink
                     to={item.to}
                     className={({ isActive }) =>
-                      `inline-flex items-center gap-1.5 text-[13px] font-medium uppercase tracking-[0.08em] transition-colors duration-150 ${
+                      `inline-flex items-center gap-1.5 text-[12px] xl:text-[13px] font-medium uppercase tracking-[0.08em] transition-colors duration-150 ${
                         isActive
                           ? 'text-text-primary'
                           : 'text-text-primary/80 hover:text-text-primary'
@@ -126,10 +126,10 @@ export function Header() {
                 <Search className="h-[18px] w-[18px]" strokeWidth={1.8} aria-hidden="true" />
               </button>
 
-              {/* Try AVIKRAT Button with Wave Graphic */}
+              {/* Primary CTA */}
               <Link
                 to={primaryCta.to}
-                className="group relative inline-flex h-12 shrink-0 items-center justify-center gap-2 overflow-hidden whitespace-nowrap rounded-lg bg-text-primary px-5 pl-5 text-text-inverse transition-[filter,box-shadow,transform] duration-150 hover:bg-black hover:shadow-[0_4px_18px_rgba(0,0,0,0.25)] active:scale-[0.98]"
+                className="group relative inline-flex h-12 shrink-0 items-center justify-center gap-2 overflow-hidden whitespace-nowrap rounded-lg bg-text-primary px-4 text-text-inverse transition-[filter,box-shadow,transform] duration-150 hover:bg-black hover:shadow-[0_4px_18px_rgba(0,0,0,0.25)] active:scale-[0.98]"
               >
                 <span className="relative z-10 flex items-center gap-2">
                   <span className="font-display uppercase tracking-[0.18em] text-xs">

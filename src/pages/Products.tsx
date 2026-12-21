@@ -23,7 +23,7 @@ export default function Products() {
 
   useSeo({
     title: product.name,
-    description: `${product.name}: ${product.tagline} Created by ${product.creator}, powered by ${brand.name}. A proof of the AVIKRAT inference architecture, not yet released for public use.`,
+    description: `${product.name}: ${product.tagline} Created by ${product.creator}, powered by ${brand.name}. Early release: download for Windows (23.2 MB) and Linux (31.1 MB). Runs entirely on your device.`,
     path: '/products',
   })
 
@@ -59,7 +59,7 @@ export default function Products() {
                   alt={`${product.name} logo`}
                   width={76}
                   height={76}
-                  className="h-16 w-16 shrink-0 rounded-2xl shadow-[0_10px_28px_rgba(94,92,230,0.22)] sm:h-[76px] sm:w-[76px]"
+                  className="h-16 w-16 shrink-0 rounded-2xl shadow-[0_10px_28px_rgba(0,113,227,0.18)] sm:h-[76px] sm:w-[76px]"
                 />
                 <div>
                   {product.version && (
@@ -103,24 +103,26 @@ export default function Products() {
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
-                  href="/contact"
+                  href={product.installerUrl ?? '/contact'}
                   className="btn-solid inline-flex min-h-12 items-center justify-center gap-2.5 px-6 text-sm font-medium shadow-[0_6px_22px_rgba(0,0,0,0.16)] active:scale-[0.98]"
                 >
-                  <span>Request beta access</span>
+                  <Download className="h-4 w-4" aria-hidden="true" />
+                  <span>Download for Windows ({product.installerSize})</span>
                 </a>
 
                 <a
-                  href="/research"
+                  href={product.linuxInstallerUrl ?? '/contact'}
                   className="btn-glass inline-flex min-h-12 items-center justify-center gap-2 px-5 text-sm font-medium active:scale-[0.98]"
                 >
-                  <span>Read the research</span>
+                  <Download className="h-4 w-4" aria-hidden="true" />
+                  <span>Download for Linux ({product.linuxInstallerSize})</span>
                 </a>
               </div>
 
               <p className="mt-3 text-xs text-text-muted">
-                WhisperType is not yet released for public use. It is a proof of
-                the AVIKRAT inference architecture. To request private beta
-                access, contact engineering.
+                Early release. Downloads are hosted on Hugging Face; the
+                setup wizard fetches the model pack and verifies it with
+                SHA-256 before installing.
               </p>
             </div>
 
@@ -145,7 +147,7 @@ export default function Products() {
                   </div>
                 </div>
                 <span className="rounded-full border border-border bg-surface-raised px-3 py-1 font-mono text-[10px] text-text-secondary uppercase">
-                  Coming soon
+                  Early release
                 </span>
               </div>
 
@@ -165,6 +167,14 @@ export default function Products() {
                   <dd className="font-medium text-text-primary">
                     CUDA (float16) / CPU (int8)
                   </dd>
+                </div>
+                <div className="flex items-center justify-between py-3">
+                  <dt className="text-text-secondary">Windows installer</dt>
+                  <dd className="font-medium text-text-primary">{product.installerSize}</dd>
+                </div>
+                <div className="flex items-center justify-between py-3">
+                  <dt className="text-text-secondary">Linux build</dt>
+                  <dd className="font-medium text-text-primary">{product.linuxInstallerSize}</dd>
                 </div>
                 <div className="flex items-center justify-between py-3">
                   <dt className="text-text-secondary">Publisher</dt>
@@ -228,10 +238,12 @@ export default function Products() {
             </p>
           </div>
           <a
-            href="/contact"
+            href={product.repoUrl ?? '/contact'}
+            target="_blank"
+            rel="noopener noreferrer"
             className="btn-accent inline-flex min-h-11 items-center gap-2 px-5 text-sm font-medium"
           >
-            <span>Request beta access</span>
+            <span>View on Hugging Face</span>
           </a>
         </div>
 
@@ -265,9 +277,9 @@ export default function Products() {
 
       <TechCtaBrand
         eyebrowTitle="Get started"
-        title="Request private beta access."
-        lede={`WhisperType is a proof of the AVIKRAT inference architecture, not yet released for public use. Contact ${product.creator} to request beta access.`}
-        primary={{ to: '/contact', label: 'Contact Engineering' }}
+        title="Download WhisperType."
+        lede={`WhisperType is AVIKRAT's offline voice-typing product, built by ${product.creator}. Early release for Windows and Linux - your voice never leaves your device.`}
+        primary={{ to: '/contact', label: 'Contact AVIKRAT' }}
         secondary={{ to: '/research', label: 'Read the Research' }}
         titleClassName="text-[clamp(1.25rem,5.4vw,1.5rem)] sm:text-4xl lg:text-[clamp(42px,4vw,52px)]"
       />

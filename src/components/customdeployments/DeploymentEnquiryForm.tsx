@@ -107,7 +107,7 @@ function initialFromConfig(config: DeploymentConfig): FormValues {
   }
 }
 
-const labelClass = 'block text-[11px] font-medium uppercase tracking-[0.14em] text-[#A1A9BF]'
+const labelClass = 'block text-[11px] font-medium uppercase tracking-[0.14em] text-[#555555]'
 
 interface Props {
   /** Configuration chosen in section 04; used to pre-fill the technical fields. */
@@ -225,23 +225,23 @@ export function DeploymentEnquiryForm({ config }: Props) {
         tabIndex={-1}
         role="status"
         aria-live="polite"
-        className="flex flex-col justify-center rounded-sm border border-white/[0.1] bg-[#0D1020] p-8 text-center outline-none sm:p-10"
+        className="flex flex-col justify-center rounded-sm border border-white/[0.1] bg-[#F5F5F7] p-8 text-center outline-none sm:p-10"
       >
         <span
           aria-hidden="true"
-          className="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-[#398BFF]/40 bg-[#398BFF]/10"
+          className="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-[#0071E3]/40 bg-[#0071E3]/10"
         >
-          <CheckCircle2 className="h-6 w-6 text-[#9FB3FF]" strokeWidth={1.6} />
+          <CheckCircle2 className="h-6 w-6 text-[#0071E3]" strokeWidth={1.6} />
         </span>
-        <h3 className="mt-6 font-display text-2xl tracking-[-0.01em] text-[#F7F8FF]">
+        <h3 className="mt-6 font-display text-2xl tracking-[-0.01em] text-[#1D1D1F]">
           Enquiry received
         </h3>
-        <p className="mx-auto mt-3 max-w-sm text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+        <p className="mx-auto mt-3 max-w-sm text-sm leading-[1.7] text-[#555555] text-pretty">
           Thank you — your enquiry was accepted. We'll follow up at the email
           address you provided.
         </p>
         {reference ? (
-          <p className="mt-5 font-mono text-[10px] tracking-[0.2em] text-[#6C7A99] uppercase">
+          <p className="mt-5 font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Reference · {reference}
           </p>
         ) : null}
@@ -252,7 +252,7 @@ export function DeploymentEnquiryForm({ config }: Props) {
               setStatus('idle')
               setReference('')
             }}
-            className="font-mono text-[10px] tracking-[0.2em] text-[#9FB3FF] uppercase underline-offset-4 transition-colors hover:text-[#F7F8FF] hover:underline"
+            className="font-mono text-[10px] tracking-[0.2em] text-[#0071E3] uppercase underline-offset-4 transition-colors hover:text-[#1D1D1F] hover:underline"
           >
             Submit another enquiry
           </button>
@@ -268,34 +268,34 @@ export function DeploymentEnquiryForm({ config }: Props) {
       ref={formRef}
       noValidate
       onSubmit={handleSubmit}
-      className="rounded-sm border border-white/[0.1] bg-[#0D1020] p-6 sm:p-8"
+      className="rounded-sm border border-white/[0.1] bg-[#F5F5F7] p-6 sm:p-8"
     >
       {resultError ? (
         <div
           ref={errorRef}
           tabIndex={-1}
           role="alert"
-          className="mb-6 flex items-start gap-3 rounded-sm border border-[#FF8098]/40 bg-[#FF8098]/[0.07] p-4 outline-none"
+          className="mb-6 flex items-start gap-3 rounded-sm border border-[#C0392B]/40 bg-[#C0392B]/[0.07] p-4 outline-none"
         >
           <TriangleAlert
-            className="mt-0.5 h-4 w-4 shrink-0 text-[#FF8098]"
+            className="mt-0.5 h-4 w-4 shrink-0 text-[#C0392B]"
             strokeWidth={1.8}
             aria-hidden="true"
           />
-          <p className="text-sm leading-[1.6] text-[#FFC2CE] text-pretty">
+          <p className="text-sm leading-[1.6] text-[#C0392B] text-pretty">
             {resultError} Your details have been kept below — nothing was sent.
           </p>
         </div>
       ) : null}
 
       {submitted && errorCount > 0 ? (
-        <p role="alert" className="mb-6 text-sm text-[#FFC2CE]">
+        <p role="alert" className="mb-6 text-sm text-[#C0392B]">
           Please review {errorCount} field{errorCount > 1 ? 's' : ''} below.
         </p>
       ) : null}
 
       <fieldset className="space-y-5">
-        <legend className="mb-1 font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+        <legend className="mb-1 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
           Your details
         </legend>
         <div className="grid gap-5 sm:grid-cols-2">
@@ -360,7 +360,7 @@ export function DeploymentEnquiryForm({ config }: Props) {
       </fieldset>
 
       <fieldset className="mt-8 space-y-5 border-t border-white/[0.08] pt-8">
-        <legend className="mb-1 font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+        <legend className="mb-1 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
           The workload
         </legend>
         <div className="grid gap-5 sm:grid-cols-2">
@@ -457,7 +457,7 @@ export function DeploymentEnquiryForm({ config }: Props) {
       </fieldset>
 
       <fieldset className="mt-8 space-y-5 border-t border-white/[0.08] pt-8">
-        <legend className="mb-1 font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+        <legend className="mb-1 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
           The detail
         </legend>
 
@@ -512,18 +512,18 @@ export function DeploymentEnquiryForm({ config }: Props) {
             onBlur={() => blur('consent')}
             aria-invalid={!!errors.consent}
             aria-describedby={errors.consent ? 'dep-consent-error' : undefined}
-            className="mt-0.5 h-4 w-4 shrink-0 rounded-sm border-[#242A40] accent-[#398BFF]"
+            className="mt-0.5 h-4 w-4 shrink-0 rounded-sm border-[#D2D2D7] accent-[#0071E3]"
           />
-          <span className="text-[13px] leading-[1.6] text-[#A1A9BF]">
+          <span className="text-[13px] leading-[1.6] text-[#555555]">
             I understand this enquiry is sent to AVIKRAT's enquiry endpoint, and I
             can be contacted at the email address above about it.
-            <span className="ml-1 text-[#398BFF]" aria-hidden="true">
+            <span className="ml-1 text-[#0071E3]" aria-hidden="true">
               *
             </span>
           </span>
         </label>
         {errors.consent ? (
-          <p id="dep-consent-error" className="mt-1.5 text-xs text-[#FF8098]">
+          <p id="dep-consent-error" className="mt-1.5 text-xs text-[#C0392B]">
             {errors.consent}
           </p>
         ) : null}
@@ -534,7 +534,7 @@ export function DeploymentEnquiryForm({ config }: Props) {
           type="submit"
           disabled={submitting}
           aria-label={submitting ? 'Submitting enquiry' : undefined}
-          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#55A6FF] to-[#8657FF] px-7 py-3 text-white transition-[filter,box-shadow,transform] duration-150 hover:brightness-110 hover:shadow-[0_0_40px_rgba(134,87,255,0.28)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:brightness-100 disabled:hover:shadow-none"
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#0071E3] px-7 py-3 text-white transition-[filter,box-shadow,transform] duration-150 hover:brightness-110 hover:shadow-[0_0_40px_rgba(134,87,255,0.28)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:brightness-100 disabled:hover:shadow-none"
         >
           {submitting ? (
             <span
@@ -550,7 +550,7 @@ export function DeploymentEnquiryForm({ config }: Props) {
           ) : null}
         </button>
 
-        <p className="max-w-[280px] text-[11px] leading-[1.6] text-[#6C7A99]">
+        <p className="max-w-[280px] text-[11px] leading-[1.6] text-[#6E6E73]">
           Required fields marked *. Your details are sent to AVIKRAT's enquiry
           endpoint and never silently discarded.
         </p>
@@ -585,10 +585,10 @@ function composeMessage(values: FormValues): string {
 
 function inputClass(hasError: boolean): string {
   const base =
-    'w-full rounded-sm border bg-[#0B0E1C] px-3.5 py-3 text-sm text-[#F7F8FF] placeholder:text-[#5D6784] outline-none transition-colors'
+    'w-full rounded-sm border bg-[#F5F5F7] px-3.5 py-3 text-sm text-[#1D1D1F] placeholder:text-[#6E6E73] outline-none transition-colors'
   return hasError
-    ? `${base} border-[#FF8098]/70 focus:border-[#FF8098] focus:ring-2 focus:ring-[#FF8098]/25`
-    : `${base} border-[#242A40] focus:border-[#398BFF] focus:ring-2 focus:ring-[#398BFF]/25`
+    ? `${base} border-[#C0392B]/70 focus:border-[#C0392B] focus:ring-2 focus:ring-[#C0392B]/25`
+    : `${base} border-[#D2D2D7] focus:border-[#0071E3] focus:ring-2 focus:ring-[#0071E3]/25`
 }
 
 interface FieldProps {
@@ -605,17 +605,17 @@ function Field({ id, label, error, required = false, children }: FieldProps) {
       <label htmlFor={id} className={labelClass}>
         {label}
         {required ? (
-          <span className="ml-1 text-[#398BFF]" aria-hidden="true">
+          <span className="ml-1 text-[#0071E3]" aria-hidden="true">
             *
           </span>
         ) : (
-          <span className="ml-1.5 text-[#5D6784] normal-case">Optional</span>
+          <span className="ml-1.5 text-[#6E6E73] normal-case">Optional</span>
         )}
         {required ? <span className="sr-only"> (required)</span> : null}
       </label>
       <div className="mt-2">{children}</div>
       {error ? (
-        <p id={`${id}-error`} className="mt-1.5 text-xs text-[#FF8098]">
+        <p id={`${id}-error`} className="mt-1.5 text-xs text-[#C0392B]">
           {error}
         </p>
       ) : null}
@@ -659,19 +659,19 @@ function SelectField({
           onBlur={onBlur}
           aria-invalid={!!error}
           aria-describedby={error ? `${id}-error` : undefined}
-          className={`${inputClass(!!error)} appearance-none pr-10 ${value ? '' : 'text-[#5D6784]'}`}
+          className={`${inputClass(!!error)} appearance-none pr-10 ${value ? '' : 'text-[#6E6E73]'}`}
         >
           <option value="" disabled>
             {placeholder}
           </option>
           {options.map((option) => (
-            <option key={option.id} value={option.id} className="text-[#F7F8FF]">
+            <option key={option.id} value={option.id} className="text-[#1D1D1F]">
               {option.label}
             </option>
           ))}
         </select>
         <ChevronDown
-          className="pointer-events-none absolute top-1/2 right-3.5 h-4 w-4 -translate-y-1/2 text-[#6C7A99]"
+          className="pointer-events-none absolute top-1/2 right-3.5 h-4 w-4 -translate-y-1/2 text-[#6E6E73]"
           strokeWidth={2}
           aria-hidden="true"
         />

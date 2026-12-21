@@ -50,26 +50,26 @@ const KNOBS = [
 
 function ControlPanel() {
   return (
-    <div className="rounded-[2px] border border-[#242A40] bg-[#0D1020]">
-      <div className="flex items-center justify-between border-b border-white/[0.06] px-5 py-3.5">
-        <p className="font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase">
+    <div className="rounded-[2px] border border-[#D2D2D7] bg-[#F5F5F7]">
+      <div className="flex items-center justify-between border-b border-border px-5 py-3.5">
+        <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
           Evaluation control
         </p>
-        <p className="font-mono text-[9px] tracking-[0.2em] text-[#398BFF] uppercase">
+        <p className="font-mono text-[9px] tracking-[0.2em] text-[#0071E3] uppercase">
           Documented
         </p>
       </div>
 
       <div className="px-5 py-5">
         {/* The constraint that makes the comparison valid */}
-        <div className="border border-[#398BFF]/40 bg-[#398BFF]/[0.06] px-4 py-3">
-          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase">
+        <div className="border border-[#0071E3]/40 bg-[#0071E3]/[0.06] px-4 py-3">
+          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Constraint
           </p>
-          <p className="mt-1.5 bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text font-display text-lg leading-none font-normal text-transparent">
+          <p className="mt-1.5 bg-[#0071E3] bg-clip-text font-display text-lg leading-none font-normal text-transparent">
             Same base model
           </p>
-          <p className="mt-1.5 text-[12px] leading-[1.5] text-[#A1A9BF]">
+          <p className="mt-1.5 text-[12px] leading-[1.5] text-[#555555]">
             Used for both configurations.
           </p>
         </div>
@@ -79,17 +79,17 @@ function ControlPanel() {
           {KNOBS.map((knob) => (
             <div key={knob.label}>
               <div className="flex items-center justify-between gap-3">
-                <p className="font-mono text-[9px] tracking-[0.14em] text-[#8E9AB2] uppercase">
+                <p className="font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
                   {knob.label}
                 </p>
-                <p className="font-mono text-[9px] tracking-[0.16em] text-[#5D6784] uppercase">
+                <p className="font-mono text-[9px] tracking-[0.16em] text-[#6E6E73] uppercase">
                   Fixed
                 </p>
               </div>
               <div className="relative mt-2 h-px bg-white/10">
                 <span
                   aria-hidden="true"
-                  className="absolute top-0 h-2.5 w-2.5 -translate-y-1/2 rotate-45 border border-[#398BFF]/60 bg-[#0D1020]"
+                  className="absolute top-0 h-2.5 w-2.5 -translate-y-1/2 rotate-45 border border-[#0071E3]/60 bg-[#F5F5F7]"
                   style={{ left: knob.at }}
                 />
               </div>
@@ -97,7 +97,7 @@ function ControlPanel() {
           ))}
         </div>
 
-        <p className="mt-5 font-mono text-[9px] leading-[1.6] tracking-[0.12em] text-[#5D6784] uppercase">
+        <p className="mt-5 font-mono text-[9px] leading-[1.6] tracking-[0.12em] text-[#6E6E73] uppercase">
           Knobs are fixed before a run,
           <br />
           reported with the result.
@@ -128,15 +128,15 @@ export function MethodologySection() {
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
         <ol className="lg:col-span-7">
           {PRINCIPLES.map((p) => (
-            <li key={p.index} className="flex gap-5 border-t border-white/[0.06] py-4 first:border-t-0 first:pt-0 last:pb-0">
-              <span className="pt-0.5 font-mono text-[11px] leading-none tracking-[0.14em] text-[#398BFF]">
+            <li key={p.index} className="flex gap-5 border-t border-border py-4 first:border-t-0 first:pt-0 last:pb-0">
+              <span className="pt-0.5 font-mono text-[11px] leading-none tracking-[0.14em] text-[#0071E3]">
                 {p.index}
               </span>
               <div className="min-w-0">
-                <h3 className="text-[15px] leading-snug font-medium text-[#F7F8FF]">
+                <h3 className="text-[15px] leading-snug font-medium text-[#1D1D1F]">
                   {p.title}
                 </h3>
-                <p className="mt-1 text-[13px] leading-[1.6] text-[#A1A9BF]">
+                <p className="mt-1 text-[13px] leading-[1.6] text-[#555555]">
                   {p.body}
                 </p>
               </div>

@@ -47,21 +47,21 @@ export function WhyItMattersSection() {
           <div key={q.index} className="border-t border-white/[0.08] pt-6">
             <p
               aria-hidden="true"
-              className="font-display text-3xl leading-none font-normal tracking-[-0.02em] text-[#39415A]"
+              className="font-display text-3xl leading-none font-normal tracking-[-0.02em] text-[#D2D2D7]"
             >
               {q.index}
             </p>
-            <h3 className="mt-5 font-display text-xl leading-tight font-normal tracking-[-0.02em] text-[#F7F8FF] sm:text-[22px]">
+            <h3 className="mt-5 font-display text-xl leading-tight font-normal tracking-[-0.02em] text-[#1D1D1F] sm:text-[22px]">
               {q.title}
             </h3>
-            <p className="mt-3 max-w-[380px] text-[15px] leading-[1.7] text-[#A1A9BF] text-pretty sm:text-base">
+            <p className="mt-3 max-w-[380px] text-[15px] leading-[1.7] text-[#555555] text-pretty sm:text-base">
               {q.question}
             </p>
           </div>
         ))}
       </div>
 
-      <p className="mt-12 max-w-[620px] font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#5D6784] uppercase">
+      <p className="mt-12 max-w-[620px] font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
         Stated as research questions. No result is implied, and none is claimed
         until it is measured and verified.
       </p>

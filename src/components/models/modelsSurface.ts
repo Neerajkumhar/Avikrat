@@ -4,13 +4,13 @@
  * read as one family on the same ground.
  */
 export const MODELS_SURFACE = {
-  base: '#070914',
-  raised: '#0D1020',
-  accent: '#398BFF',
-  violet: '#8657FF',
-  text: '#F7F8FF',
-  textSecondary: '#A1A9BF',
-  border: '#242A40',
+  base: '#FFFFFF',
+  raised: '#F5F5F7',
+  accent: '#0071E3',
+  violet: '#0071E3',
+  text: '#1D1D1F',
+  textSecondary: '#555555',
+  border: '#D2D2D7',
 } as const
 
-export const MODELS_GRADIENT = 'linear-gradient(90deg,#398BFF 0%,#8657FF 100%)'
+export const MODELS_GRADIENT = 'linear-gradient(90deg,#0071E3 0%,#0071E3 100%)'

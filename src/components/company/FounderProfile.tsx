@@ -65,31 +65,31 @@ export function FounderProfile({ profile, aspectClass = 'aspect-[4/5]' }: Founde
         </p>
 
         {published && profile.name ? (
-          <h3 className="mt-2 font-display text-[clamp(1.5rem,3vw,1.9rem)] leading-tight tracking-[-0.01em] text-[#F7F8FF]">
+          <h3 className="mt-2 font-display text-[clamp(1.5rem,3vw,1.9rem)] leading-tight tracking-[-0.01em] text-[#1D1D1F]">
             {profile.name}
           </h3>
         ) : (
-          <h3 className="mt-3 border-b border-dashed border-white/20 pb-2 font-mono text-[11px] tracking-[0.2em] text-[#5D6784] uppercase">
+          <h3 className="mt-3 border-b border-dashed border-white/20 pb-2 font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Name pending publication
           </h3>
         )}
 
         {profile.focus ? (
-          <p className="mt-3 text-sm text-[#9FB3FF]">{profile.focus}</p>
+          <p className="mt-3 text-sm text-[#0071E3]">{profile.focus}</p>
         ) : null}
 
         {profile.background ? (
-          <p className="mt-3 text-sm leading-relaxed text-[#A1A9BF]">{profile.background}</p>
+          <p className="mt-3 text-sm leading-relaxed text-[#555555]">{profile.background}</p>
         ) : null}
 
         {published ? (
           profile.bio ? (
-            <p className="mt-4 max-w-[520px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+            <p className="mt-4 max-w-[520px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
               {profile.bio}
             </p>
           ) : null
         ) : (
-          <p className="mt-4 max-w-[520px] text-sm leading-[1.75] text-[#5D6784] text-pretty">
+          <p className="mt-4 max-w-[520px] text-sm leading-[1.75] text-[#6E6E73] text-pretty">
             Biography pending verification and publication.
           </p>
         )}
@@ -103,7 +103,7 @@ export function FounderProfile({ profile, aspectClass = 'aspect-[4/5]' }: Founde
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={aria}
-                  className="inline-flex items-center gap-2 text-[#9FB3FF] underline-offset-4 transition-colors hover:text-[#F7F8FF] hover:underline"
+                  className="inline-flex items-center gap-2 text-[#0071E3] underline-offset-4 transition-colors hover:text-[#1D1D1F] hover:underline"
                 >
                   <Icon className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" />
                   <span className="font-mono text-[10px] tracking-[0.18em] uppercase">{text}</span>
@@ -112,7 +112,7 @@ export function FounderProfile({ profile, aspectClass = 'aspect-[4/5]' }: Founde
             ))}
           </ul>
         ) : (
-          <p className="mt-5 font-mono text-[10px] tracking-[0.18em] text-[#5D6784] uppercase">
+          <p className="mt-5 font-mono text-[10px] tracking-[0.18em] text-[#6E6E73] uppercase">
             Profile links pending verification
           </p>
         )}

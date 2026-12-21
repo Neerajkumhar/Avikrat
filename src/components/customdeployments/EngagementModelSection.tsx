@@ -19,7 +19,7 @@ export function EngagementModelSection() {
       title={
         <>
           Start with the workload.{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             Validate before scaling.
           </span>
         </>
@@ -36,20 +36,20 @@ export function EngagementModelSection() {
               <div className="relative flex flex-col items-center">
                 <span
                   aria-hidden="true"
-                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-sm border border-[#398BFF59] bg-[#398BFF0F] font-mono text-[11px] text-[#9FB3FF]"
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-sm border border-[#0071E359] bg-[#0071E30F] font-mono text-[11px] text-[#0071E3]"
                 >
                   {stage.index}
                 </span>
                 {!last ? (
-                  <span className="mt-1 w-px flex-1 bg-gradient-to-b from-[#398BFF66] to-[#8657FF33]" />
+                  <span className="mt-1 w-px flex-1 bg-[#0071E3]" />
                 ) : null}
               </div>
 
               <div className={last ? 'pt-1' : 'pt-1'}>
-                <h3 className="font-display text-lg leading-[1.2] tracking-[-0.01em] text-[#F7F8FF] sm:text-xl">
+                <h3 className="font-display text-lg leading-[1.2] tracking-[-0.01em] text-[#1D1D1F] sm:text-xl">
                   {stage.title}
                 </h3>
-                <p className="mt-2.5 max-w-[680px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+                <p className="mt-2.5 max-w-[680px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
                   {stage.body}
                 </p>
               </div>
@@ -59,8 +59,8 @@ export function EngagementModelSection() {
       </ol>
 
       <div className="mt-4 flex items-center gap-4" aria-hidden="true">
-        <span className={`h-px w-16 bg-[#398BFF4D] ${FLOW_PULSE}`} />
-        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+        <span className={`h-px w-16 bg-[#0071E34D] ${FLOW_PULSE}`} />
+        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
           A proposed framework · not a standardized service
         </p>
       </div>

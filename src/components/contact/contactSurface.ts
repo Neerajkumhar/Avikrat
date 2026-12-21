@@ -6,15 +6,15 @@
  * family. `raised` is the alternating band used for section rhythm.
  */
 export const CONTACT_SURFACE = {
-  base: '#070914',
-  raised: '#0D1020',
-  text: '#F7F8FF',
-  textSecondary: '#A1A9BF',
-  accent: '#398BFF',
-  violet: '#8657FF',
-  border: '#242A40',
+  base: '#FFFFFF',
+  raised: '#F5F5F7',
+  text: '#1D1D1F',
+  textSecondary: '#555555',
+  accent: '#0071E3',
+  violet: '#0071E3',
+  border: '#D2D2D7',
   /** Recoverable error tint — legible on the midnight ground. */
-  danger: '#FF8098',
+  danger: '#C0392B',
 } as const
 
 /**

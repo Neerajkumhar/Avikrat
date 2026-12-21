@@ -77,20 +77,20 @@ export function BenchDemoSection() {
                   aria-hidden="true"
                   className={`relative z-10 mx-auto block h-[9px] w-[9px] rounded-[1px] border ${
                     stage.core
-                      ? 'border-transparent bg-gradient-to-br from-[#398BFF] to-[#8657FF] shadow-[0_0_14px_rgba(57,143,255,0.75)]'
+                      ? 'border-transparent bg-[#0071E3] shadow-[0_0_14px_rgba(57,143,255,0.75)]'
                       : stage === STAGES[0]
-                        ? 'border-[#8E9AB2] bg-[#39415A]'
-                        : 'border-[#398BFF]/60 bg-[#0D1020]'
+                        ? 'border-[#6E6E73] bg-[#D2D2D7]'
+                        : 'border-[#0071E3]/60 bg-[#F5F5F7]'
                   }`}
                 />
                 <p
                   className={`mt-7 font-mono text-[10px] tracking-[0.18em] uppercase ${
-                    stage.core ? 'text-[#9FB3FF]' : 'text-[#6C7A99]'
+                    stage.core ? 'text-[#0071E3]' : 'text-[#6E6E73]'
                   }`}
                 >
                   {stage.label}
                 </p>
-                <p className="mt-2 max-w-[180px] text-[13px] leading-[1.55] text-[#A1A9BF]">
+                <p className="mt-2 max-w-[180px] text-[13px] leading-[1.55] text-[#555555]">
                   {stage.detail}
                 </p>
               </li>
@@ -108,20 +108,20 @@ export function BenchDemoSection() {
                   aria-hidden="true"
                   className={`absolute top-[3px] -left-7 h-[9px] w-[9px] rounded-[1px] border ${
                     stage.core
-                      ? 'border-transparent bg-gradient-to-br from-[#398BFF] to-[#8657FF] shadow-[0_0_14px_rgba(57,143,255,0.75)]'
+                      ? 'border-transparent bg-[#0071E3] shadow-[0_0_14px_rgba(57,143,255,0.75)]'
                       : stage === STAGES[0]
-                        ? 'border-[#8E9AB2] bg-[#39415A]'
-                        : 'border-[#398BFF]/60 bg-[#0D1020]'
+                        ? 'border-[#6E6E73] bg-[#D2D2D7]'
+                        : 'border-[#0071E3]/60 bg-[#F5F5F7]'
                   }`}
                 />
                 <p
                   className={`font-mono text-[10px] tracking-[0.18em] uppercase ${
-                    stage.core ? 'text-[#9FB3FF]' : 'text-[#6C7A99]'
+                    stage.core ? 'text-[#0071E3]' : 'text-[#6E6E73]'
                   }`}
                 >
                   {stage.label}
                 </p>
-                <p className="mt-1.5 max-w-[340px] text-[13px] leading-[1.55] text-[#A1A9BF]">
+                <p className="mt-1.5 max-w-[340px] text-[13px] leading-[1.55] text-[#555555]">
                   {stage.detail}
                 </p>
               </li>
@@ -131,35 +131,35 @@ export function BenchDemoSection() {
       </div>
 
       {/* Model vs architecture — the distinction kept explicit */}
-      <div className="mt-12 grid gap-6 border-t border-white/[0.06] pt-8 sm:grid-cols-3 lg:mt-14">
+      <div className="mt-12 grid gap-6 border-t border-border pt-8 sm:grid-cols-3 lg:mt-14">
         <div>
-          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase">
+          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Language model
           </p>
-          <p className="mt-2 text-[15px] leading-snug text-[#F7F8FF]">
+          <p className="mt-2 text-[15px] leading-snug text-[#1D1D1F]">
             {model.baseModel} — open-weight, trained externally
           </p>
         </div>
         <div>
-          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase">
+          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Inference architecture
           </p>
-          <p className="mt-2 bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-[15px] leading-snug font-medium text-transparent">
+          <p className="mt-2 bg-[#0071E3] bg-clip-text text-[15px] leading-snug font-medium text-transparent">
             AVIKRAT — persistent-state inference
           </p>
         </div>
         <div>
-          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase">
+          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Stage
           </p>
-          <p className="mt-2 text-[15px] leading-snug text-[#F7F8FF]">
+          <p className="mt-2 text-[15px] leading-snug text-[#1D1D1F]">
             Research &amp; validation
-            <span className="ml-2 inline-flex items-center gap-2 rounded-[1px] border border-[#B9A45C]/40 bg-[#B9A45C]/[0.06] px-2 py-0.5 align-middle">
+            <span className="ml-2 inline-flex items-center gap-2 rounded-[1px] border border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] px-2 py-0.5 align-middle">
               <span
                 aria-hidden="true"
-                className="h-[5px] w-[5px] rounded-[1px] bg-[#B9A45C] shadow-[0_0_8px_rgba(185,164,92,0.7)]"
+                className="h-[5px] w-[5px] rounded-[1px] bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]"
               />
-              <span className="font-mono text-[9px] tracking-[0.14em] text-[#C9B368] uppercase">
+              <span className="font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
                 Pending validation
               </span>
             </span>
@@ -167,7 +167,7 @@ export function BenchDemoSection() {
         </div>
       </div>
 
-      <p className="mt-6 max-w-[640px] text-[13px] leading-[1.7] text-[#6C7A99]">
+      <p className="mt-6 max-w-[640px] text-[13px] leading-[1.7] text-[#6E6E73]">
         {model.summary} This demonstration is a research and validation exercise,
         not a completed production release.
       </p>

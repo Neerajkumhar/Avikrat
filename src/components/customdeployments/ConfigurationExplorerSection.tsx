@@ -59,7 +59,7 @@ export function ConfigurationExplorerSection({ config, onChange }: Props) {
       title={
         <>
           Define the constraints{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             that matter.
           </span>
         </>
@@ -72,7 +72,7 @@ export function ConfigurationExplorerSection({ config, onChange }: Props) {
         <div className="space-y-9">
           {GROUPS.map((group) => (
             <fieldset key={group.id}>
-              <legend className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+              <legend className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
                 {group.title}
               </legend>
               <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
@@ -83,10 +83,10 @@ export function ConfigurationExplorerSection({ config, onChange }: Props) {
                     <label
                       key={option.id}
                       htmlFor={id}
-                      className={`flex cursor-pointer items-center gap-3 rounded-sm border px-3.5 py-3 text-sm transition-colors duration-150 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#398BFF]/40 ${
+                      className={`flex cursor-pointer items-center gap-3 rounded-sm border px-3.5 py-3 text-sm transition-colors duration-150 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#0071E3]/40 ${
                         checked
-                          ? 'border-[#398BFF] bg-[#398BFF14] text-[#F7F8FF]'
-                          : 'border-[#242A40] bg-[#0B0E1C] text-[#A1A9BF] hover:border-[#3A4159] hover:text-[#C4CBE0]'
+                          ? 'border-[#0071E3] bg-[#0071E314] text-[#1D1D1F]'
+                          : 'border-[#D2D2D7] bg-[#F5F5F7] text-[#555555] hover:border-[#D2D2D7] hover:text-[#555555]'
                       }`}
                     >
                       <input
@@ -101,7 +101,7 @@ export function ConfigurationExplorerSection({ config, onChange }: Props) {
                       <span
                         aria-hidden="true"
                         className={`h-1.5 w-1.5 shrink-0 rounded-full transition-colors duration-150 ${
-                          checked ? 'bg-[#398BFF]' : 'bg-[#3A4159]'
+                          checked ? 'bg-[#0071E3]' : 'bg-[#D2D2D7]'
                         }`}
                       />
                       <span className="min-w-0">{option.label}</span>
@@ -128,20 +128,20 @@ function ConfigurationSummary({ config }: { config: DeploymentConfig }) {
 
   return (
     <aside className="lg:sticky lg:top-24 lg:self-start">
-      <div className="rounded-sm border border-white/[0.1] bg-[#0D1020] p-6">
-        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+      <div className="rounded-sm border border-white/[0.1] bg-[#F5F5F7] p-6">
+        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
           Selected requirements
         </p>
 
         <dl className="mt-5 space-y-4">
           {selected.map((row) => (
             <div key={row.title}>
-              <dt className="font-mono text-[9px] tracking-[0.18em] text-[#5D6784] uppercase">
+              <dt className="font-mono text-[9px] tracking-[0.18em] text-[#6E6E73] uppercase">
                 {row.title}
               </dt>
               <dd
                 className={`mt-1 text-sm ${
-                  row.value ? 'text-[#F7F8FF]' : 'text-[#6C7A99]'
+                  row.value ? 'text-[#1D1D1F]' : 'text-[#6E6E73]'
                 }`}
               >
                 {row.value ?? 'Not selected'}
@@ -161,7 +161,7 @@ function ConfigurationSummary({ config }: { config: DeploymentConfig }) {
               Discuss This Configuration
             </span>
           </Button>
-          <p className="mt-3 text-[11px] leading-[1.6] text-[#6C7A99]">
+          <p className="mt-3 text-[11px] leading-[1.6] text-[#6E6E73]">
             {anySelected
               ? 'Your selections will pre-fill the enquiry form below.'
               : 'Choose any combination — you can revise it in the form.'}

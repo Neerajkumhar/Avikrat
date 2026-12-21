@@ -48,7 +48,7 @@ export function AudiencesSection() {
       title={
         <>
           Start with the workload,{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             not the claim.
           </span>
         </>
@@ -60,20 +60,20 @@ export function AudiencesSection() {
         {AUDIENCES.map((audience, i) => (
           <div key={audience.title} className="border-t border-white/[0.08] pt-7">
             <div className="flex items-center gap-3">
-              <span className="font-mono text-[10px] tracking-[0.2em] text-[#6C7A99]">
+              <span className="font-mono text-[10px] tracking-[0.2em] text-[#6E6E73]">
                 {String(i + 1).padStart(2, '0')}
               </span>
               <span aria-hidden="true" className="h-px flex-1 bg-white/[0.08]" />
             </div>
 
-            <h3 className="mt-5 font-display text-[clamp(1.25rem,3.4vw,1.6rem)] leading-[1.15] tracking-[-0.02em] text-[#F7F8FF]">
+            <h3 className="mt-5 font-display text-[clamp(1.25rem,3.4vw,1.6rem)] leading-[1.15] tracking-[-0.02em] text-[#1D1D1F]">
               {audience.title}
             </h3>
 
-            <p className="mt-6 font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+            <p className="mt-6 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
               The technical challenge
             </p>
-            <p className="mt-2.5 text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+            <p className="mt-2.5 text-sm leading-[1.7] text-[#555555] text-pretty">
               {audience.challenge}
             </p>
 
@@ -81,17 +81,17 @@ export function AudiencesSection() {
               className="mt-6 border-l-2 pl-4"
               style={{ borderColor: SOLUTIONS_SURFACE.accent }}
             >
-              <p className="font-mono text-[9px] tracking-[0.25em] text-[#9FB3FF] uppercase">
+              <p className="font-mono text-[9px] tracking-[0.25em] text-[#0071E3] uppercase">
                 The question
               </p>
-              <p className="mt-2.5 text-sm leading-[1.7] text-[#C4CBE0] text-pretty">
+              <p className="mt-2.5 text-sm leading-[1.7] text-[#555555] text-pretty">
                 {audience.question}
               </p>
             </div>
 
             <Link
               to={audience.to}
-              className="group mt-7 inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.18em] text-[#9FB3FF] uppercase transition-colors hover:text-[#F7F8FF]"
+              className="group mt-7 inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.18em] text-[#0071E3] uppercase transition-colors hover:text-[#1D1D1F]"
             >
               {audience.linkLabel}
               <span

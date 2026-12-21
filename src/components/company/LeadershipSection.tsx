@@ -8,6 +8,8 @@ export function FounderProfile({ profile }: { profile: Record<string, unknown> }
         <img
           src={profile.photo || '/img/logo.png'}
           alt={profile.photoAlt || 'Founder portrait'}
+          width={1122}
+          height={1402}
           className="w-full h-auto object-cover rounded-xl aspect-[4/5]"
           loading="eager"
         />

@@ -29,8 +29,8 @@ export default function Benchmarks() {
 
   return (
     <div
-      className="flex w-full flex-col text-white"
-      style={{ backgroundColor: '#070914' }}
+      className="flex w-full flex-col text-text-primary"
+      style={{ backgroundColor: '#FFFFFF' }}
     >
       <BenchmarksHero />
       <WhatWeMeasureSection />

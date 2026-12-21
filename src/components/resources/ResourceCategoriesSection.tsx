@@ -31,7 +31,7 @@ export function ResourceCategoriesSection() {
       lede="Every resource belongs to one area. Choose an area to see its place on the site, or search the full index above."
       surface={RESOURCES_SURFACE}
     >
-      <div className="grid gap-px overflow-hidden border border-white/[0.06] bg-white/[0.06] lg:grid-cols-12">
+      <div className="grid gap-px overflow-hidden border border-border bg-[#F5F5F7] lg:grid-cols-12">
         {resourceCategories.map((c) =>
           c.id === 'models' ? (
             <ModelsPanel
@@ -46,16 +46,16 @@ export function ResourceCategoriesSection() {
             <Link
               key={c.id}
               to={c.href}
-              className={`group flex flex-col justify-between gap-10 bg-[#0A0E1C] p-8 transition-colors duration-200 hover:bg-[#0D1020] focus-visible:bg-[#0D1020] sm:p-10 ${SPANS[c.id]}`}
+              className={`group flex flex-col justify-between gap-10 bg-[#F5F5F7] p-8 transition-colors duration-200 hover:bg-[#F5F5F7] focus-visible:bg-[#F5F5F7] sm:p-10 ${SPANS[c.id]}`}
             >
               <div>
-                <p className="font-mono text-[10px] tracking-[0.22em] text-[#5D6784] uppercase">
+                <p className="font-mono text-[10px] tracking-[0.22em] text-[#6E6E73] uppercase">
                   {c.index}
                 </p>
-                <h3 className="mt-4 font-display text-2xl leading-tight font-normal tracking-[-0.02em] text-[#F7F8FF] text-balance transition-colors duration-200 group-hover:text-[#9FB3FF]">
+                <h3 className="mt-4 font-display text-2xl leading-tight font-normal tracking-[-0.02em] text-[#1D1D1F] text-balance transition-colors duration-200 group-hover:text-[#0071E3]">
                   {c.label}
                 </h3>
-                <p className="mt-4 max-w-[420px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+                <p className="mt-4 max-w-[420px] text-sm leading-[1.7] text-[#555555] text-pretty">
                   {c.description}
                 </p>
 
@@ -81,15 +81,15 @@ interface ModelsPanelProps {
 
 function ModelsPanel({ index, label, description, href, span }: ModelsPanelProps) {
   return (
-    <div className={`flex flex-col justify-between gap-10 bg-[#0A0E1C] p-8 sm:p-10 ${span}`}>
+    <div className={`flex flex-col justify-between gap-10 bg-[#F5F5F7] p-8 sm:p-10 ${span}`}>
       <div>
-        <p className="font-mono text-[10px] tracking-[0.22em] text-[#5D6784] uppercase">
+        <p className="font-mono text-[10px] tracking-[0.22em] text-[#6E6E73] uppercase">
           {index}
         </p>
-        <h3 className="mt-4 font-display text-2xl leading-tight font-normal tracking-[-0.02em] text-[#F7F8FF] text-balance">
+        <h3 className="mt-4 font-display text-2xl leading-tight font-normal tracking-[-0.02em] text-[#1D1D1F] text-balance">
           {label}
         </h3>
-        <p className="mt-4 max-w-[440px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+        <p className="mt-4 max-w-[440px] text-sm leading-[1.7] text-[#555555] text-pretty">
           {description}
         </p>
       </div>
@@ -97,14 +97,14 @@ function ModelsPanel({ index, label, description, href, span }: ModelsPanelProps
       <div className="flex flex-col gap-3">
         <Link
           to={href}
-          className="group inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.18em] text-[#9FB3FF] uppercase transition-colors duration-150 hover:text-[#CBD8FF]"
+          className="group inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.18em] text-[#0071E3] uppercase transition-colors duration-150 hover:text-[#0071E3]"
         >
           Model overview
           <ArrowIcon />
         </Link>
         <Link
           to="/models/qwen3-1.7b"
-          className="group inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.18em] text-[#9FB3FF] uppercase transition-colors duration-150 hover:text-[#CBD8FF]"
+          className="group inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.18em] text-[#0071E3] uppercase transition-colors duration-150 hover:text-[#0071E3]"
         >
           Qwen3-1.7B × AVIKRAT
           <ArrowIcon />
@@ -121,7 +121,7 @@ function StateShiftGlyph() {
     <div className="mt-8 flex items-center gap-3" aria-hidden="true">
       {steps.map((s, i) => (
         <div key={s} className="flex items-center gap-3">
-          <span className="border border-white/[0.12] bg-white/[0.02] px-2.5 py-1 font-mono text-[9px] tracking-[0.14em] text-[#8C97B4] uppercase">
+          <span className="border border-white/[0.12] bg-white/[0.02] px-2.5 py-1 font-mono text-[9px] tracking-[0.14em] text-[#86868B] uppercase">
             {s}
           </span>
           {i < steps.length - 1 ? (
@@ -140,7 +140,7 @@ function OpenArrow() {
   return (
     <span
       aria-hidden="true"
-      className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase transition-colors duration-200 group-hover:text-[#9FB3FF]"
+      className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
     >
       Open
       <ArrowIcon />

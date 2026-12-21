@@ -20,7 +20,7 @@ export function ValidationSection() {
       title={
         <>
           A deployment is only useful{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             if the evidence holds.
           </span>
         </>
@@ -32,22 +32,22 @@ export function ValidationSection() {
         <table className="w-full border-collapse text-left">
           <thead>
             <tr className="border-b border-white/[0.1]">
-              <th className="pb-4 font-mono text-[9px] font-normal tracking-[0.25em] text-[#6C7A99] uppercase">
+              <th className="pb-4 font-mono text-[9px] font-normal tracking-[0.25em] text-[#6E6E73] uppercase">
                 Dimension
               </th>
-              <th className="pb-4 font-mono text-[9px] font-normal tracking-[0.25em] text-[#6C7A99] uppercase">
+              <th className="pb-4 font-mono text-[9px] font-normal tracking-[0.25em] text-[#6E6E73] uppercase">
                 Evaluation question
               </th>
-              <th className="pb-4 text-right font-mono text-[9px] font-normal tracking-[0.25em] text-[#6C7A99] uppercase">
+              <th className="pb-4 text-right font-mono text-[9px] font-normal tracking-[0.25em] text-[#6E6E73] uppercase">
                 Status
               </th>
             </tr>
           </thead>
           <tbody>
             {validationRows.map((row) => (
-              <tr key={row.dimension} className="border-b border-white/[0.06] align-top">
-                <td className="py-5 pr-6 text-sm font-medium text-[#F7F8FF]">{row.dimension}</td>
-                <td className="max-w-[560px] py-5 pr-6 text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+              <tr key={row.dimension} className="border-b border-border align-top">
+                <td className="py-5 pr-6 text-sm font-medium text-[#1D1D1F]">{row.dimension}</td>
+                <td className="max-w-[560px] py-5 pr-6 text-sm leading-[1.7] text-[#555555] text-pretty">
                   {row.question}
                 </td>
                 <td className="py-5 text-right">
@@ -63,15 +63,15 @@ export function ValidationSection() {
         {validationRows.map((row) => (
           <div key={row.dimension} className="border-t border-white/[0.08] pt-5">
             <div className="flex items-start justify-between gap-4">
-              <p className="text-sm font-medium text-[#F7F8FF]">{row.dimension}</p>
+              <p className="text-sm font-medium text-[#1D1D1F]">{row.dimension}</p>
               <PendingPill />
             </div>
-            <p className="mt-3 text-sm leading-[1.7] text-[#A1A9BF] text-pretty">{row.question}</p>
+            <p className="mt-3 text-sm leading-[1.7] text-[#555555] text-pretty">{row.question}</p>
           </div>
         ))}
       </div>
 
-      <p className="mt-8 max-w-[720px] text-sm leading-[1.75] text-[#8C95AE] text-pretty">
+      <p className="mt-8 max-w-[720px] text-sm leading-[1.75] text-[#86868B] text-pretty">
         No results are published here. Performance depends on the model,
         workload, implementation, hardware, and evaluation method — results would
         be reported only when supported by reproducible measurement against an
@@ -91,8 +91,8 @@ export function ValidationSection() {
 
 function PendingPill() {
   return (
-    <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-dashed border-[#3A4159] px-2.5 py-1 font-mono text-[8px] tracking-[0.18em] text-[#8C95AE] uppercase">
-      <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#4A5470]" />
+    <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-dashed border-[#D2D2D7] px-2.5 py-1 font-mono text-[8px] tracking-[0.18em] text-[#86868B] uppercase">
+      <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#86868B]" />
       Pending validation
     </span>
   )

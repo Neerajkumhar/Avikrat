@@ -43,7 +43,7 @@ export function WorkloadComparisonSection() {
       title={
         <>
           The workload changes.{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             The question stays.
           </span>
         </>
@@ -67,18 +67,18 @@ export function WorkloadComparisonSection() {
         />
       </div>
 
-      <p className="mt-6 max-w-[720px] text-sm leading-[1.7] text-[#8C95AE] text-pretty">
+      <p className="mt-6 max-w-[720px] text-sm leading-[1.7] text-[#86868B] text-pretty">
         The diagram communicates a conceptual architecture. It is not proof of
         measured performance gains.
       </p>
 
-      <div className="mt-12 grid gap-8 border-t border-white/[0.06] pt-10 sm:grid-cols-3 sm:gap-10">
+      <div className="mt-12 grid gap-8 border-t border-border pt-10 sm:grid-cols-3 sm:gap-10">
         {DIMENSIONS.map((dim) => (
           <div key={dim.label}>
-            <p className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+            <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
               {dim.label}
             </p>
-            <p className="mt-3 max-w-[360px] text-sm leading-[1.7] text-[#C4CBE0] text-pretty">
+            <p className="mt-3 max-w-[360px] text-sm leading-[1.7] text-[#555555] text-pretty">
               {dim.body}
             </p>
           </div>
@@ -103,7 +103,7 @@ function Lane({
   return (
     <div
       className={`rounded-sm border p-5 sm:p-6 ${
-        isAvikrat ? 'border-[#398BFF4D] bg-[#398BFF0A]' : 'border-white/[0.08] bg-[#0A0C1A]'
+        isAvikrat ? 'border-[#0071E34D] bg-[#0071E30A]' : 'border-white/[0.08] bg-[#0A0C1A]'
       }`}
     >
       <div className="flex items-center gap-3">
@@ -111,10 +111,10 @@ function Lane({
           aria-hidden="true"
           className="h-[5px] w-[5px]"
           style={{
-            backgroundColor: isAvikrat ? SOLUTIONS_SURFACE.accent : '#404A63',
+            backgroundColor: isAvikrat ? SOLUTIONS_SURFACE.accent : '#D2D2D7',
           }}
         />
-        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">{label}</p>
+        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">{label}</p>
       </div>
 
       <div className="mt-5 flex flex-col items-stretch gap-3 md:flex-row md:items-center md:gap-2">
@@ -123,13 +123,13 @@ function Lane({
             <div
               className={`rounded-sm border px-3 py-2.5 text-center md:text-left ${
                 isAvikrat
-                  ? 'border-[#398BFF66] bg-[#398BFF12]'
-                  : 'border-[#242A40] bg-[#0D1020]'
+                  ? 'border-[#0071E366] bg-[#0071E312]'
+                  : 'border-[#D2D2D7] bg-[#F5F5F7]'
               }`}
             >
               <span
                 className={`font-mono text-[9px] tracking-wider uppercase ${
-                  isAvikrat ? 'text-[#CFD6FF]' : 'text-[#8C95AE]'
+                  isAvikrat ? 'text-[#0071E3]' : 'text-[#86868B]'
                 }`}
               >
                 {chip}
@@ -140,7 +140,7 @@ function Lane({
         ))}
       </div>
 
-      <p className="mt-5 max-w-[720px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+      <p className="mt-5 max-w-[720px] text-sm leading-[1.7] text-[#555555] text-pretty">
         {caption}
       </p>
     </div>
@@ -148,13 +148,13 @@ function Lane({
 }
 
 function LaneArrow({ muted }: { muted: boolean }) {
-  const color = muted ? '#404A63' : '#398BFF80'
+  const color = muted ? '#D2D2D7' : '#0071E380'
   return (
     <div aria-hidden="true" className="flex justify-center md:justify-start">
       <span className="flex flex-col items-center gap-1 md:flex-row md:gap-2">
         <span
           className={`h-4 w-px md:h-px md:w-6 ${muted ? '' : FLOW_PULSE}`}
-          style={{ backgroundColor: muted ? '#404A63' : '#398BFF4D' }}
+          style={{ backgroundColor: muted ? '#D2D2D7' : '#0071E34D' }}
         />
         <svg
           viewBox="0 0 10 10"

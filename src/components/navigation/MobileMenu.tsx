@@ -189,7 +189,7 @@ export function MobileMenu({ open, onClose, onOpenSearch }: MobileMenuProps) {
           </ul>
         </nav>
 
-        {/* Try AVIKRAT Button with Wave Motif */}
+        {/* Primary CTA */}
         <div className="mt-6 pt-4 border-t border-black/10">
           <Link
             to={primaryCta.to}

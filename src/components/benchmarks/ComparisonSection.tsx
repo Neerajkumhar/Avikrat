@@ -15,17 +15,17 @@ const ROWS: { index: string; title: string; category: BenchmarkCategory }[] = [
 function PendingTag({ tone }: { tone: 'muted' | 'electric' | 'amber' }) {
   const toneClass =
     tone === 'electric'
-      ? 'border-[#398BFF]/40 bg-[#398BFF]/[0.06] text-[#9FB3FF]'
+      ? 'border-[#0071E3]/40 bg-[#0071E3]/[0.06] text-[#0071E3]'
       : tone === 'amber'
-        ? 'border-[#B9A45C]/40 bg-[#B9A45C]/[0.06] text-[#C9B368]'
-        : 'border-[#2A3350] bg-white/[0.02] text-[#8E9AB2]'
+        ? 'border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] text-[#6E6E73]'
+        : 'border-[#D2D2D7] bg-white/[0.02] text-[#6E6E73]'
 
   const dotClass =
     tone === 'electric'
-      ? 'bg-[#398BFF] shadow-[0_0_8px_rgba(57,143,255,0.7)]'
+      ? 'bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.7)]'
       : tone === 'amber'
-        ? 'bg-[#B9A45C] shadow-[0_0_8px_rgba(185,164,92,0.7)]'
-        : 'bg-[#5D6784]'
+        ? 'bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]'
+        : 'bg-[#6E6E73]'
 
   return (
     <span
@@ -57,9 +57,9 @@ function ValueCell({
 }) {
   if (status === 'available' && value !== null) {
     return (
-      <span className="font-mono text-sm text-[#F7F8FF]">
+      <span className="font-mono text-sm text-[#1D1D1F]">
         {value}
-        {unit ? <span className="ml-1.5 text-[11px] text-[#8E9AB2]">{unit}</span> : null}
+        {unit ? <span className="ml-1.5 text-[11px] text-[#6E6E73]">{unit}</span> : null}
       </span>
     )
   }
@@ -104,7 +104,7 @@ export function ComparisonSection() {
           loading="lazy"
           decoding="async"
         />
-        <p className="mt-3 text-[11px] leading-relaxed text-[#6C7A99] text-center sm:text-[12px]">
+        <p className="mt-3 text-[11px] leading-relaxed text-[#6E6E73] text-center sm:text-[12px]">
           Benchmark methodology — results pending validation.
         </p>
       </div>
@@ -120,25 +120,25 @@ export function ComparisonSection() {
             <tr className="border-y border-white/[0.08]">
               <th
                 scope="col"
-                className="w-2/5 px-0 py-4 font-mono text-[10px] tracking-[0.2em] text-[#6C7A99] uppercase"
+                className="w-2/5 px-0 py-4 font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase"
               >
                 Evaluation dimension
               </th>
               <th
                 scope="col"
-                className="w-1/5 px-4 py-4 font-mono text-[10px] tracking-[0.2em] text-[#6C7A99] uppercase"
+                className="w-1/5 px-4 py-4 font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase"
               >
                 Conventional baseline
               </th>
               <th
                 scope="col"
-                className="w-1/5 px-4 py-4 font-mono text-[10px] tracking-[0.2em] text-[#6C7A99] uppercase"
+                className="w-1/5 px-4 py-4 font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase"
               >
                 AVIKRAT
               </th>
               <th
                 scope="col"
-                className="w-1/5 px-4 py-4 text-right font-mono text-[10px] tracking-[0.2em] text-[#6C7A99] uppercase"
+                className="w-1/5 px-4 py-4 text-right font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase"
               >
                 Measurement status
               </th>
@@ -151,10 +151,10 @@ export function ComparisonSection() {
                 <tr key={row.category} className="border-b border-white/[0.05] last:border-0">
                   <th scope="row" className="py-5 pr-4">
                     <span className="flex items-baseline gap-3">
-                      <span className="font-mono text-[10px] tracking-[0.14em] text-[#4A5570]">
+                      <span className="font-mono text-[10px] tracking-[0.14em] text-[#86868B]">
                         {row.index}
                       </span>
-                      <span className="font-display text-lg leading-snug font-normal tracking-[-0.01em] text-[#F7F8FF] sm:text-xl">
+                      <span className="font-display text-lg leading-snug font-normal tracking-[-0.01em] text-[#1D1D1F] sm:text-xl">
                         {row.title}
                       </span>
                     </span>
@@ -176,7 +176,7 @@ export function ComparisonSection() {
                     />
                   </td>
                   <td className="px-4 py-5 text-right">
-                    <span className="font-mono text-[10px] tracking-[0.14em] text-[#C9B368] uppercase">
+                    <span className="font-mono text-[10px] tracking-[0.14em] text-[#6E6E73] uppercase">
                       {statusLabel(rec?.status ?? 'pending')}
                     </span>
                   </td>
@@ -185,7 +185,7 @@ export function ComparisonSection() {
             })}
           </tbody>
         </table>
-        <p className="mt-6 max-w-[720px] text-[13px] leading-[1.7] text-[#6C7A99]">
+        <p className="mt-6 max-w-[720px] text-[13px] leading-[1.7] text-[#6E6E73]">
           No measurements are published yet. A cell is filled only when a value
           is verified for both the conventional baseline and the AVIKRAT
           configuration under the same documented conditions. Nothing is
@@ -200,16 +200,16 @@ export function ComparisonSection() {
           return (
             <div key={row.category} className="border-t border-white/[0.08] py-5 first:border-t-0 first:pt-0">
               <h3>
-                <span className="block font-mono text-[10px] leading-none tracking-[0.14em] text-[#4A5570]">
+                <span className="block font-mono text-[10px] leading-none tracking-[0.14em] text-[#86868B]">
                   {row.index}
                 </span>
-                <span className="mt-2 block font-display text-lg leading-snug font-normal tracking-[-0.02em] text-[#F7F8FF]">
+                <span className="mt-2 block font-display text-lg leading-snug font-normal tracking-[-0.02em] text-[#1D1D1F]">
                   {row.title}
                 </span>
               </h3>
               <div className="mt-4 grid grid-cols-2 gap-3">
                 <div>
-                  <p className="font-mono text-[9px] tracking-[0.16em] text-[#6C7A99] uppercase">
+                  <p className="font-mono text-[9px] tracking-[0.16em] text-[#6E6E73] uppercase">
                     Conventional baseline
                   </p>
                   <div className="mt-2">
@@ -222,7 +222,7 @@ export function ComparisonSection() {
                   </div>
                 </div>
                 <div>
-                  <p className="font-mono text-[9px] tracking-[0.16em] text-[#6C7A99] uppercase">
+                  <p className="font-mono text-[9px] tracking-[0.16em] text-[#6E6E73] uppercase">
                     AVIKRAT
                   </p>
                   <div className="mt-2">
@@ -236,17 +236,17 @@ export function ComparisonSection() {
                 </div>
               </div>
               <div className="mt-4 flex items-center gap-3">
-                <p className="font-mono text-[9px] tracking-[0.16em] text-[#6C7A99] uppercase">
+                <p className="font-mono text-[9px] tracking-[0.16em] text-[#6E6E73] uppercase">
                   Measurement status
                 </p>
-                <span className="font-mono text-[10px] tracking-[0.14em] text-[#C9B368] uppercase">
+                <span className="font-mono text-[10px] tracking-[0.14em] text-[#6E6E73] uppercase">
                   {statusLabel(rec?.status ?? 'pending')}
                 </span>
               </div>
             </div>
           )
         })}
-        <p className="mt-6 text-[13px] leading-[1.7] text-[#6C7A99]">
+        <p className="mt-6 text-[13px] leading-[1.7] text-[#6E6E73]">
           No measurements are published yet. A cell is filled only when a value
           is verified for both configurations under the same documented
           conditions.

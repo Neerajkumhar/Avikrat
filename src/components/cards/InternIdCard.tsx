@@ -6,7 +6,7 @@ interface InternIdCardProps {
 
 export function InternIdCard({ intern }: InternIdCardProps) {
   return (
-    <article className="relative flex h-full flex-col overflow-hidden rounded-md border border-navy-border bg-navy-900 p-6 transition-colors hover:border-navy-border-strong sm:p-7">
+    <article className="relative flex h-full flex-col overflow-hidden rounded-md border border-border bg-[#F5F5F7] p-6 transition-colors hover:border-[#C7C7CC] sm:p-7">
       <div
         aria-hidden="true"
         className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-accent-mark via-navy-accent to-transparent"
@@ -16,13 +16,13 @@ export function InternIdCard({ intern }: InternIdCardProps) {
         <p className="font-mono text-[10px] tracking-[0.2em] text-navy-ink-3 uppercase">
           AVIKRAT / Intern ID
         </p>
-        <span className="shrink-0 rounded-sm border border-navy-border-strong px-2 py-1 font-mono text-[10px] tracking-wide text-navy-accent-bright uppercase">
+        <span className="shrink-0 rounded-sm border border-[#C7C7CC] px-2 py-1 font-mono text-[10px] tracking-wide text-navy-accent-bright uppercase">
           {intern.role}
         </span>
       </div>
 
       <div className="mt-7 flex items-center gap-5">
-        <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-sm border border-navy-border bg-white p-2 sm:h-24 sm:w-24">
+        <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-sm border border-border bg-white p-2 sm:h-24 sm:w-24">
           <img
             src={intern.logo}
             alt={intern.logoAlt}
@@ -42,7 +42,7 @@ export function InternIdCard({ intern }: InternIdCardProps) {
         </div>
       </div>
 
-      <dl className="mt-7 grid gap-5 border-t border-navy-border pt-6 sm:grid-cols-2">
+      <dl className="mt-7 grid gap-5 border-t border-border pt-6 sm:grid-cols-2">
         <div>
           <dt className="font-mono text-[10px] tracking-[0.18em] text-navy-ink-3 uppercase">
             Branch
@@ -57,7 +57,7 @@ export function InternIdCard({ intern }: InternIdCardProps) {
         </div>
       </dl>
 
-      <p className="mt-6 border-t border-navy-border pt-6 text-sm leading-relaxed text-navy-ink-2">
+      <p className="mt-6 border-t border-border pt-6 text-sm leading-relaxed text-navy-ink-2">
         {intern.description}
       </p>
     </article>

@@ -57,14 +57,14 @@ export function WhatWeMeasureSection() {
           <div key={d.index} className="border-t border-white/[0.08] pt-6">
             <p
               aria-hidden="true"
-              className="font-display text-3xl leading-none font-normal tracking-[-0.02em] text-[#39415A]"
+              className="font-display text-3xl leading-none font-normal tracking-[-0.02em] text-[#D2D2D7]"
             >
               {d.index}
             </p>
-            <h3 className="mt-4 font-display text-lg leading-tight font-normal tracking-[-0.02em] text-[#F7F8FF] xl:text-xl">
+            <h3 className="mt-4 font-display text-lg leading-tight font-normal tracking-[-0.02em] text-[#1D1D1F] xl:text-xl">
               {d.title}
             </h3>
-            <p className="mt-3 max-w-[300px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty sm:text-[15px]">
+            <p className="mt-3 max-w-[300px] text-sm leading-[1.7] text-[#555555] text-pretty sm:text-[15px]">
               {d.body}
             </p>
           </div>

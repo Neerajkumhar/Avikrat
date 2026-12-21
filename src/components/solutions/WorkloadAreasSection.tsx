@@ -75,7 +75,7 @@ export function WorkloadAreasSection() {
       title={
         <>
           Built around the{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             shape of the workload.
           </span>
         </>
@@ -99,27 +99,27 @@ function AreaRow({ area, flip }: { area: Area; flip: boolean }) {
         <div className="flex items-center gap-3">
           <span
             aria-hidden="true"
-            className="flex h-7 w-7 items-center justify-center rounded-sm border border-[#242A40] font-mono text-[10px] text-[#9FB3FF]"
+            className="flex h-7 w-7 items-center justify-center rounded-sm border border-[#D2D2D7] font-mono text-[10px] text-[#0071E3]"
           >
             {area.code}
           </span>
           <span className="h-px flex-1 bg-white/[0.08]" />
         </div>
 
-        <h3 className="mt-5 font-display text-[clamp(1.4rem,4vw,1.9rem)] leading-[1.1] tracking-[-0.02em] text-[#F7F8FF]">
+        <h3 className="mt-5 font-display text-[clamp(1.4rem,4vw,1.9rem)] leading-[1.1] tracking-[-0.02em] text-[#1D1D1F]">
           {area.title}
         </h3>
 
-        <p className="mt-4 max-w-[520px] text-sm leading-[1.75] text-[#A1A9BF] text-pretty sm:text-[15px]">
+        <p className="mt-4 max-w-[520px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
           {area.description}
         </p>
 
-        <p className="mt-7 font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+        <p className="mt-7 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
           Potential value
         </p>
         <ul className="mt-3 space-y-2.5">
           {area.value.map((item) => (
-            <li key={item} className="flex gap-3 text-sm leading-[1.6] text-[#C4CBE0]">
+            <li key={item} className="flex gap-3 text-sm leading-[1.6] text-[#555555]">
               <span
                 aria-hidden="true"
                 className="mt-[7px] h-[5px] w-[5px] shrink-0"
@@ -138,8 +138,8 @@ function AreaRow({ area, flip }: { area: Area; flip: boolean }) {
 
 function InstrumentFrame({ caption, children }: { caption: string; children: ReactNode }) {
   return (
-    <div className="rounded-sm border border-white/[0.08] bg-[#0D1020] p-5 sm:p-7">
-      <p className="font-mono text-[8px] tracking-[0.22em] text-[#6C7A99] uppercase sm:text-[9px]">
+    <div className="rounded-sm border border-white/[0.08] bg-[#F5F5F7] p-5 sm:p-7">
+      <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
         {caption}
       </p>
       <div className="mt-6">{children}</div>
@@ -150,11 +150,11 @@ function InstrumentFrame({ caption, children }: { caption: string; children: Rea
 function FlowArrow() {
   return (
     <div aria-hidden="true" className="flex flex-col items-center gap-1 md:flex-row md:gap-2">
-      <span className={`h-5 w-px bg-[#398BFF4D] md:h-px md:w-6 ${FLOW_PULSE}`} />
+      <span className={`h-5 w-px bg-[#0071E34D] md:h-px md:w-6 ${FLOW_PULSE}`} />
       <svg
         viewBox="0 0 10 10"
         fill="currentColor"
-        className="h-2 w-2 rotate-90 text-[#398BFF80] md:rotate-0"
+        className="h-2 w-2 rotate-90 text-[#0071E380] md:rotate-0"
       >
         <path d="M0 0 L10 5 L0 10 Z" />
       </svg>
@@ -169,8 +169,8 @@ function AgentsDiagram() {
       <div className="flex items-center">
         {steps.map((step, i) => (
           <Fragment key={step}>
-            <div className="flex-1 rounded-sm border border-[#398BFF59] bg-[#398BFF0F] px-1 py-3 text-center">
-              <span className="font-mono text-[8px] tracking-wider text-[#9FB3FF] sm:text-[9px]">
+            <div className="flex-1 rounded-sm border border-[#0071E359] bg-[#0071E30F] px-1 py-3 text-center">
+              <span className="font-mono text-[8px] tracking-wider text-[#0071E3] sm:text-[9px]">
                 {step}
               </span>
             </div>
@@ -180,17 +180,17 @@ function AgentsDiagram() {
       </div>
 
       <div className="mt-6 flex items-center gap-3">
-        <span className="font-mono text-[8px] tracking-[0.2em] text-[#6C7A99] uppercase">
+        <span className="font-mono text-[8px] tracking-[0.2em] text-[#6E6E73] uppercase">
           State
         </span>
-        <span className="h-1.5 flex-1 rounded-full bg-gradient-to-r from-[#398BFF] to-[#8657FF] opacity-80" />
+        <span className="h-1.5 flex-1 rounded-full bg-[#0071E3] opacity-80" />
       </div>
 
       <div className="mt-5 flex flex-wrap items-center gap-3">
-        <span className="rounded-sm border border-dashed border-[#398BFF59] bg-[#398BFF12] px-2.5 py-1 font-mono text-[8px] tracking-wider text-[#9FB3FF] uppercase">
+        <span className="rounded-sm border border-dashed border-[#0071E359] bg-[#0071E312] px-2.5 py-1 font-mono text-[8px] tracking-wider text-[#0071E3] uppercase">
           Local window
         </span>
-        <span className="font-mono text-[8px] tracking-wider text-[#6C7A99] uppercase">
+        <span className="font-mono text-[8px] tracking-wider text-[#6E6E73] uppercase">
           feeds each step
         </span>
       </div>
@@ -206,18 +206,18 @@ function LongContextDiagram() {
         <div className="flex-1">
           <div className="space-y-1.5">
             {widths.map((w, i) => (
-              <span key={i} className={`block h-px ${w} bg-[#398BFF33]`} />
+              <span key={i} className={`block h-px ${w} bg-[#0071E333]`} />
             ))}
           </div>
-          <p className="mt-4 font-mono text-[8px] tracking-[0.2em] text-[#6C7A99] uppercase">
+          <p className="mt-4 font-mono text-[8px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Historical context
           </p>
         </div>
 
         <FlowArrow />
 
-        <div className="rounded-sm border border-[#398BFF66] bg-[#398BFF14] px-3 py-5 text-center">
-          <span className="font-mono text-[9px] tracking-wider text-[#9FB3FF] uppercase">
+        <div className="rounded-sm border border-[#0071E366] bg-[#0071E314] px-3 py-5 text-center">
+          <span className="font-mono text-[9px] tracking-wider text-[#0071E3] uppercase">
             Process once
           </span>
         </div>
@@ -225,13 +225,13 @@ function LongContextDiagram() {
         <FlowArrow />
 
         <div className="flex flex-1 flex-col gap-2">
-          <div className="rounded-sm border border-[#398BFF80] bg-[#0D1020] px-3 py-2.5 text-center">
-            <span className="font-mono text-[9px] tracking-wider text-[#CFD6FF] uppercase">
+          <div className="rounded-sm border border-[#0071E380] bg-[#F5F5F7] px-3 py-2.5 text-center">
+            <span className="font-mono text-[9px] tracking-wider text-[#0071E3] uppercase">
               Persistent state
             </span>
           </div>
-          <div className="rounded-sm border border-dashed border-[#398BFF59] bg-[#398BFF12] px-3 py-2.5 text-center">
-            <span className="font-mono text-[9px] tracking-wider text-[#9FB3FF] uppercase">
+          <div className="rounded-sm border border-dashed border-[#0071E359] bg-[#0071E312] px-3 py-2.5 text-center">
+            <span className="font-mono text-[9px] tracking-wider text-[#0071E3] uppercase">
               Recent window
             </span>
           </div>
@@ -247,30 +247,30 @@ function MemoryDiagram() {
       <div className="space-y-6">
         <div>
           <div className="flex items-center justify-between gap-4">
-            <span className="font-mono text-[8px] tracking-[0.18em] text-[#6C7A99] uppercase sm:text-[9px]">
+            <span className="font-mono text-[8px] tracking-[0.18em] text-[#6E6E73] uppercase sm:text-[9px]">
               Active context · conventional
             </span>
-            <span className="font-mono text-[8px] tracking-[0.18em] text-[#6C7A99] uppercase">
+            <span className="font-mono text-[8px] tracking-[0.18em] text-[#6E6E73] uppercase">
               grows
             </span>
           </div>
-          <span className="mt-2 block h-2.5 w-full rounded-full bg-[#398BFF1F]" />
+          <span className="mt-2 block h-2.5 w-full rounded-full bg-[#0071E31F]" />
         </div>
 
         <div>
           <div className="flex items-center justify-between gap-4">
-            <span className="font-mono text-[8px] tracking-[0.18em] text-[#9FB3FF] uppercase sm:text-[9px]">
+            <span className="font-mono text-[8px] tracking-[0.18em] text-[#0071E3] uppercase sm:text-[9px]">
               Persistent state · research
             </span>
-            <span className="font-mono text-[8px] tracking-[0.18em] text-[#9FB3FF] uppercase">
+            <span className="font-mono text-[8px] tracking-[0.18em] text-[#0071E3] uppercase">
               bounded
             </span>
           </div>
-          <span className="mt-2 block h-2.5 w-1/3 rounded-full bg-gradient-to-r from-[#398BFF] to-[#8657FF]" />
+          <span className="mt-2 block h-2.5 w-1/3 rounded-full bg-[#0071E3]" />
         </div>
       </div>
 
-      <p className="mt-7 font-mono text-[8px] tracking-[0.2em] text-[#6C7A99] uppercase">
+      <p className="mt-7 font-mono text-[8px] tracking-[0.2em] text-[#6E6E73] uppercase">
         Hardware-neutral pipeline
       </p>
     </InstrumentFrame>
@@ -284,25 +284,25 @@ function ContinuousDiagram() {
         {[0, 1, 2, 3].map((n) => (
           <div
             key={n}
-            className="rounded-sm border border-[#398BFF59] bg-[#398BFF0F] px-1 py-2.5 text-center"
+            className="rounded-sm border border-[#0071E359] bg-[#0071E30F] px-1 py-2.5 text-center"
           >
-            <span className="font-mono text-[8px] tracking-wider text-[#9FB3FF] uppercase">
+            <span className="font-mono text-[8px] tracking-wider text-[#0071E3] uppercase">
               Output
             </span>
           </div>
         ))}
       </div>
 
-      <div className="relative mt-5 h-px w-full bg-[#242A40]">
+      <div className="relative mt-5 h-px w-full bg-[#D2D2D7]">
         {[0, 1, 2, 3].map((n) => (
           <span
             key={n}
-            className="absolute top-1/2 h-2 w-px -translate-y-1/2 bg-[#398BFF80]"
+            className="absolute top-1/2 h-2 w-px -translate-y-1/2 bg-[#0071E380]"
             style={{ left: `${(n / 3) * 100}%` }}
           />
         ))}
       </div>
-      <div className="mt-1.5 grid grid-cols-4 font-mono text-[8px] tracking-wider text-[#6C7A99]">
+      <div className="mt-1.5 grid grid-cols-4 font-mono text-[8px] tracking-wider text-[#6E6E73]">
         <span>t0</span>
         <span>t1</span>
         <span>t2</span>
@@ -310,10 +310,10 @@ function ContinuousDiagram() {
       </div>
 
       <div className="mt-6 flex items-center gap-3">
-        <span className="font-mono text-[8px] tracking-[0.2em] text-[#6C7A99] uppercase">
+        <span className="font-mono text-[8px] tracking-[0.2em] text-[#6E6E73] uppercase">
           State
         </span>
-        <span className="h-1.5 flex-1 rounded-full bg-gradient-to-r from-[#398BFF] to-[#8657FF] opacity-80" />
+        <span className="h-1.5 flex-1 rounded-full bg-[#0071E3] opacity-80" />
       </div>
     </InstrumentFrame>
   )

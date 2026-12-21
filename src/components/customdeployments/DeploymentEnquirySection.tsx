@@ -41,7 +41,7 @@ export function DeploymentEnquirySection({ config }: Props) {
       title={
         <>
           Bring the workload into{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             focus.
           </span>
         </>
@@ -51,26 +51,26 @@ export function DeploymentEnquirySection({ config }: Props) {
     >
       <div className="grid gap-10 lg:grid-cols-[320px_minmax(0,1fr)] lg:gap-12">
         <div className="lg:pt-1">
-          <div className="space-y-px overflow-hidden rounded-sm border border-white/[0.08] bg-white/[0.06]">
+          <div className="space-y-px overflow-hidden rounded-sm border border-white/[0.08] bg-[#F5F5F7]">
             {GUIDANCE.map((point) => (
-              <article key={point.index} className="bg-[#070914] p-5">
+              <article key={point.index} className="bg-[#FFFFFF] p-5">
                 <span
                   aria-hidden="true"
-                  className="font-mono text-[11px] tracking-[0.2em] text-[#398BFF]"
+                  className="font-mono text-[11px] tracking-[0.2em] text-[#0071E3]"
                 >
                   {point.index}
                 </span>
-                <h3 className="mt-3 font-display text-base tracking-[-0.01em] text-[#F7F8FF]">
+                <h3 className="mt-3 font-display text-base tracking-[-0.01em] text-[#1D1D1F]">
                   {point.title}
                 </h3>
-                <p className="mt-2 text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+                <p className="mt-2 text-sm leading-[1.7] text-[#555555] text-pretty">
                   {point.body}
                 </p>
               </article>
             ))}
           </div>
 
-          <p className="mt-6 text-xs leading-[1.65] text-[#6C7A99] text-pretty">
+          <p className="mt-6 text-xs leading-[1.65] text-[#6E6E73] text-pretty">
             Submissions are delivered to AVIKRAT's enquiry endpoint. If you would
             prefer a different channel, the contact page covers general and
             research enquiries.

@@ -56,27 +56,27 @@ export function ReadingPathSection() {
           <li key={s.index} className="relative">
             <Link
               to={s.to}
-              className="group flex h-full flex-col border-t border-white/[0.08] pt-6 transition-colors duration-200 hover:border-[#398BFF]/50 focus-visible:border-[#398BFF]/60"
+              className="group flex h-full flex-col border-t border-white/[0.08] pt-6 transition-colors duration-200 hover:border-[#0071E3]/50 focus-visible:border-[#0071E3]/60"
             >
               <div className="flex items-center gap-4">
                 <span
-                  className="font-display text-3xl leading-none font-normal tracking-[-0.02em] text-[#398BFF] transition-colors duration-200 group-hover:text-[#9FB3FF]"
+                  className="font-display text-3xl leading-none font-normal tracking-[-0.02em] text-[#0071E3] transition-colors duration-200 group-hover:text-[#0071E3]"
                 >
                   {s.index}
                 </span>
                 <span aria-hidden="true" className="h-px flex-1 bg-white/[0.08]" />
               </div>
 
-              <h3 className="mt-5 font-display text-xl leading-snug font-normal tracking-[-0.01em] text-[#F7F8FF] transition-colors duration-200 group-hover:text-[#9FB3FF]">
+              <h3 className="mt-5 font-display text-xl leading-snug font-normal tracking-[-0.01em] text-[#1D1D1F] transition-colors duration-200 group-hover:text-[#0071E3]">
                 {s.title}
               </h3>
-              <p className="mt-3 flex-1 text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+              <p className="mt-3 flex-1 text-sm leading-[1.7] text-[#555555] text-pretty">
                 {s.description}
               </p>
 
               <span
                 aria-hidden="true"
-                className="mt-6 inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6C7A99] uppercase transition-colors duration-200 group-hover:text-[#9FB3FF]"
+                className="mt-6 inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
               >
                 Start
                 <svg

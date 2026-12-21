@@ -45,7 +45,7 @@ export default function CustomDeployments() {
 
   return (
     <div
-      className="flex w-full flex-col text-white"
+      className="flex w-full flex-col text-text-primary"
       style={{ backgroundColor: DEPLOY_SURFACE.base }}
     >
       <DeploymentHero />

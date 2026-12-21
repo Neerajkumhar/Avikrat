@@ -10,7 +10,7 @@ export default function Interns() {
   })
 
   return (
-    <div className="min-h-[60vh] w-full bg-navy-950 text-navy-ink" data-theme="dark">
+    <div className="min-h-[60vh] w-full bg-white text-navy-ink">
       <div className="mx-auto w-full max-w-5xl px-5 py-16 sm:px-8 sm:py-24">
         <header className="max-w-2xl">
           <p className="font-mono text-xs tracking-[0.2em] text-navy-accent-bright uppercase">

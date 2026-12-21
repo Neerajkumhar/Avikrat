@@ -7,13 +7,13 @@
  * band used to alternate section rhythm.
  */
 export const RESEARCH_SURFACE = {
-  base: '#070914',
-  raised: '#0D1020',
-  text: '#F7F8FF',
-  textSecondary: '#A1A9BF',
-  accent: '#398BFF',
-  violet: '#8657FF',
-  border: '#242A40',
+  base: '#FFFFFF',
+  raised: '#F5F5F7',
+  text: '#1D1D1F',
+  textSecondary: '#555555',
+  accent: '#0071E3',
+  violet: '#0071E3',
+  border: '#D2D2D7',
 } as const
 
-export const RESEARCH_GRADIENT = 'linear-gradient(90deg,#398BFF 0%,#8657FF 100%)'
+export const RESEARCH_GRADIENT = 'linear-gradient(90deg,#0071E3 0%,#0071E3 100%)'

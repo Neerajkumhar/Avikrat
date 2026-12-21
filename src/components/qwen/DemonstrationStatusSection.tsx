@@ -34,19 +34,19 @@ export function DemonstrationStatusSection() {
         {rows.map((row) => (
           <div
             key={row.label}
-            className="flex flex-col gap-2 border-b border-white/[0.06] py-5 sm:flex-row sm:items-center sm:justify-between sm:gap-8"
+            className="flex flex-col gap-2 border-b border-border py-5 sm:flex-row sm:items-center sm:justify-between sm:gap-8"
           >
-            <dt className="font-mono text-[10px] tracking-[0.2em] text-[#6C7A99] uppercase">
+            <dt className="font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase">
               {row.label}
             </dt>
             <dd className="sm:text-right">
               {row.tone === 'pending' ? (
-                <span className="inline-flex items-center gap-2 rounded-[1px] border border-[#B9A45C]/40 bg-[#B9A45C]/[0.06] px-2.5 py-1">
+                <span className="inline-flex items-center gap-2 rounded-[1px] border border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] px-2.5 py-1">
                   <span
                     aria-hidden="true"
-                    className="h-[5px] w-[5px] rounded-[1px] bg-[#B9A45C] shadow-[0_0_8px_rgba(185,164,92,0.7)]"
+                    className="h-[5px] w-[5px] rounded-[1px] bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]"
                   />
-                  <span className="font-mono text-[9px] tracking-[0.14em] text-[#C9B368] uppercase">
+                  <span className="font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
                     Pending
                   </span>
                 </span>
@@ -54,8 +54,8 @@ export function DemonstrationStatusSection() {
                 <span
                   className={`text-[15px] leading-snug ${
                     row.tone === 'accent'
-                      ? 'bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text font-medium text-transparent'
-                      : 'text-[#F7F8FF]'
+                      ? 'bg-[#0071E3] bg-clip-text font-medium text-transparent'
+                      : 'text-[#1D1D1F]'
                   }`}
                 >
                   {row.value}
@@ -66,7 +66,7 @@ export function DemonstrationStatusSection() {
         ))}
       </dl>
 
-      <p className="mt-8 max-w-[600px] font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#5D6784] uppercase">
+      <p className="mt-8 max-w-[600px] font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
         No release date, deployment target, or performance figure is implied by
         this status.
       </p>

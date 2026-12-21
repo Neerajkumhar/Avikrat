@@ -13,8 +13,8 @@ import { DEPLOY_GRADIENT, DEPLOY_SURFACE, FLOW_PULSE } from './deploySurface'
 export function DeploymentArchitectureDiagram() {
   return (
     <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-10">
-      <div className="rounded-sm border border-white/[0.08] bg-[#0D1020] p-6 sm:p-8">
-        <p className="font-mono text-[9px] tracking-[0.22em] text-[#6C7A99] uppercase">
+      <div className="rounded-sm border border-white/[0.08] bg-[#F5F5F7] p-6 sm:p-8">
+        <p className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
           AVIKRAT path
         </p>
 
@@ -26,14 +26,14 @@ export function DeploymentArchitectureDiagram() {
           <Connector label="routed through" />
 
           <HighlightNode>
-            <p className="font-mono text-[9px] tracking-[0.2em] text-[#CFD6FF] uppercase">
+            <p className="font-mono text-[9px] tracking-[0.2em] text-[#0071E3] uppercase">
               AVIKRAT Inference Architecture
             </p>
             <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
               <Chip title="Persistent state" sub="Carried across steps" accent />
               <Chip title="Recent context" sub="Bounded local window" dashed />
             </div>
-            <p className="mt-3 font-mono text-[8px] tracking-[0.16em] text-[#6C7A99] uppercase">
+            <p className="mt-3 font-mono text-[8px] tracking-[0.16em] text-[#6E6E73] uppercase">
               Context processed once · state carried forward
             </p>
           </HighlightNode>
@@ -55,7 +55,7 @@ export function DeploymentArchitectureDiagram() {
       </div>
 
       <aside className="rounded-sm border border-dashed border-white/[0.12] bg-white/[0.015] p-6">
-        <p className="font-mono text-[9px] tracking-[0.22em] text-[#6C7A99] uppercase">
+        <p className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
           Conventional path · baseline
         </p>
 
@@ -69,7 +69,7 @@ export function DeploymentArchitectureDiagram() {
           <BaselineNode label="Output" />
         </div>
 
-        <p className="mt-6 text-xs leading-[1.65] text-[#6C7A99] text-pretty">
+        <p className="mt-6 text-xs leading-[1.65] text-[#6E6E73] text-pretty">
           Shown for contrast: as a session grows, the conventional path revisits
           more of the history on every step. AVIKRAT investigates whether that
           work can be bounded.
@@ -81,12 +81,12 @@ export function DeploymentArchitectureDiagram() {
 
 function FlowNode({ code, label, sub }: { code: string; label: string; sub: string }) {
   return (
-    <div className="w-full rounded-sm border border-[#398BFF59] bg-[#398BFF0F] px-4 py-3.5 text-center">
-      <p className="font-mono text-[8px] tracking-[0.18em] text-[#6C7A99] uppercase">{code}</p>
-      <p className="mt-1 font-mono text-[10px] tracking-[0.12em] text-[#CFD6FF] uppercase sm:text-[11px]">
+    <div className="w-full rounded-sm border border-[#0071E359] bg-[#0071E30F] px-4 py-3.5 text-center">
+      <p className="font-mono text-[8px] tracking-[0.18em] text-[#6E6E73] uppercase">{code}</p>
+      <p className="mt-1 font-mono text-[10px] tracking-[0.12em] text-[#0071E3] uppercase sm:text-[11px]">
         {label}
       </p>
-      <p className="mt-1 text-[11px] leading-[1.5] text-[#8C95AE]">{sub}</p>
+      <p className="mt-1 text-[11px] leading-[1.5] text-[#86868B]">{sub}</p>
     </div>
   )
 }
@@ -119,18 +119,18 @@ function Chip({
     <div
       className={`rounded-sm px-3 py-2.5 text-left ${
         dashed
-          ? 'border border-dashed border-[#398BFF59] bg-[#398BFF12]'
-          : 'border border-[#8657FF99] bg-[#0D1020]'
+          ? 'border border-dashed border-[#0071E359] bg-[#0071E312]'
+          : 'border border-[#0071E399] bg-[#F5F5F7]'
       }`}
     >
       <p
         className={`font-mono text-[9px] tracking-[0.12em] uppercase ${
-          accent ? 'text-[#E8EBFF]' : 'text-[#9FB3FF]'
+          accent ? 'text-[#1D1D1F]' : 'text-[#0071E3]'
         }`}
       >
         {title}
       </p>
-      <p className="mt-0.5 text-[10px] leading-[1.4] text-[#6C7A99]">{sub}</p>
+      <p className="mt-0.5 text-[10px] leading-[1.4] text-[#6E6E73]">{sub}</p>
     </div>
   )
 }
@@ -138,17 +138,17 @@ function Chip({
 function Connector({ label }: { label?: string }) {
   return (
     <div className="flex flex-col items-center py-2">
-      <span className={`h-7 w-px bg-[#398BFF66] ${FLOW_PULSE}`} />
+      <span className={`h-7 w-px bg-[#0071E366] ${FLOW_PULSE}`} />
       <svg
         aria-hidden="true"
         viewBox="0 0 10 6"
         fill="currentColor"
-        className="h-1.5 w-2.5 text-[#398BFF99]"
+        className="h-1.5 w-2.5 text-[#0071E399]"
       >
         <path d="M0 0 L5 6 L10 0 Z" />
       </svg>
       {label ? (
-        <span className="mt-1.5 font-mono text-[8px] tracking-[0.18em] text-[#5D6784] uppercase">
+        <span className="mt-1.5 font-mono text-[8px] tracking-[0.18em] text-[#6E6E73] uppercase">
           {label}
         </span>
       ) : null}
@@ -161,8 +161,8 @@ function BaselineNode({ label, muted = false }: { label: string; muted?: boolean
     <div
       className={`rounded-sm border px-3 py-2.5 text-center font-mono text-[10px] tracking-[0.1em] uppercase ${
         muted
-          ? 'border-dashed border-[#3A4159] bg-white/[0.02] text-[#8C95AE]'
-          : 'border-[#2C3550] bg-white/[0.02] text-[#A1A9BF]'
+          ? 'border-dashed border-[#D2D2D7] bg-white/[0.02] text-[#86868B]'
+          : 'border-[#2C3550] bg-white/[0.02] text-[#555555]'
       }`}
     >
       {label}
@@ -173,7 +173,7 @@ function BaselineNode({ label, muted = false }: { label: string; muted?: boolean
 function BaselineConnector() {
   return (
     <div className="flex justify-center" aria-hidden="true">
-      <span className="h-4 w-px bg-[#3A4159]" />
+      <span className="h-4 w-px bg-[#D2D2D7]" />
     </div>
   )
 }

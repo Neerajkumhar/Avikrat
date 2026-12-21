@@ -29,7 +29,7 @@ export default function Resources() {
 
   return (
     <div
-      className="flex w-full flex-col text-white"
+      className="flex w-full flex-col text-text-primary"
       style={{ backgroundColor: RESOURCES_SURFACE.base }}
     >
       <ResourcesHero />

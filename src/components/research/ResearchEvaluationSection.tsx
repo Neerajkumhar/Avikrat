@@ -53,7 +53,7 @@ export function ResearchEvaluationSection() {
       titleClassName="text-[clamp(1.6rem,5.6vw,3.7rem)]! sm:text-[clamp(2.2rem,5vw,3.5rem)]! lg:text-[clamp(44px,3.8vw,56px)]!"
       surface={RESEARCH_SURFACE}
     >
-      <p className="max-w-[640px] text-[15px] leading-[1.75] text-[#A1A9BF] text-pretty">
+      <p className="max-w-[640px] text-[15px] leading-[1.75] text-[#555555] text-pretty">
         AVIKRAT evaluates the persistent-state architecture against a
         conventional inference baseline. Each dimension is measured under
         documented conditions, so a result can be reproduced rather than
@@ -67,19 +67,19 @@ export function ResearchEvaluationSection() {
             <tr className="border-b border-white/[0.12]">
               <th
                 scope="col"
-                className="py-4 pr-6 font-mono text-[10px] font-normal tracking-[0.2em] text-[#6C7A99] uppercase"
+                className="py-4 pr-6 font-mono text-[10px] font-normal tracking-[0.2em] text-[#6E6E73] uppercase"
               >
                 Evaluation dimension
               </th>
               <th
                 scope="col"
-                className="py-4 pr-6 font-mono text-[10px] font-normal tracking-[0.2em] text-[#6C7A99] uppercase"
+                className="py-4 pr-6 font-mono text-[10px] font-normal tracking-[0.2em] text-[#6E6E73] uppercase"
               >
                 What it evaluates
               </th>
               <th
                 scope="col"
-                className="py-4 pr-6 text-right font-mono text-[10px] font-normal tracking-[0.2em] text-[#6C7A99] uppercase"
+                className="py-4 pr-6 text-right font-mono text-[10px] font-normal tracking-[0.2em] text-[#6E6E73] uppercase"
               >
                 Status
               </th>
@@ -87,14 +87,14 @@ export function ResearchEvaluationSection() {
           </thead>
           <tbody>
             {rows.map((row) => (
-              <tr key={row.label} className="border-b border-white/[0.06]">
+              <tr key={row.label} className="border-b border-border">
                 <td className="py-5 pr-6 align-top">
-                  <span className="font-display text-[15px] leading-snug font-normal text-[#F7F8FF] sm:text-base">
+                  <span className="font-display text-[15px] leading-snug font-normal text-[#1D1D1F] sm:text-base">
                     {row.label}
                   </span>
                 </td>
                 <td className="max-w-[420px] py-5 pr-6 align-top">
-                  <span className="text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+                  <span className="text-sm leading-[1.7] text-[#555555] text-pretty">
                     {row.purpose}
                   </span>
                 </td>
@@ -110,14 +110,14 @@ export function ResearchEvaluationSection() {
       {/* Mobile — stacked */}
       <ul className="mt-10 space-y-px sm:hidden">
         {rows.map((row) => (
-          <li key={row.label} className="border-t border-white/[0.06] py-5">
+          <li key={row.label} className="border-t border-border py-5">
             <div className="flex items-start justify-between gap-4">
-              <span className="font-display text-[15px] leading-snug font-normal text-[#F7F8FF]">
+              <span className="font-display text-[15px] leading-snug font-normal text-[#1D1D1F]">
                 {row.label}
               </span>
               <StatusPill pending={row.pending} label={row.status} />
             </div>
-            <p className="mt-2 text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+            <p className="mt-2 text-sm leading-[1.7] text-[#555555] text-pretty">
               {row.purpose}
             </p>
           </li>
@@ -130,7 +130,7 @@ export function ResearchEvaluationSection() {
             Explore the evaluation framework
           </span>
         </Button>
-        <p className="max-w-[380px] font-mono text-[9px] leading-[1.9] tracking-[0.14em] text-[#5D6784] uppercase sm:text-[10px]">
+        <p className="max-w-[380px] font-mono text-[9px] leading-[1.9] tracking-[0.14em] text-[#6E6E73] uppercase sm:text-[10px]">
           Unavailable results are labelled pending validation — never estimated.
         </p>
       </div>
@@ -143,8 +143,8 @@ function StatusPill({ pending, label }: { pending: boolean; label: string }) {
     <span
       className={`inline-flex shrink-0 items-center rounded-sm border px-2 py-0.5 font-mono text-[10px] tracking-[0.1em] uppercase ${
         pending
-          ? 'border-[#242A40] bg-white/[0.02] text-[#6C7A99]'
-          : 'border-[#398BFF]/30 bg-[#398BFF]/10 text-[#9FB3FF]'
+          ? 'border-[#D2D2D7] bg-white/[0.02] text-[#6E6E73]'
+          : 'border-[#0071E3]/30 bg-[#0071E3]/10 text-[#0071E3]'
       }`}
     >
       {label}

@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { Section } from '../layout/Section'
+import { IconSheetFigure } from '../graphics/StateMotif'
 
 const GLYPHS: Record<string, ReactNode> = {
   agents: (
@@ -99,6 +100,7 @@ export function ApplicationsSection() {
           ))}
         </div>
       </div>
-    </Section>
+            <IconSheetFigure src="/img/09-solutions-icons.png" alt="" caption="Agents, enterprise, edge and real-time - areas of investigation, not validated deployments." />
+      </Section>
   )
 }

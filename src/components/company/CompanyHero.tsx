@@ -49,6 +49,8 @@ export function CompanyHero() {
               <img
                 src="/img/founder-cofounder.webp"
                 alt="Neeraj Kumhar and Vipin Sou, co-founders of AVIKRAT"
+                width={1122}
+                height={1402}
                 className="w-full h-full object-cover rounded-xl"
               />
               <p className="mt-4 font-mono text-xs tracking-[0.2em] text-text-muted uppercase text-center">

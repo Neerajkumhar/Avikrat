@@ -23,30 +23,30 @@ export function DeploymentStackDiagram() {
     >
       <defs>
         <linearGradient id="dep-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#398BFF" />
-          <stop offset="100%" stopColor="#8657FF" />
+          <stop offset="0%" stopColor="#0071E3" />
+          <stop offset="100%" stopColor="#0071E3" />
         </linearGradient>
         <radialGradient id="dep-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#398BFF" stopOpacity="0.22" />
-          <stop offset="100%" stopColor="#398BFF" stopOpacity="0" />
+          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.22" />
+          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
         </radialGradient>
       </defs>
 
-      <text x="24" y="18" fontSize="8" letterSpacing="2.5" fill="#6C7A99">
+      <text x="24" y="18" fontSize="8" letterSpacing="2.5" fill="#6E6E73">
         DEPLOYMENT STACK
       </text>
 
       {/* application / agent */}
-      <rect x="150" y="32" width="220" height="44" rx="2" fill="#398BFF12" stroke="#398BFF59" />
-      <text x="260" y="59" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#9FB3FF">
+      <rect x="150" y="32" width="220" height="44" rx="2" fill="#0071E312" stroke="#0071E359" />
+      <text x="260" y="59" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#0071E3">
         APPLICATION / AGENT
       </text>
 
       <Connector y1={76} y2={98} />
 
       {/* model layer */}
-      <rect x="130" y="98" width="260" height="44" rx="2" fill="#398BFF14" stroke="#398BFF66" />
-      <text x="260" y="125" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#9FB3FF">
+      <rect x="130" y="98" width="260" height="44" rx="2" fill="#0071E314" stroke="#0071E366" />
+      <text x="260" y="125" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#0071E3">
         MODEL LAYER
       </text>
 
@@ -60,19 +60,19 @@ export function DeploymentStackDiagram() {
         width="392"
         height="140"
         rx="2"
-        fill="#398BFF1A"
+        fill="#0071E31A"
         stroke="url(#dep-core)"
         strokeWidth="1.5"
       />
-      <text x="260" y="190" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#CFD6FF">
+      <text x="260" y="190" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#0071E3">
         AVIKRAT INFERENCE ARCHITECTURE
       </text>
 
-      <rect x="92" y="206" width="164" height="46" rx="2" fill="#0D1020" stroke="#8657FF99" />
-      <text x="174" y="226" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#E8EBFF">
+      <rect x="92" y="206" width="164" height="46" rx="2" fill="#F5F5F7" stroke="#0071E399" />
+      <text x="174" y="226" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#1D1D1F">
         PERSISTENT
       </text>
-      <text x="174" y="239" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#E8EBFF">
+      <text x="174" y="239" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#1D1D1F">
         STATE
       </text>
 
@@ -82,14 +82,14 @@ export function DeploymentStackDiagram() {
         width="164"
         height="46"
         rx="2"
-        fill="#398BFF12"
-        stroke="#398BFF59"
+        fill="#0071E312"
+        stroke="#0071E359"
         strokeDasharray="4 3"
       />
-      <text x="346" y="226" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#9FB3FF">
+      <text x="346" y="226" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#0071E3">
         RECENT CONTEXT
       </text>
-      <text x="346" y="239" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#6C7A99">
+      <text x="346" y="239" textAnchor="middle" fontSize="8" letterSpacing="1" fill="#6E6E73">
         WINDOW
       </text>
 
@@ -98,7 +98,7 @@ export function DeploymentStackDiagram() {
         y1="252"
         x2="174"
         y2="272"
-        stroke="#8657FF80"
+        stroke="#0071E380"
         strokeWidth="1.5"
         className={FLOW_PULSE}
       />
@@ -107,31 +107,31 @@ export function DeploymentStackDiagram() {
         y1="252"
         x2="346"
         y2="272"
-        stroke="#398BFF80"
+        stroke="#0071E380"
         strokeWidth="1.5"
         className={FLOW_PULSE}
       />
-      <text x="260" y="286" textAnchor="middle" fontSize="8" letterSpacing="1.5" fill="#6C7A99">
+      <text x="260" y="286" textAnchor="middle" fontSize="8" letterSpacing="1.5" fill="#6E6E73">
         STATE CARRIED FORWARD · WINDOW BOUNDED
       </text>
 
       <Connector y1={304} y2={326} />
 
       {/* execution environment */}
-      <rect x="140" y="326" width="240" height="44" rx="2" fill="#398BFF14" stroke="#398BFF66" />
-      <text x="260" y="353" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#9FB3FF">
+      <rect x="140" y="326" width="240" height="44" rx="2" fill="#0071E314" stroke="#0071E366" />
+      <text x="260" y="353" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#0071E3">
         EXECUTION ENVIRONMENT
       </text>
 
       <Connector y1={370} y2={392} />
 
       {/* monitoring & evaluation */}
-      <rect x="120" y="392" width="280" height="48" rx="2" fill="#0D1020" stroke="#8657FF99" />
-      <text x="260" y="421" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#E8EBFF">
+      <rect x="120" y="392" width="280" height="48" rx="2" fill="#F5F5F7" stroke="#0071E399" />
+      <text x="260" y="421" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#1D1D1F">
         MONITORING &amp; EVALUATION
       </text>
 
-      <text x="260" y="472" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#5D6784">
+      <text x="260" y="472" textAnchor="middle" fontSize="8" letterSpacing="2" fill="#6E6E73">
         CONCEPTUAL LAYER VIEW · NOT A PRODUCTION TOPOLOGY
       </text>
     </svg>
@@ -146,11 +146,11 @@ function Connector({ y1, y2 }: { y1: number; y2: number }) {
         y1={y1}
         x2="260"
         y2={y2 - 8}
-        stroke="#398BFF99"
+        stroke="#0071E399"
         strokeWidth="1.5"
         className={FLOW_PULSE}
       />
-      <path d={`M255 ${y2 - 8} L260 ${y2} L265 ${y2 - 8} Z`} fill="#398BFF99" />
+      <path d={`M255 ${y2 - 8} L260 ${y2} L265 ${y2 - 8} Z`} fill="#0071E399" />
     </>
   )
 }

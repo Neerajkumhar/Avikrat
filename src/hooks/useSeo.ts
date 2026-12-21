@@ -8,7 +8,7 @@ export interface SeoInput {
   ogType?: 'website' | 'article'
 }
 
-const SITE_URL = 'https://avikrat.ai'
+const SITE_URL = 'https://avikrat.com'
 const OG_IMAGE = '/img/11-og-image.png'
 
 function upsertMeta(

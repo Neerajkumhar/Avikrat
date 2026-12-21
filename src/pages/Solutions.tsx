@@ -7,6 +7,7 @@ import { WorkloadComparisonSection } from '../components/solutions/WorkloadCompa
 import { AudiencesSection } from '../components/solutions/AudiencesSection'
 import { EvaluationFrameworkSection } from '../components/solutions/EvaluationFrameworkSection'
 import { StartingPointSection } from '../components/solutions/StartingPointSection'
+import { ComparisonBarsMotif, IconSheetFigure } from '../components/graphics/StateMotif'
 
 /**
  * Solutions — where the inference architecture may matter.
@@ -28,11 +29,12 @@ export default function Solutions() {
 
   return (
     <div
-      className="flex w-full flex-col text-white"
+      className="flex w-full flex-col text-text-primary"
       style={{ backgroundColor: SOLUTIONS_SURFACE.base }}
     >
       <SolutionsHero />
       <WorkloadAreasSection />
+      <div className="bg-white"><IconSheetFigure src="/img/09-solutions-icons.png" alt="" caption="Workload areas under investigation: agents, enterprise, edge and real-time systems." /><ComparisonBarsMotif className="mx-auto w-full max-w-[720px] px-6 pb-10" /></div>
       <WorkloadComparisonSection />
       <AudiencesSection />
       <EvaluationFrameworkSection />

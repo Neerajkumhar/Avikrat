@@ -22,13 +22,13 @@ export function CentralQuestionSection() {
       surface={RESEARCH_SURFACE}
     >
       <div className="grid gap-6 lg:grid-cols-12 lg:gap-16">
-        <p className="max-w-[560px] text-[15px] leading-[1.75] text-[#A1A9BF] text-pretty lg:col-span-7">
+        <p className="max-w-[560px] text-[15px] leading-[1.75] text-[#555555] text-pretty lg:col-span-7">
           Conventional inference often uses accumulated context as part of the
           active input to subsequent decoding. AVIKRAT investigates an approach
           in which historical information is processed into a persistent
           representation and combined with recent local context.
         </p>
-        <p className="max-w-[420px] font-mono text-[10px] leading-[1.9] tracking-[0.12em] text-[#5D6784] uppercase lg:col-span-5">
+        <p className="max-w-[420px] font-mono text-[10px] leading-[1.9] tracking-[0.12em] text-[#6E6E73] uppercase lg:col-span-5">
           This is a conceptual architecture. Implementation details and
           performance outcomes have not been validated.
         </p>
@@ -59,7 +59,7 @@ export function CentralQuestionSection() {
           </div>
         </div>
 
-        <p className="mt-8 max-w-[720px] font-mono text-[9px] leading-[1.9] tracking-[0.16em] text-[#5D6784] uppercase sm:text-[10px]">
+        <p className="mt-8 max-w-[720px] font-mono text-[9px] leading-[1.9] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[10px]">
           Both paths produce the next token. The difference is what the inference
           path carries between steps — and what it re-processes.
         </p>
@@ -78,42 +78,42 @@ function QuestionComparison() {
     >
       <defs>
         <linearGradient id="rq-grad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#398BFF" />
-          <stop offset="100%" stopColor="#8657FF" />
+          <stop offset="0%" stopColor="#0071E3" />
+          <stop offset="100%" stopColor="#0071E3" />
         </linearGradient>
       </defs>
 
       {/* lane A — conventional */}
-      <text x="40" y="46" fontSize="9" letterSpacing="2.5" fill="#6C7A99">
+      <text x="40" y="46" fontSize="9" letterSpacing="2.5" fill="#6E6E73">
         CONVENTIONAL PATH
       </text>
       <Node x={40} y={58} w={190} h={44} label="HISTORICAL CONTEXT" muted />
-      <FlowArrow x1={230} y1={80} x2={270} y2={80} color="#3A4460" />
+      <FlowArrow x1={230} y1={80} x2={270} y2={80} color="#D2D2D7" />
       <Node x={270} y={58} w={330} h={44} label="ACTIVE CONTEXT" muted />
-      <FlowArrow x1={600} y1={80} x2={640} y2={80} color="#3A4460" />
+      <FlowArrow x1={600} y1={80} x2={640} y2={80} color="#D2D2D7" />
       <Node x={640} y={58} w={330} h={44} label="NEXT-TOKEN GENERATION" muted />
-      <text x="435" y="120" textAnchor="middle" fontSize="8" letterSpacing="1.5" fill="#5D6784">
+      <text x="435" y="120" textAnchor="middle" fontSize="8" letterSpacing="1.5" fill="#6E6E73">
         ACCUMULATED HISTORY CARRIED FORWARD EACH STEP
       </text>
 
       {/* divider */}
-      <line x1="40" y1="150" x2="970" y2="150" stroke="#242A40" />
+      <line x1="40" y1="150" x2="970" y2="150" stroke="#D2D2D7" />
 
       {/* lane B — AVIKRAT research direction */}
-      <text x="40" y="180" fontSize="9" letterSpacing="2.5" fill="#9FB3FF">
+      <text x="40" y="180" fontSize="9" letterSpacing="2.5" fill="#0071E3">
         AVIKRAT RESEARCH DIRECTION
       </text>
       <Node x={40} y={192} w={190} h={50} label="HISTORICAL CONTEXT" />
-      <FlowArrow x1={230} y1={217} x2={270} y2={217} color="#398BFF80" />
+      <FlowArrow x1={230} y1={217} x2={270} y2={217} color="#0071E380" />
       <Node x={270} y={192} w={150} h={50} label="PROCESS ONCE" />
-      <FlowArrow x1={420} y1={217} x2={460} y2={217} color="#398BFF80" />
+      <FlowArrow x1={420} y1={217} x2={460} y2={217} color="#0071E380" />
       <Node x={460} y={192} w={300} h={50} label="PERSISTENT STATE + RECENT CONTEXT" core />
-      <FlowArrow x1={760} y1={217} x2={800} y2={217} color="#8657FF80" />
+      <FlowArrow x1={760} y1={217} x2={800} y2={217} color="#0071E380" />
       <Node x={800} y={192} w={170} h={50} label="NEXT-TOKEN GENERATION" />
-      <text x="345" y="266" textAnchor="middle" fontSize="8" letterSpacing="1.5" fill="#9FB3FF">
+      <text x="345" y="266" textAnchor="middle" fontSize="8" letterSpacing="1.5" fill="#0071E3">
         HISTORY COMPRESSED ONCE
       </text>
-      <text x="610" y="266" textAnchor="middle" fontSize="8" letterSpacing="1.5" fill="#9FB3FF">
+      <text x="610" y="266" textAnchor="middle" fontSize="8" letterSpacing="1.5" fill="#0071E3">
         STATE RETAINED ACROSS STEPS
       </text>
     </svg>
@@ -137,9 +137,9 @@ function Node({
   muted?: boolean
   core?: boolean
 }) {
-  const fill = core ? '#398BFF1F' : muted ? '#0A0E1C' : '#0D1020'
-  const stroke = core ? 'url(#rq-grad)' : muted ? '#2A3350' : '#398BFF59'
-  const textFill = core ? '#E8EBFF' : muted ? '#8E9AB2' : '#B6C2FF'
+  const fill = core ? '#0071E31F' : muted ? '#F5F5F7' : '#F5F5F7'
+  const stroke = core ? 'url(#rq-grad)' : muted ? '#D2D2D7' : '#0071E359'
+  const textFill = core ? '#1D1D1F' : muted ? '#6E6E73' : '#B6C2FF'
   return (
     <>
       <rect x={x} y={y} width={w} height={h} rx="2" fill={fill} stroke={stroke} />
@@ -191,19 +191,19 @@ function ComparisonRail({
 }) {
   const electric = tone === 'electric'
   return (
-    <div className="border-t border-white/[0.06] pt-6">
+    <div className="border-t border-border pt-6">
       <div className="flex items-center gap-3">
         <span
           aria-hidden="true"
           className={`h-[3px] w-[3px] ${
             electric
-              ? 'bg-[#398BFF] shadow-[0_0_8px_rgba(57,143,255,0.9)]'
-              : 'bg-[#3A4460]'
+              ? 'bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.9)]'
+              : 'bg-[#D2D2D7]'
           }`}
         />
         <p
           className={`font-mono text-[9px] tracking-[0.22em] uppercase sm:text-[10px] ${
-            electric ? 'text-[#9FB3FF]' : 'text-[#67728C]'
+            electric ? 'text-[#0071E3]' : 'text-[#67728C]'
           }`}
         >
           {header}
@@ -219,25 +219,25 @@ function ComparisonRail({
                 aria-hidden="true"
                 className={`absolute top-[3px] -left-5 h-[9px] w-[9px] rounded-[1px] border ${
                   isCore
-                    ? 'border-transparent bg-gradient-to-br from-[#398BFF] to-[#8657FF] shadow-[0_0_14px_rgba(57,143,255,0.75)]'
+                    ? 'border-transparent bg-[#0071E3] shadow-[0_0_14px_rgba(57,143,255,0.75)]'
                     : electric
-                      ? 'border-[#398BFF]/60 bg-[#0D1020]'
-                      : 'border-[#2A3350] bg-[#0A0E1C]'
+                      ? 'border-[#0071E3]/60 bg-[#F5F5F7]'
+                      : 'border-[#D2D2D7] bg-[#F5F5F7]'
                 }`}
               />
               <div className="pl-6">
                 <p
                   className={`text-[15px] leading-snug font-medium ${
                     isCore
-                      ? 'bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent'
+                      ? 'bg-[#0071E3] bg-clip-text text-transparent'
                       : electric
-                        ? 'text-[#E8EBFF]'
-                        : 'text-[#9AA5BC]'
+                        ? 'text-[#1D1D1F]'
+                        : 'text-[#86868B]'
                   }`}
                 >
                   {step}
                 </p>
-                <p className="mt-1 font-mono text-[9px] tracking-[0.14em] text-[#5D6784] uppercase">
+                <p className="mt-1 font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
                   Step {String(i + 1).padStart(2, '0')}
                 </p>
               </div>

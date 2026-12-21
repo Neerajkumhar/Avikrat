@@ -17,7 +17,7 @@ export function WorkloadChallengeSection() {
       title={
         <>
           Inference requirements are{' '}
-          <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
+          <span className="bg-[#0071E3] bg-clip-text text-transparent">
             workload-specific.
           </span>
         </>
@@ -25,33 +25,33 @@ export function WorkloadChallengeSection() {
       lede="No single configuration fits every system. These are the characteristics that decide what a deployment actually has to do — and each one changes the answer."
       surface={DEPLOY_SURFACE}
     >
-      <div className="grid gap-px overflow-hidden rounded-sm border border-white/[0.08] bg-white/[0.06] sm:grid-cols-2">
+      <div className="grid gap-px overflow-hidden rounded-sm border border-white/[0.08] bg-[#F5F5F7] sm:grid-cols-2">
         {challengePanels.map((panel) => (
-          <article key={panel.code} className="bg-[#0D1020] p-7 sm:p-8">
+          <article key={panel.code} className="bg-[#F5F5F7] p-7 sm:p-8">
             <div className="flex items-center gap-3">
               <span
                 aria-hidden="true"
-                className="flex h-7 w-7 items-center justify-center rounded-sm border border-[#242A40] font-mono text-[10px] text-[#9FB3FF]"
+                className="flex h-7 w-7 items-center justify-center rounded-sm border border-[#D2D2D7] font-mono text-[10px] text-[#0071E3]"
               >
                 {panel.code}
               </span>
               <span className="h-px flex-1 bg-white/[0.08]" />
             </div>
 
-            <h3 className="mt-5 font-display text-xl leading-[1.15] tracking-[-0.01em] text-[#F7F8FF]">
+            <h3 className="mt-5 font-display text-xl leading-[1.15] tracking-[-0.01em] text-[#1D1D1F]">
               {panel.title}
             </h3>
 
-            <p className="mt-3 max-w-[480px] text-sm leading-[1.7] text-[#A1A9BF] text-pretty">
+            <p className="mt-3 max-w-[480px] text-sm leading-[1.7] text-[#555555] text-pretty">
               {panel.body}
             </p>
 
-            <p className="mt-7 font-mono text-[9px] tracking-[0.25em] text-[#6C7A99] uppercase">
+            <p className="mt-7 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
               Questions this raises
             </p>
             <ul className="mt-3 space-y-2.5">
               {panel.considerations.map((item) => (
-                <li key={item} className="flex gap-3 text-sm leading-[1.6] text-[#C4CBE0]">
+                <li key={item} className="flex gap-3 text-sm leading-[1.6] text-[#555555]">
                   <span
                     aria-hidden="true"
                     className="mt-[7px] h-[5px] w-[5px] shrink-0"
