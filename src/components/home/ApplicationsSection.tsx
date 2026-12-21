@@ -62,7 +62,7 @@ export function ApplicationsSection() {
             06 — Applications
           </p>
         </div>
-        <h2 className="font-display text-balance font-semibold leading-[1.04] tracking-[-0.028em] text-text-primary text-[clamp(2rem,6vw,2.75rem)] lg:text-[clamp(2.75rem,4vw,3.75rem)]">
+        <h2 className="font-display text-balance font-semibold leading-[1.04] tracking-[-0.028em] text-text-primary text-[clamp(2rem,6vw,2.75rem)] lg:text-[clamp(2.5rem,3.4vw,3.25rem)]">
           Built for AI systems that don't stop.
         </h2>
         <p className="mt-6 max-w-[600px] text-[16px] leading-[1.7] text-text-secondary sm:text-[17px]">

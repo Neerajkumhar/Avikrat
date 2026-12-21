@@ -12,7 +12,7 @@ export function Footer() {
       <div className="mx-auto w-full max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="grid gap-x-10 gap-y-12 py-16 lg:grid-cols-12 lg:py-20">
           <div className="lg:col-span-4">
-            <Logo />
+            <Logo imgClassName="h-7" />
             <p className="mt-6 max-w-sm text-[15px] leading-7 text-text-secondary text-pretty">
               {brand.positioning}
             </p>

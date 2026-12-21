@@ -65,7 +65,7 @@ export function SectionShell({
 
       ) : null}
 
-      <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-20 sm:px-8 sm:py-28 lg:px-12 lg:py-32">
+      <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24 xl:py-28">
         <div className={split ? 'grid gap-12 lg:grid-cols-12 lg:gap-16' : undefined}>
           <div
             ref={headerRef}
@@ -89,7 +89,7 @@ export function SectionShell({
                 className={`font-display font-semibold tracking-[-0.028em] text-balance ${
                   split
                     ? 'text-3xl leading-[1.05] sm:text-4xl lg:text-[3.25rem]'
-                    : 'text-[2rem] leading-[1.05] sm:text-4xl lg:text-[clamp(44px,4.8vw,64px)]'
+                    : 'text-[2rem] leading-[1.05] sm:text-4xl lg:text-[clamp(38px,3.6vw,54px)]'
                 }`}
               >
                 {title}

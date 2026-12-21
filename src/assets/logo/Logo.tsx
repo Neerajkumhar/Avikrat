@@ -16,7 +16,7 @@ export function Logo({ className = '', imgClassName = '', invert = false }: Logo
         alt="AVIKRAT — प्रज्ञाया नवीनं रूपम्"
         width={1600}
         height={227}
-        className={`h-7 w-auto object-contain transition-opacity duration-150 hover:opacity-95 ${
+        className={`h-5 w-auto object-contain transition-opacity duration-150 hover:opacity-95 ${
           invert ? 'brightness-0 invert' : ''
         } ${imgClassName}`}
         loading="eager"

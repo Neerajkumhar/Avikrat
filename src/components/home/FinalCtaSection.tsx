@@ -15,7 +15,7 @@ export function FinalCtaSection() {
             <span className="h-px w-10 bg-accent/40" aria-hidden="true" />
           </div>
 
-          <h2 className="font-display text-4xl leading-[1.02] font-semibold tracking-[-0.03em] text-text-primary text-balance sm:text-6xl lg:text-[clamp(56px,7vw,88px)]">
+          <h2 className="font-display text-4xl leading-[1.02] font-semibold tracking-[-0.03em] text-text-primary text-balance sm:text-6xl lg:text-[clamp(48px,5.5vw,72px)]">
             Build more efficient AI.
           </h2>
 

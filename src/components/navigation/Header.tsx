@@ -43,20 +43,20 @@ export function Header() {
          * so the nav owns its own space and can never be pushed under the CTA.
          * `min-w-0` on the middle track lets it shrink instead of overflowing.
          */}
-        <div className="mx-auto grid h-[64px] sm:h-[72px] w-full max-w-[1400px] grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 sm:gap-3 lg:gap-8 xl:gap-10 px-4 sm:px-5 md:px-6 lg:px-8">
+        <div className="mx-auto grid h-[64px] sm:h-[72px] w-full max-w-[1400px] grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 sm:gap-3 xl:gap-4 min-[1400px]:gap-8 px-4 sm:px-5 md:px-6 xl:px-6 min-[1400px]:px-8">
           {/* Left: brand */}
           <Link
             to="/"
             aria-label="AVIKRAT home"
-            className="flex shrink-0 items-center justify-self-start w-[132px] sm:w-[150px] lg:w-[160px] lg:mr-2 transition-opacity duration-150 hover:opacity-90"
+            className="flex shrink-0 items-center justify-self-start w-auto transition-opacity duration-150 hover:opacity-90"
           >
-            <Logo imgClassName="h-5 lg:h-[22px]" />
+            <Logo imgClassName="h-5 min-[1400px]:h-[22px]" />
           </Link>
 
           {/* Center: primary navigation (desktop) */}
           <nav
             aria-label="Primary"
-            className="hidden min-w-0 flex items-center justify-center gap-4 lg:flex lg:gap-4 xl:gap-6"
+            className="hidden min-w-0 items-center justify-center xl:flex xl:gap-3 min-[1400px]:gap-5"
           >
             {navItems.map((item, index) => {
               const alignRight = index >= navItems.length - 1
@@ -65,7 +65,7 @@ export function Header() {
                   <NavLink
                     to={item.to}
                     className={({ isActive }) =>
-                      `relative inline-flex items-center gap-1.5 text-[12px] xl:text-[13px] font-medium uppercase tracking-[0.08em] transition-colors duration-150 ${
+                      `relative inline-flex items-center gap-1.5 text-[11px] min-[1400px]:text-[12px] font-medium uppercase tracking-[0.06em] min-[1400px]:tracking-[0.08em] transition-colors duration-150 ${
                         isActive
                           ? 'text-text-primary after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:w-full after:bg-accent'
                           : 'text-text-secondary hover:text-text-primary'
@@ -74,7 +74,7 @@ export function Header() {
                   >
                     <span className="whitespace-nowrap">{item.label}</span>
                     <ChevronDown
-                      className="h-3.5 w-3.5 shrink-0 text-text-primary/40 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
+                      className="hidden h-3.5 w-3.5 shrink-0 text-text-primary/40 min-[1400px]:block transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
                       strokeWidth={2}
                       aria-hidden="true"
                     />
@@ -114,7 +114,7 @@ export function Header() {
           {/* Right: desktop actions + mobile controls (mutually exclusive) */}
           <div className="flex items-center justify-self-end gap-2">
             {/* Desktop actions */}
-            <div className="hidden items-center gap-2 lg:flex lg:gap-3 xl:gap-4">
+            <div className="hidden items-center gap-2 xl:flex xl:gap-2.5 min-[1400px]:gap-4">
               <div className="h-6 w-px bg-black/10" aria-hidden="true" />
 
               <button
@@ -129,10 +129,10 @@ export function Header() {
               {/* Primary CTA */}
               <Link
                 to={primaryCta.to}
-                className="group relative inline-flex h-12 shrink-0 items-center justify-center gap-2 overflow-hidden whitespace-nowrap rounded-lg bg-text-primary px-4 text-text-inverse transition-[filter,box-shadow,transform] duration-150 hover:bg-black hover:shadow-[0_4px_18px_rgba(0,0,0,0.25)] active:scale-[0.98]"
+                className="group relative inline-flex h-10 min-[1400px]:h-11 shrink-0 items-center justify-center gap-2 overflow-hidden whitespace-nowrap rounded-lg bg-text-primary px-3.5 min-[1400px]:px-4 text-text-inverse transition-[filter,box-shadow,transform] duration-150 hover:bg-black hover:shadow-[0_4px_18px_rgba(0,0,0,0.25)] active:scale-[0.98]"
               >
                 <span className="relative z-10 flex items-center gap-2">
-                  <span className="font-display uppercase tracking-[0.18em] text-xs">
+                  <span className="font-display uppercase tracking-[0.12em] min-[1400px]:tracking-[0.16em] text-[11px] min-[1400px]:text-xs">
                     {primaryCta.label}
                   </span>
                   <ArrowRight
@@ -191,7 +191,7 @@ export function Header() {
             </div>
 
             {/* Mobile controls */}
-            <div className="flex items-center gap-2 lg:hidden">
+            <div className="flex items-center gap-2 xl:hidden">
               <button
                 type="button"
                 onClick={handleOpenSearch}

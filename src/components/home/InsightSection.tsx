@@ -34,7 +34,7 @@ export function InsightSection() {
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <header className="mb-14 max-w-3xl sm:mb-16">
           <p className="eyebrow mb-7">02 - The insight</p>
-          <h2 className="font-display font-semibold leading-[1.04] tracking-[-0.028em] text-balance text-text-primary text-[clamp(2rem,6vw,2.75rem)] lg:text-[clamp(2.75rem,4vw,3.75rem)]">
+          <h2 className="font-display font-semibold leading-[1.04] tracking-[-0.028em] text-balance text-text-primary text-[clamp(2rem,6vw,2.75rem)] lg:text-[clamp(2.5rem,3.4vw,3.25rem)]">
             Carry forward what matters, not the entire history.
           </h2>
           <p className="mt-6 max-w-2xl text-[16px] leading-[1.7] text-text-secondary sm:text-[17px]">

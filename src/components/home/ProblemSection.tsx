@@ -83,7 +83,7 @@ export function ProblemSection() {
             </p>
           </div>
 
-          <h2 className="font-display text-[clamp(42px,5.4vw,68px)] leading-[1.02] font-bold tracking-[-0.03em] text-text-primary">
+          <h2 className="font-display text-[clamp(36px,4.2vw,54px)] leading-[1.02] font-bold tracking-[-0.03em] text-text-primary">
             History keeps
             <br />
             growing.

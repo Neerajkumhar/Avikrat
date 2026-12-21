@@ -48,7 +48,7 @@ export function CompanySection() {
               </p>
             </div>
 
-            <h2 className="font-display text-balance font-semibold leading-[1.04] tracking-[-0.028em] text-text-primary text-[clamp(2rem,6vw,2.75rem)] lg:text-[clamp(2.75rem,4vw,3.75rem)] xl:text-[clamp(2.625rem,3vw,2.6875rem)]">
+            <h2 className="font-display text-balance font-semibold leading-[1.04] tracking-[-0.028em] text-text-primary text-[clamp(2rem,6vw,2.75rem)] lg:text-[clamp(2.5rem,3.4vw,3.25rem)] xl:text-[clamp(2.625rem,3vw,2.6875rem)]">
               Built in India.<br />
               Designed for the world's<br />
               <span className="hidden sm:block">AI infrastructure.</span>
