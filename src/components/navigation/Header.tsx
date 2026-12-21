@@ -30,8 +30,8 @@ export function Header() {
 
   const headerClassName = `sticky top-0 z-40 w-full border-b ${
     scrolled
-      ? 'border-border bg-white/[0.88] backdrop-blur-[20px]'
-      : 'border-transparent bg-white/[0.72] backdrop-blur-[20px]'
+      ? 'border-border bg-white/[0.96]'
+      : 'border-transparent bg-white/[0.96]'
   }`
 
   return (

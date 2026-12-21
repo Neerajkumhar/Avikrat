@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 
 /**
  * First-visit preloader: AVIKRAT logo reveal, recreated from Neeraj's
- * reference HTML using the existing /img/logo.png (no base64 copies).
+ * reference HTML using the existing /img/logo-optimized.svg (no base64 copies).
  * Icon wipes in, wordmark letters rise one by one, tagline wipes open,
  * the two rules beside the tagline fill as progress lines, then the
  * overlay slides up. Shows once per session; skipped for reduced motion.
@@ -106,7 +106,7 @@ export function Preloader() {
     >
       <div className="avk-pre-logo" aria-hidden="true">
         {/* Icon: wipe in left to right */}
-        <img className="avk-pre-img avk-pre-icon" src="/img/logo.png" alt="" />
+        <img className="avk-pre-img avk-pre-icon" src="/img/logo-optimized.svg" alt="" />
         {/* Wordmark letters: rise one by one */}
         {LETTERS.map((letter, i) => (
           <span
@@ -116,7 +116,7 @@ export function Preloader() {
           >
             <img
               className="avk-pre-img avk-pre-rise"
-              src="/img/logo.png"
+              src="/img/logo-optimized.svg"
               alt=""
               style={
                 {
@@ -129,7 +129,7 @@ export function Preloader() {
           </span>
         ))}
         {/* Tagline: wipe open from centre */}
-        <img className="avk-pre-img avk-pre-tag" src="/img/logo.png" alt="" />
+        <img className="avk-pre-img avk-pre-tag" src="/img/logo-optimized.svg" alt="" />
         {/* Progress rules beside the tagline */}
         <i className="avk-pre-line avk-pre-line-a" />
         <i className="avk-pre-line avk-pre-line-b" />

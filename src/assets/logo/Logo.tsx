@@ -5,17 +5,17 @@ interface LogoProps {
 }
 
 /**
- * Brand logo mark and typography using /img/logo.png.
+ * Brand logo mark and typography using /img/logo-optimized.svg.
  * Supports invert prop for dark backgrounds like the footer.
  */
 export function Logo({ className = '', imgClassName = '', invert = false }: LogoProps) {
   return (
     <div className={`inline-flex items-center select-none ${className}`}>
       <img
-        src="/img/logo.png"
+        src="/img/logo-optimized.svg"
         alt="AVIKRAT — प्रज्ञाया नवीनं रूपम्"
-        width={6398}
-        height={906}
+        width={1600}
+        height={227}
         className={`h-7 w-auto object-contain transition-opacity duration-150 hover:opacity-95 ${
           invert ? 'brightness-0 invert' : ''
         } ${imgClassName}`}

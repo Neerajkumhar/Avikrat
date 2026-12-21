@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 
 const TOKENS = [
@@ -21,10 +21,21 @@ function ribbonPath(i: number, total: number) {
   return `M ${startX} ${startY} C ${c1x} ${c1y}, ${c2x} ${c2y}, 1095 ${endY}`
 }
 
-function TokenBackground() {
+function TokenBackground({ active }: { active: boolean }) {
   const total = 30
+  const svgRef = useRef<SVGSVGElement>(null)
+  useEffect(() => {
+    const svg = svgRef.current
+    if (!svg) return
+    // SMIL textPath animation re-lays-out 30 long strings every frame.
+    // Pause it whenever the hero is off-screen or the user is scrolling,
+    // so it can never compete with scroll rendering.
+    if (active) svg.unpauseAnimations()
+    else svg.pauseAnimations()
+  }, [active])
   return (
     <svg
+      ref={svgRef}
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 h-full w-full opacity-70 lg:opacity-100"
       viewBox="0 0 1440 820"
@@ -65,9 +76,10 @@ function TokenBackground() {
 
 const TYPED = 'The model\ncarried the token\nstream efficiently'
 
-function LiveOutputCard() {
+function LiveOutputCard({ active }: { active: boolean }) {
   const [count, setCount] = useState(TYPED.length)
   useEffect(() => {
+    if (!active) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     let n = 0
     let timer: ReturnType<typeof setTimeout>
@@ -79,7 +91,7 @@ function LiveOutputCard() {
     }
     timer = setTimeout(tick, 400)
     return () => clearTimeout(timer)
-  }, [])
+  }, [active])
   return (
     <div className="relative z-10 w-full max-w-[430px] rounded-[18px] bg-[#0B4FE0] p-6 text-white shadow-[0_24px_60px_rgba(11,79,224,0.28)] sm:p-7">
       <div className="flex items-center justify-between gap-4">
@@ -117,9 +129,34 @@ function LiveOutputCard() {
 }
 
 export function HeroTokenStream() {
+  const sectionRef = useRef<HTMLElement>(null)
+  const [inView, setInView] = useState(true)
+  const [scrolling, setScrolling] = useState(false)
+  useEffect(() => {
+    const el = sectionRef.current
+    if (!el || typeof IntersectionObserver === 'undefined') return
+    const observer = new IntersectionObserver(
+      (entries) => setInView(entries[0].isIntersecting),
+      { rootMargin: '80px 0px' },
+    )
+    observer.observe(el)
+    let idle: ReturnType<typeof setTimeout>
+    const onScroll = () => {
+      setScrolling(true)
+      clearTimeout(idle)
+      idle = setTimeout(() => setScrolling(false), 160)
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('scroll', onScroll)
+      clearTimeout(idle)
+    }
+  }, [])
+  const active = inView && !scrolling
   return (
-    <section className="relative w-full overflow-hidden bg-white">
-      <TokenBackground />
+    <section ref={sectionRef} className="relative w-full overflow-hidden bg-white [contain:layout_paint]">
+      <TokenBackground active={active} />
       {/* white fade so headline stays legible over ribbons */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(255,255,255,0.96)_0%,rgba(255,255,255,0.88)_34%,rgba(255,255,255,0.25)_58%,rgba(255,255,255,0)_78%)]" />
       <div className="relative mx-auto grid w-full max-w-[1400px] items-center gap-14 px-6 pt-16 pb-16 sm:px-10 lg:grid-cols-[1.15fr_0.85fr] lg:px-14 lg:pt-24 lg:pb-24">
@@ -162,7 +199,7 @@ export function HeroTokenStream() {
           </p>
         </div>
         <div className="relative z-10 flex lg:justify-end">
-          <LiveOutputCard />
+          <LiveOutputCard active={inView} />
         </div>
       </div>
       <div className="relative border-t border-border">
