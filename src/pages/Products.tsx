@@ -25,6 +25,18 @@ export default function Products() {
     title: product.name,
     description: `${product.name}: ${product.tagline} Created by ${product.creator}, powered by ${brand.name}. Early release: download for Windows (23.2 MB) and Linux (31.1 MB). Runs entirely on your device.`,
     path: '/products',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'SoftwareApplication',
+      name: product.name,
+      applicationCategory: 'UtilitiesApplication',
+      operatingSystem: 'Windows 10, Windows 11, Linux',
+      description: product.tagline,
+      url: 'https://avikrat.com/products',
+      downloadUrl: product.installerUrl,
+      author: { '@type': 'Person', name: product.creator },
+      publisher: { '@type': 'Organization', name: brand.name, url: 'https://avikrat.com/' },
+    },
   })
 
   return (

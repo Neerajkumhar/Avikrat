@@ -23,7 +23,7 @@ export default function Resources() {
   useSeo({
     title: 'Resources',
     description:
-      "AVIKRAT's technical resource index: search and browse the architecture, research, benchmarks, model demonstrations, solutions, and company material — every entry linking to the page where it is explained.",
+      "AVIKRAT technical resource index: architecture, research, benchmarks, model demonstrations, solutions and company material, each linked to its page.",
     path: '/resources',
   })
 

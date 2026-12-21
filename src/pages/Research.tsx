@@ -26,7 +26,7 @@ export default function Research() {
   useSeo({
     title: 'Research',
     description:
-      "AVIKRAT's research direction: whether persistent-state architectures can make long-context and long-running AI inference more memory- and cost-efficient — the pillars, the experimental process, the evaluation framework, and the honest state of the work.",
+      "Can persistent-state architectures make long-context AI inference more memory- and cost-efficient? AVIKRAT research pillars, process and honest status.",
     path: '/research',
   })
 

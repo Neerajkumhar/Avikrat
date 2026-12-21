@@ -12,7 +12,7 @@ export default function Models() {
   useSeo({
     title: `Models - ${brand.name}`,
     description:
-      'AVIKRAT works with existing language models while researching the inference architecture: how historical context is processed into a compact persistent representation and used alongside recent context during decoding.',
+      'AVIKRAT works with existing language models while researching how historical context becomes a compact persistent state used during decoding.',
     path: '/models',
   })
 

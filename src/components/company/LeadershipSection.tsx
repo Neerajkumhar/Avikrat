@@ -6,7 +6,7 @@ export function FounderProfile({ profile }: { profile: Record<string, unknown> }
     <div className="glass-panel p-8 md:p-10">
       <div className="relative">
         <img
-          src={profile.photo || '/img/logo.png'}
+          src={profile.photo || '/img/logo-optimized.svg'}
           alt={profile.photoAlt || 'Founder portrait'}
           width={1122}
           height={1402}

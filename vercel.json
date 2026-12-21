@@ -8,5 +8,28 @@
       "source": "/(.*)",
       "destination": "/"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/product",
+      "destination": "/products",
+      "permanent": true
+    },
+    {
+      "source": "/custom-deployments",
+      "destination": "/customdeployments",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.avikrat.com"
+        }
+      ],
+      "destination": "https://avikrat.com/:path*",
+      "permanent": true
+    }
   ]
 }

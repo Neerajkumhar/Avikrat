@@ -23,7 +23,7 @@ export default function Solutions() {
   useSeo({
     title: 'Solutions',
     description:
-      "Where AVIKRAT's persistent-state inference research may apply: long-running agents, long-context applications, memory-constrained inference, and continuous AI systems — areas of investigation, evaluated against an honest measurement framework.",
+      "Where persistent-state inference may apply: long-running agents, long-context apps and memory-constrained inference. Areas under investigation.",
     path: '/solutions',
   })
 

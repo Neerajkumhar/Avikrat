@@ -10,6 +10,7 @@ export default function NotFound() {
     title: 'Page not found',
     description: 'The page you were looking for does not exist.',
     path: '/404',
+    robots: 'noindex, follow',
   })
 
   return (

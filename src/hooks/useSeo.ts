@@ -6,6 +6,8 @@ export interface SeoInput {
   description: string
   path: string
   ogType?: 'website' | 'article'
+  robots?: string
+  jsonLd?: Record<string, unknown>
 }
 
 const SITE_URL = 'https://avikrat.com'
@@ -49,6 +51,8 @@ export function useSeo({
   description,
   path,
   ogType = 'website',
+  robots = 'index, follow',
+  jsonLd,
 }: SeoInput): void {
   useEffect(() => {
     const suffix = title.includes(brand.name) ? '' : ` - ${brand.name}`
@@ -68,6 +72,17 @@ export function useSeo({
     upsertMeta('meta[name="twitter:title"]', 'name', 'twitter:title', fullTitle)
     upsertMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description)
     upsertMeta('meta[name="twitter:image"]', 'name', 'twitter:image', `${SITE_URL}${OG_IMAGE}`)
+    upsertMeta('meta[name="robots"]', 'name', 'robots', robots)
     upsertCanonical(url)
-  }, [title, description, path, ogType])
+    const existing = document.head.querySelector('script[data-seo-jsonld]')
+    if (jsonLd) {
+      const script = existing ?? document.createElement('script')
+      script.setAttribute('type', 'application/ld+json')
+      script.setAttribute('data-seo-jsonld', '')
+      script.textContent = JSON.stringify(jsonLd)
+      if (!existing) document.head.appendChild(script)
+    } else if (existing) {
+      existing.remove()
+    }
+  }, [title, description, path, ogType, robots, jsonLd])
 }
