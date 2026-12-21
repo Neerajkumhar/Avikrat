@@ -1,7 +1,9 @@
 import {
+  Download,
   Languages,
   Mic,
   Monitor,
+  ShieldCheck,
 } from 'lucide-react'
 import { useSeo } from '../hooks/useSeo'
 import { brand } from '../data/brand'
