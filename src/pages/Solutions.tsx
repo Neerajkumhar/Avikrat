@@ -34,7 +34,7 @@ export default function Solutions() {
     >
       <SolutionsHero />
       <WorkloadAreasSection />
-      <div className="bg-white"><IconSheetFigure src="/img/09-solutions-icons.png" alt="" caption="Workload areas under investigation: agents, enterprise, edge and real-time systems." /><ComparisonBarsMotif className="mx-auto w-full max-w-[720px] px-6 pb-10" /></div>
+      <div className="bg-white"><IconSheetFigure src="/img/09-solutions-icons.svg" alt="" caption="Workload areas under investigation: agents, enterprise, edge and real-time systems." /><ComparisonBarsMotif className="mx-auto w-full max-w-[720px] px-6 pb-10" /></div>
       <WorkloadComparisonSection />
       <AudiencesSection />
       <EvaluationFrameworkSection />

@@ -29,7 +29,7 @@ export function ArchitectureSection() {
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4">
           <img
-            src="/img/02-technology-flow.png"
+            src="/img/02-technology-flow.svg"
             alt="Five-step inference flow: global context, process once, persistent state, local decode, next token."
             width={1800}
             height={520}

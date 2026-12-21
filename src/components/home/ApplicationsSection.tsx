@@ -100,7 +100,7 @@ export function ApplicationsSection() {
           ))}
         </div>
       </div>
-            <IconSheetFigure src="/img/09-solutions-icons.png" alt="" caption="Agents, enterprise, edge and real-time - areas of investigation, not validated deployments." />
+            <IconSheetFigure src="/img/09-solutions-icons.svg" alt="" caption="Agents, enterprise, edge and real-time - areas of investigation, not validated deployments." />
       </Section>
   )
 }

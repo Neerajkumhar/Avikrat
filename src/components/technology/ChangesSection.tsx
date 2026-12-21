@@ -59,7 +59,7 @@ export function ChangesSection() {
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4">
           <img
-            src="/img/03-memory-comparison.png"
+            src="/img/03-memory-comparison.svg"
             alt="Conceptual comparison of memory usage between conventional and persistent-state inference."
             width={1600}
             height={900}

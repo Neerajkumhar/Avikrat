@@ -50,7 +50,7 @@ export interface ProductListing {
 export const whisperTypeProduct: ProductListing = {
   id: 'whispertype',
   name: 'WhisperType',
-  logoSrc: '/img/06-whispertype-icon.png',
+  logoSrc: '/img/06-whispertype-icon.svg',
   tagline: 'Offline AI voice typing for Windows & Linux.',
   description:
     'A local voice dictation app for Windows 10 and 11. Hold a push-to-talk key in any application, speak naturally in English or Hinglish, and release to type — processed 100% locally on your PC. WhisperType is an early release from AVIKRAT, available to download for Windows and Linux.',

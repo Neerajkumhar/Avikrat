@@ -38,7 +38,7 @@ export default function Research() {
       <ResearchHero />
       <CentralQuestionSection />
       <ResearchPillarsSection />
-      <div className="bg-white"><IconSheetFigure src="/img/08-research-icons.png" alt="" caption="Research areas: state, memory, long context, edge, agents and evaluation." /><StateFlowMotif className="mx-auto w-full max-w-[720px] px-6 pb-10" /></div>
+      <div className="bg-white"><IconSheetFigure src="/img/08-research-icons.svg" alt="" caption="Research areas: state, memory, long context, edge, agents and evaluation." /><StateFlowMotif className="mx-auto w-full max-w-[720px] px-6 pb-10" /></div>
       <ExperimentalProcessSection />
       <ResearchStatusSection />
       <ResearchEvaluationSection />

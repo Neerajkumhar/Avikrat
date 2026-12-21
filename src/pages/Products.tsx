@@ -88,7 +88,7 @@ export default function Products() {
 
               <div className="mt-10 flex flex-col items-center justify-center gap-4">
                 <img
-                  src="/img/05-whispertype-how-it-works.png"
+                  src="/img/05-whispertype-how-it-works.svg"
                   alt="How WhisperType works: push-to-talk dictation processed locally on your device."
                   width={1600}
                   height={700}

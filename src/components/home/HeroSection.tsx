@@ -27,7 +27,7 @@ export function HeroSection() {
 
         <div className="mt-12 flex flex-col items-center justify-center gap-6">
           <img
-            src="/img/01-homepage-hero-diagram.png"
+            src="/img/01-homepage-hero-diagram.svg"
             alt="Diagram comparing conventional inference, which reprocesses the entire conversation history each turn, with AVIKRAT persistent state, which carries forward only a compact state."
             width={1600}
             height={1000}

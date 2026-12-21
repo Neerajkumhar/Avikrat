@@ -96,7 +96,7 @@ export function ComparisonSection() {
     >
       <div className="mt-10 flex flex-col items-center justify-center gap-4">
         <img
-          src="/img/07-benchmark-methodology.png"
+          src="/img/07-benchmark-methodology.svg"
           alt="Benchmark methodology diagram showing how persistent-state inference is measured against conventional inference."
           width={1600}
           height={800}
