@@ -163,23 +163,6 @@ export default function Products() {
               </dl>
             </div>
           </div>
-
-          <figure className="mt-12 lg:mt-16">
-            <div className="rounded-[24px] border border-border bg-[#F5F5F7] p-4 sm:p-6">
-            <img
-              src="/img/05-whispertype-how-it-works.svg"
-              alt="How WhisperType works: push-to-talk dictation processed locally on your device."
-              width={1600}
-              height={700}
-              className="w-full"
-              loading="lazy"
-              decoding="async"
-            />
-            </div>
-            <figcaption className="mt-3 text-[12px] leading-relaxed text-text-muted">
-              Fig. 01 - WhisperType is AVIKRAT's offline voice-typing product, built by Neeraj Kumhar. It runs entirely on your device.
-            </figcaption>
-          </figure>
         </div>
       </section>
 
