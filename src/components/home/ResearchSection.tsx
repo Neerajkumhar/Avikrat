@@ -61,30 +61,31 @@ export function ResearchSection() {
               const style = STATUS_STYLE[entry.status]
               return (
                 <li key={entry.index} className="border-b border-border">
-                  <details className="group flex cursor-pointer list-none items-center gap-4 py-5 transition-colors duration-150 hover:bg-black/5 [&::-webkit-details-marker]:hidden">
-                    <span className="font-mono text-[11px] tabular-nums text-text-muted">{entry.index}</span>
-                    <span className="min-w-0 flex-1 font-display text-sm font-normal leading-[1.1] tracking-[-0.01em] text-text-primary transition-colors duration-150 group-hover:text-accent sm:text-base lg:text-lg">
-                      {entry.title}
-                    </span>
-                    <span className="hidden items-center gap-2 sm:flex">
-                      <span aria-hidden="true" className={`h-1.5 w-1.5 rounded-full ${style.dot}`} />
-                      <span className={`font-mono text-[10px] tracking-[0.18em] uppercase ${style.label}`}>
-                        {entry.status}
+                  <details className="group">
+                    <summary className="flex cursor-pointer list-none items-center gap-4 px-2 py-5 transition-colors duration-150 hover:bg-black/[0.03] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
+                      <span className="font-mono text-[11px] tabular-nums text-text-muted">{entry.index}</span>
+                      <span className="min-w-0 flex-1 font-display text-base font-medium leading-[1.2] tracking-[-0.01em] text-text-primary transition-colors duration-150 group-hover:text-accent lg:text-lg">
+                        {entry.title}
                       </span>
-                    </span>
-                    <svg aria-hidden="true" viewBox="0 0 16 8" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-2 w-4 shrink-0 text-text-muted transition-transform duration-200 group-hover:text-accent group-open:rotate-90">
-                      <path d="M0 4 H12" />
-                      <path d="M9 1 L14 4 L9 7" />
-                    </svg>
-                  </details>
-                  <div className="pb-6 sm:pl-8">
-                    <div className="border-l border-accent/40 pl-4">
-                      <p className="max-w-2xl text-sm leading-6 text-text-secondary text-pretty">{entry.detail}</p>
-                      <p className="mt-3 font-mono text-[10px] tracking-[0.18em] text-text-muted uppercase sm:hidden">
-                        Status — {entry.status}
-                      </p>
+                      <span className="hidden items-center gap-2 sm:flex">
+                        <span aria-hidden="true" className={`h-1.5 w-1.5 rounded-full ${style.dot}`} />
+                        <span className={`font-mono text-[10px] tracking-[0.18em] uppercase ${style.label}`}>
+                          {entry.status}
+                        </span>
+                      </span>
+                      <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-4 w-4 shrink-0 text-text-muted transition-transform duration-200 group-hover:text-accent group-open:rotate-180">
+                        <path d="M4 6 L8 10 L12 6" />
+                      </svg>
+                    </summary>
+                    <div className="px-2 pb-6 sm:pl-10">
+                      <div className="border-l border-accent/40 pl-4">
+                        <p className="max-w-2xl text-sm leading-6 text-text-secondary text-pretty">{entry.detail}</p>
+                        <p className="mt-3 font-mono text-[10px] tracking-[0.18em] text-text-muted uppercase sm:hidden">
+                          Status — {entry.status}
+                        </p>
+                      </div>
                     </div>
-                  </div>
+                  </details>
                 </li>
               )
             })}

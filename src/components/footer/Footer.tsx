@@ -8,7 +8,7 @@ import { ExternalLink } from 'lucide-react'
 /** Footer - light, consistent on every page. */
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-[#F5F5F7] text-text-primary">
+    <footer className="border-t border-border bg-white text-text-primary">
       <div className="mx-auto w-full max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="grid gap-x-10 gap-y-12 py-16 lg:grid-cols-12 lg:py-20">
           <div className="lg:col-span-4">

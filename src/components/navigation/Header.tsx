@@ -43,14 +43,14 @@ export function Header() {
          * so the nav owns its own space and can never be pushed under the CTA.
          * `min-w-0` on the middle track lets it shrink instead of overflowing.
          */}
-        <div className="mx-auto grid h-[64px] sm:h-[72px] w-full max-w-[1400px] grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 sm:gap-3 lg:gap-5 xl:gap-5 px-4 sm:px-5 md:px-6 lg:px-8">
+        <div className="mx-auto grid h-[64px] sm:h-[72px] w-full max-w-[1400px] grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 sm:gap-3 lg:gap-8 xl:gap-10 px-4 sm:px-5 md:px-6 lg:px-8">
           {/* Left: brand */}
           <Link
             to="/"
             aria-label="AVIKRAT home"
-            className="flex shrink-0 items-center justify-self-start w-[132px] sm:w-[150px] lg:w-[168px] pr-2 transition-opacity duration-150 hover:opacity-90"
+            className="flex shrink-0 items-center justify-self-start w-[132px] sm:w-[150px] lg:w-[160px] lg:mr-2 transition-opacity duration-150 hover:opacity-90"
           >
-            <Logo imgClassName="h-5 lg:h-6" />
+            <Logo imgClassName="h-5 lg:h-[22px]" />
           </Link>
 
           {/* Center: primary navigation (desktop) */}
