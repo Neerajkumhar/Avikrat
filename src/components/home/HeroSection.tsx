@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { Hero3D } from './Hero3D'
 
 export function HeroSection() {
   return (
@@ -39,19 +40,11 @@ export function HeroSection() {
 
         <figure className="mt-16 lg:mt-20">
           <div className="rounded-[28px] border border-border bg-[#F5F5F7] p-4 sm:p-8 lg:p-12">
-            <img
-              src="/img/01-homepage-hero-diagram.svg"
-              alt="Diagram comparing conventional inference, which reprocesses the entire conversation history each turn, with AVIKRAT persistent state, which carries forward only a compact state."
-              width={1600}
-              height={1000}
-              className="mx-auto w-full max-w-[980px]"
-              loading="eager"
-              decoding="async"
-            />
+            <Hero3D />
           </div>
           <figcaption className="mt-4 flex flex-wrap items-baseline justify-between gap-2 text-[12px] text-text-muted">
             <span>
-              Fig. 01 - Conventional inference vs. persistent state.
+              Fig. 01 - Conventional inference vs. persistent state (interactive).
             </span>
             <span className="font-mono tracking-[0.14em] uppercase">
               Conceptual comparison · Proof of concept · Validation in

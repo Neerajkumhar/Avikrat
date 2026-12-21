@@ -181,3 +181,28 @@
     background: var(--accent-hover);
   }
 }
+
+/* Hero 3D scene */
+@keyframes hero3d-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes hero3d-float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes hero3d-orbit {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+@keyframes hero3d-arrive {
+  0%, 55% { transform: translateY(-46px); opacity: 0; }
+  75%, 100% { transform: translateY(0); opacity: 1; }
+}
+.hero3d-float { animation: hero3d-float 6s ease-in-out infinite; }
+.hero3d-float-slow { animation: hero3d-float-slow 8s ease-in-out infinite; }
+.hero3d-orbit { animation: hero3d-orbit 16s linear infinite; }
+.hero3d-arrive { animation: hero3d-arrive 4.5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .hero3d-float, .hero3d-float-slow, .hero3d-orbit, .hero3d-arrive { animation: none; }
+}
