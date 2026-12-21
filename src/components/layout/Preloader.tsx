@@ -20,8 +20,8 @@ const LETTERS: Array<{ left: number; width: number }> = [
 ]
 
 const SESSION_KEY = 'avikrat-preloader-shown'
-const MIN_MS = 2400
-const MAX_MS = 6000
+const MIN_MS = 2200
+const MAX_MS = 3000
 
 type Phase = 'show' | 'done' | 'gone'
 
@@ -74,7 +74,7 @@ export function Preloader() {
 
     const timer = window.setInterval(() => {
       const t = performance.now() - t0
-      const ready = loaded || t > MAX_MS
+      const ready = true // never wait on window load - large assets can delay it and trap the visitor
       const p = Math.min(t / MIN_MS, ready ? 1 : 0.9)
       setProgress(p)
       if (p >= 1) {
