@@ -11,6 +11,18 @@ export interface SeoInput {
 }
 
 const SITE_URL = 'https://avikrat.com'
+
+/**
+ * Prerender support: during the build-time server render, entry-server
+ * installs a collector so the page's SeoInput is captured synchronously
+ * (useEffect never runs on the server) and baked into the static HTML.
+ * On the client the collector is always null and this is a no-op.
+ */
+let seoCollector: ((input: SeoInput) => void) | null = null
+
+export function setSeoCollector(collector: ((input: SeoInput) => void) | null) {
+  seoCollector = collector
+}
 const OG_IMAGE = '/img/11-og-image.png'
 
 function upsertMeta(
@@ -54,6 +66,9 @@ export function useSeo({
   robots = 'index, follow',
   jsonLd,
 }: SeoInput): void {
+  if (seoCollector) {
+    seoCollector({ title, description, path, ogType, robots, jsonLd })
+  }
   useEffect(() => {
     const suffix = title.includes(brand.name) ? '' : ` - ${brand.name}`
     const fullTitle = title + suffix

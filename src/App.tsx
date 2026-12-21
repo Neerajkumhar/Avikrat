@@ -11,7 +11,7 @@ import { AppRoutes } from './routes'
  * form fails to compile. `useRoutes` is the documented consumer of a
  * RouteObject[] and sidesteps the mismatch entirely.
  */
-function AppRoutesRoot() {
+export function AppRoutesRoot() {
   const routes: RouteObject[] = [
     {
       path: '/',

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 
 /**
  * First-visit preloader: AVIKRAT logo reveal, recreated from Neeraj's
@@ -26,6 +26,7 @@ const MAX_MS = 3000
 type Phase = 'show' | 'done' | 'gone'
 
 function shouldShow(): boolean {
+  if (typeof window === 'undefined') return false
   try {
     if (window.sessionStorage.getItem(SESSION_KEY)) return false
   } catch {
@@ -35,13 +36,25 @@ function shouldShow(): boolean {
   return true
 }
 
+// Decide in a layout effect (before paint on the client) so the server
+// render and the first client render agree (both render nothing) and
+// hydration never mismatches, while visitors still never see a flash
+// of the page before the overlay on first visit.
+const useIsomorphicLayoutEffect =
+  typeof window !== 'undefined' ? useLayoutEffect : useEffect
+
 export function Preloader() {
-  const [phase, setPhase] = useState<Phase>(() => (shouldShow() ? 'show' : 'gone'))
+  const [phase, setPhase] = useState<Phase>('gone')
+  useIsomorphicLayoutEffect(() => {
+    if (shouldShow()) setPhase('show')
+  }, [])
   const [progress, setProgress] = useState(0)
   const finished = useRef(false)
+  const started = useRef(false)
 
   useEffect(() => {
-    if (phase !== 'show') return
+    if (phase !== 'show' || started.current) return
+    started.current = true
     try {
       window.sessionStorage.setItem(SESSION_KEY, '1')
     } catch {
@@ -88,12 +101,9 @@ export function Preloader() {
 
     return () => {
       window.clearInterval(timer)
-      timers.forEach((id) => window.clearTimeout(id))
       window.removeEventListener('load', onLoad)
-      document.body.style.overflow = prevOverflow
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  }, [phase])
 
   if (phase === 'gone') return null
 
