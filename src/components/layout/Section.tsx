@@ -9,10 +9,10 @@ interface SectionProps {
 }
 
 const toneClasses: Record<NonNullable<SectionProps['tone']>, string> = {
-  default: '',
+  default: 'bg-white',
   sunken: 'bg-surface-sunken',
   raised: 'bg-surface-raised',
-  glass: 'glass-panel',
+  glass: 'bg-white',
 }
 
 export function Section({
@@ -24,7 +24,7 @@ export function Section({
   return (
     <section
       id={id}
-      className={`py-14 md:py-20 lg:py-section ${toneClasses[tone]} ${className}`}
+      className={`py-20 md:py-28 lg:py-32 ${toneClasses[tone]} ${className}`}
     >
       <Container>{children}</Container>
     </section>

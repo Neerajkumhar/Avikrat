@@ -11,11 +11,11 @@ const DIMENSIONS = [
 
 export function ValidationSection() {
   return (
-    <Section tone="sunken" id="evidence" className="pt-20 pb-32">
+    <Section tone="sunken" id="evidence">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             04 — Evidence
           </p>
         </div>
@@ -30,8 +30,8 @@ export function ValidationSection() {
 
         <div className="mt-10 border border-border rounded-xl overflow-hidden">
           <div className="flex items-center justify-between gap-4 border-b border-border px-4 py-3 sm:px-6">
-            <p className="font-mono text-[9px] tracking-[0.2em] text-text-muted uppercase sm:text-[10px]">Evaluation bench</p>
-            <p className="font-mono text-[9px] tracking-[0.2em] text-accent uppercase sm:text-[10px]">Pending — not yet measured</p>
+            <p className="font-mono text-[11px] tracking-[0.2em] text-text-muted uppercase ">Evaluation bench</p>
+            <p className="font-mono text-[11px] tracking-[0.2em] text-accent uppercase ">Pending — not yet measured</p>
           </div>
 
           <div className="hidden border-b border-border px-6 py-2 sm:grid sm:grid-cols-12 sm:gap-6">
@@ -51,8 +51,8 @@ export function ValidationSection() {
 
               <div className="mt-3 sm:col-span-2 sm:mt-0 sm:flex sm:justify-end">
                 <span className="inline-flex items-center gap-2 rounded-[1px] border border-border px-2 py-1">
-                  <span aria-hidden="true" className="h-[5px] w-[5px] rounded-[1px] bg-accent shadow-[0_0_8px_rgba(0,113,227,0.5)]" />
-                  <span className="font-mono text-[9px] tracking-[0.14em] text-text-muted uppercase">Pending validation</span>
+                  <span aria-hidden="true" className="h-[5px] w-[5px] rounded-[1px] bg-accent" />
+                  <span className="font-mono text-[11px] tracking-[0.14em] text-text-muted uppercase">Pending validation</span>
                 </span>
               </div>
             </div>

@@ -121,7 +121,7 @@ function StateShiftGlyph() {
     <div className="mt-8 flex items-center gap-3" aria-hidden="true">
       {steps.map((s, i) => (
         <div key={s} className="flex items-center gap-3">
-          <span className="border border-white/[0.12] bg-white/[0.02] px-2.5 py-1 font-mono text-[9px] tracking-[0.14em] text-[#86868B] uppercase">
+          <span className="border border-white/[0.12] bg-white/[0.02] px-2.5 py-1 font-mono text-[11px] tracking-[0.14em] text-[#86868B] uppercase">
             {s}
           </span>
           {i < steps.length - 1 ? (
@@ -140,7 +140,7 @@ function OpenArrow() {
   return (
     <span
       aria-hidden="true"
-      className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
+      className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
     >
       Open
       <ArrowIcon />

@@ -46,7 +46,7 @@ export function WorkloadChallengeSection() {
               {panel.body}
             </p>
 
-            <p className="mt-7 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+            <p className="mt-7 font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
               Questions this raises
             </p>
             <ul className="mt-3 space-y-2.5">

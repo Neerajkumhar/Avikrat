@@ -61,7 +61,7 @@ export function WhyItMattersSection() {
         ))}
       </div>
 
-      <p className="mt-12 max-w-[620px] font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
+      <p className="mt-12 max-w-[620px] font-mono text-[11px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
         Stated as research questions. No result is implied, and none is claimed
         until it is measured and verified.
       </p>

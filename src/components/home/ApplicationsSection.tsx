@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react'
 import { Section } from '../layout/Section'
-import { IconSheetFigure } from '../graphics/StateMotif'
 
 const GLYPHS: Record<string, ReactNode> = {
   agents: (
@@ -55,25 +54,25 @@ const APPLICATIONS = [
 
 export function ApplicationsSection() {
   return (
-    <Section tone="glass" id="applications" className="pt-20 pb-32">
+    <Section tone="glass" id="applications">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             06 — Applications
           </p>
         </div>
-        <h2 className="font-display text-balance font-normal leading-[1.08] tracking-[-0.02em] text-text-primary text-[clamp(1.75rem,6vw,2.125rem)] sm:text-[clamp(2.125rem,4vw,2.375rem)] lg:text-[clamp(2.25rem,3.3vw,2.625rem)]">
+        <h2 className="font-display text-balance font-semibold leading-[1.04] tracking-[-0.028em] text-text-primary text-[clamp(2rem,6vw,2.75rem)] lg:text-[clamp(2.75rem,4vw,3.75rem)]">
           Built for AI systems that don't stop.
         </h2>
-        <p className="mt-5 max-w-[560px] text-sm leading-[1.65] text-text-secondary sm:text-[15px]">
+        <p className="mt-6 max-w-[600px] text-[16px] leading-[1.7] text-text-secondary sm:text-[17px]">
           The operating conditions AVIKRAT's research targets — workloads where carrying context efficiently changes what is practical.
           These are areas of focus, not validated deployments.
         </p>
 
-        <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-16 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
           {APPLICATIONS.map((app) => (
-            <article key={app.index} className="glass-panel p-8">
+            <article key={app.index} className="group border-t border-border pt-7">
               <div className="flex items-start justify-between gap-6">
                 <span className="font-mono text-[11px] tracking-[0.2em] text-text-muted tabular-nums">
                   {app.index}
@@ -86,21 +85,20 @@ export function ApplicationsSection() {
                   strokeWidth="1.25"
                   strokeLinejoin="round"
                   strokeLinecap="round"
-                  className="h-11 w-11 shrink-0 text-text-muted transition-colors duration-200 hover:text-accent"
+                  className="h-10 w-10 shrink-0 text-text-muted transition-colors duration-200 group-hover:text-accent"
                 >
                   {GLYPHS[app.glyph]}
                 </svg>
               </div>
-              <h3 className="mt-10 font-display text-xl font-normal leading-[1.05] tracking-[-0.02em] text-text-primary sm:text-2xl lg:text-[clamp(24px,2.8vw,36px)]">
+              <h3 className="mt-8 font-display text-[22px] font-semibold leading-[1.1] tracking-[-0.015em] text-text-primary">
                 {app.title}
               </h3>
-              <p className="mt-4 max-w-md text-sm leading-6 text-text-secondary text-pretty">{app.body}</p>
-              <span className="mt-6 block h-px w-10 bg-border transition-all duration-200 hover:w-16 hover:bg-accent" />
+              <p className="mt-3 max-w-md text-[15px] leading-[1.7] text-text-secondary text-pretty">{app.body}</p>
+              <span className="mt-7 block h-[2px] w-8 bg-border transition-all duration-300 group-hover:w-14 group-hover:bg-accent" />
             </article>
           ))}
         </div>
       </div>
-            <IconSheetFigure src="/img/09-solutions-icons.svg" alt="" caption="Agents, enterprise, edge and real-time - areas of investigation, not validated deployments." />
       </Section>
   )
 }

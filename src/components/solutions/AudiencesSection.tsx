@@ -70,7 +70,7 @@ export function AudiencesSection() {
               {audience.title}
             </h3>
 
-            <p className="mt-6 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+            <p className="mt-6 font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
               The technical challenge
             </p>
             <p className="mt-2.5 text-sm leading-[1.7] text-[#555555] text-pretty">
@@ -81,7 +81,7 @@ export function AudiencesSection() {
               className="mt-6 border-l-2 pl-4"
               style={{ borderColor: SOLUTIONS_SURFACE.accent }}
             >
-              <p className="font-mono text-[9px] tracking-[0.25em] text-[#0071E3] uppercase">
+              <p className="font-mono text-[11px] tracking-[0.18em] text-[#0071E3] uppercase">
                 The question
               </p>
               <p className="mt-2.5 text-sm leading-[1.7] text-[#555555] text-pretty">

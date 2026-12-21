@@ -50,12 +50,12 @@ const STAGES: {
 const TONE: Record<Tone, { label: string; node: string; text: string }> = {
   established: {
     label: 'border-[#0071E3]/30 bg-[#0071E3]/10 text-[#0071E3]',
-    node: 'border-transparent bg-[#0071E3] shadow-[0_0_14px_rgba(57,143,255,0.7)]',
+    node: 'border-transparent bg-[#0071E3]',
     text: 'text-[#1D1D1F]',
   },
   active: {
     label: 'border-[#0071E3]/30 bg-[#0071E3]/10 text-[#0071E3]',
-    node: 'border-[#0071E3] bg-[#F5F5F7] shadow-[0_0_12px_rgba(57,143,255,0.45)]',
+    node: 'border-[#0071E3] bg-[#F5F5F7]',
     text: 'text-[#1D1D1F]',
   },
   pending: {
@@ -128,7 +128,7 @@ export function ExperimentalProcessSection() {
         </ol>
       </div>
 
-      <p className="mt-12 max-w-[720px] font-mono text-[9px] leading-[1.9] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[10px]">
+      <p className="mt-12 max-w-[720px] font-mono text-[11px] leading-[1.9] tracking-[0.16em] text-[#6E6E73] uppercase ">
         Status reflects AVIKRAT's current stage — not a claim that later stages
         are complete.
       </p>

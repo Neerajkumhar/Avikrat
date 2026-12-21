@@ -3,31 +3,23 @@ import { Button } from '../buttons/Button'
 export function ModelsHero() {
   return (
     <section className="relative isolate overflow-hidden border-b border-border bg-surface">
-      <div
-        className="absolute inset-0 opacity-40 [background-image:linear-gradient(to_right,rgba(0,113,227,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(0,113,227,0.05)_1px,transparent_1px)] [background-size:72px_72px]"
-        aria-hidden="true"
-      />
-      <div
-        className="absolute -right-48 top-0 h-[560px] w-[560px] rounded-full bg-blue-500/10 blur-[160px] sm:-right-40"
-        aria-hidden="true"
-      />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pt-16 pb-14 sm:px-8 sm:pt-24 sm:pb-16 lg:px-12 lg:pt-28 lg:pb-20">
         <div className="flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             AVIKRAT / Models
           </p>
         </div>
 
         <div className="mt-8 grid gap-10 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <div className="lg:col-span-8">
-            <h1 className="font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(1.6rem,6vw,2.5rem)] text-text-primary sm:text-[clamp(2.5rem,6.2vw,3.25rem)] lg:text-[clamp(48px,5vw,70px)]">
+            <h1 className="font-display font-semibold leading-[1.04] tracking-[-0.028em] text-[clamp(2.5rem,6vw,2.5rem)] text-text-primary sm:text-[clamp(2.5rem,6.2vw,3.25rem)] lg:text-[clamp(48px,5vw,70px)]">
               The model stays.<br />
               <span className="text-accent">The inference<br />changes.</span>
             </h1>
 
-            <p className="mt-7 max-w-[620px] text-sm leading-[1.7] text-text-secondary text-pretty sm:mt-8 sm:text-[15px]">
+            <p className="mt-7 max-w-[620px] text-[16px] leading-[1.7] text-text-secondary text-pretty sm:mt-8 sm:text-[17px]">
               AVIKRAT explores a different approach to inference: working with
               existing language models while rethinking how historical context
               is processed and retained across long-running workloads.
@@ -54,14 +46,14 @@ export function ModelsHero() {
 
         <div className="mt-12 flex flex-wrap items-center justify-between gap-3 sm:mt-16">
           <div className="flex items-center gap-3">
-            <span className="h-[5px] w-[5px] rounded-full bg-accent" />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-text-muted uppercase sm:text-[9px]">
+            <span className="h-[2px] w-6 bg-accent" />
+            <p className="font-mono text-[11px] tracking-[0.16em] text-text-muted uppercase sm:text-[11px]">
               Inference architecture — research series
             </p>
           </div>
           <div className="flex items-center gap-3">
             <span className="h-px w-8 bg-border" />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-text-muted uppercase sm:text-[9px]">
+            <p className="font-mono text-[11px] tracking-[0.16em] text-text-muted uppercase sm:text-[11px]">
               Model unchanged · Inference reconsidered
             </p>
           </div>
@@ -80,14 +72,6 @@ function ModelStabilitySchematic() {
       className="h-auto w-full max-w-[520px]"
     >
       <defs>
-        <linearGradient id="mo-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071e3" />
-          <stop offset="100%" stopColor="#0071e3" />
-        </linearGradient>
-        <radialGradient id="mo-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071e3" stopOpacity="0.25" />
-          <stop offset="100%" stopColor="#0071e3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       <text x="220" y="24" textAnchor="middle" fontFamily="inherit" fontSize="10" letterSpacing="2" fill="#86868b">MODEL · THE CONSTANT</text>
@@ -111,7 +95,6 @@ function ModelStabilitySchematic() {
       <text x="342" y="149" textAnchor="middle" fontFamily="inherit" fontSize="8" letterSpacing="1.5" fill="#0071e3">PROCESS HISTORY</text>
       <line x1="342" y1="154" x2="342" y2="178" stroke="rgba(0,113,227,0.4)" strokeWidth="1" />
 
-      <circle cx="342" cy="214" r="44" fill="url(#mo-glow)" />
       <circle cx="342" cy="214" r="24" fill="#0071e3" />
       <circle cx="342" cy="214" r="29" fill="none" stroke="rgba(0,113,227,0.3)" strokeWidth="1" />
       <text x="342" y="256" textAnchor="middle" fontFamily="inherit" fontSize="8.5" letterSpacing="1.5" fill="#0071e3">PERSISTENT STATE</text>

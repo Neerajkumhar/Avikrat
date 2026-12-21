@@ -18,13 +18,6 @@ export function SolutionsHero() {
       className="relative isolate overflow-hidden border-b border-border text-text-primary"
       style={{ backgroundColor: SOLUTIONS_SURFACE.base }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-70 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${SOLUTIONS_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${SOLUTIONS_SURFACE.accent}12 1px, transparent 1px)`,
-        }}
-      />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pt-16 pb-14 sm:px-8 sm:pt-24 sm:pb-16 lg:px-12 lg:pt-28 lg:pb-20">
         <div className="flex items-center gap-3">
@@ -36,12 +29,12 @@ export function SolutionsHero() {
               boxShadow: `0 0 12px ${SOLUTIONS_SURFACE.accent}80`,
             }}
           />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
+          <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase ">
             Research application areas / 01
           </p>
         </div>
 
-        <h1 className="mt-8 font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(1.9rem,8.4vw,2.7rem)] text-[#1D1D1F] text-balance sm:text-[clamp(2.4rem,6.4vw,3.6rem)] lg:text-[clamp(46px,4.4vw,64px)]">
+        <h1 className="mt-8 font-display font-semibold leading-[1.04] tracking-[-0.028em] text-[clamp(2.5rem,8.4vw,2.7rem)] text-[#1D1D1F] text-balance sm:text-[clamp(2.4rem,6.4vw,3.6rem)] lg:text-[clamp(46px,4.4vw,64px)]">
           Inference infrastructure for workloads that don't{' '}
           <span className="bg-[#0071E3] bg-clip-text text-transparent">
             stay small.
@@ -55,7 +48,7 @@ export function SolutionsHero() {
               inference costs as they operate.
             </p>
 
-            <p className="mt-5 max-w-[600px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
+            <p className="mt-5 max-w-[600px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[17px]">
               AVIKRAT investigates a persistent-state architecture designed to
               explore a more efficient way to carry information forward —
               processing historical context once, then relying on a compact state
@@ -81,7 +74,7 @@ export function SolutionsHero() {
                 className="h-[5px] w-[5px]"
                 style={{ backgroundColor: SOLUTIONS_SURFACE.accent }}
               />
-              <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+              <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
                 A research direction · not measured results
               </p>
             </div>
@@ -114,14 +107,6 @@ function ContextStreamInstrument() {
       className="mx-auto h-auto w-full max-w-[500px]"
     >
       <defs>
-        <linearGradient id="sol-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
-        <radialGradient id="sol-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.32" />
-          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       {/* long context stream */}
@@ -179,11 +164,10 @@ function ContextStreamInstrument() {
       <path d="M245 170 L250 178 L255 170 Z" fill="#0071E399" />
 
       {/* persistent state — the compact glowing core */}
-      <circle cx="250" cy="222" r="46" fill="url(#sol-glow)" />
       <polygon
         points="250,186 286,222 250,258 214,222"
         fill="#F5F5F7"
-        stroke="url(#sol-core)"
+        stroke="#0071E3"
         strokeWidth="1.5"
       />
       <text x="250" y="220" textAnchor="middle" fontSize="9" letterSpacing="1" fill="#0071E3">

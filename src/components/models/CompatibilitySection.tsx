@@ -23,11 +23,11 @@ const STREAMS = [
 
 export function CompatibilitySection() {
   return (
-    <Section tone="glass" id="scope" className="pt-20 pb-32">
+    <Section tone="glass" id="scope">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             04 — Compatibility & scope
           </p>
         </div>
@@ -43,7 +43,7 @@ export function CompatibilitySection() {
         <div className="mt-14 grid gap-px overflow-hidden border border-border sm:grid-cols-2 xl:grid-cols-3">
           {STREAMS.map((stream) => (
             <div key={stream.header} className="glass-panel p-6 sm:p-8">
-              <p className="font-mono text-[9px] tracking-[0.22em] text-text-muted uppercase">{stream.header}</p>
+              <p className="font-mono text-[11px] tracking-[0.22em] text-text-muted uppercase">{stream.header}</p>
               <h3
                 className={`mt-5 font-display text-2xl leading-tight font-normal tracking-[-0.02em] sm:text-[26px] ${stream.core ? 'text-accent' : 'text-text-primary'}`}
               >
@@ -54,7 +54,7 @@ export function CompatibilitySection() {
           ))}
         </div>
 
-        <p className="mt-10 max-w-[640px] font-mono text-[9px] leading-[1.9] tracking-[0.12em] text-text-muted uppercase">
+        <p className="mt-10 max-w-[640px] font-mono text-[11px] leading-[1.9] tracking-[0.12em] text-text-muted uppercase">
           These are research goals, not implemented capabilities. No supported-model
           list, compatibility matrix, production integration, API, or deployment
           guarantee is claimed here.

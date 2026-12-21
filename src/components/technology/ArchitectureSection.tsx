@@ -10,11 +10,11 @@ const STAGES = [
 
 export function ArchitectureSection() {
   return (
-    <Section tone="glass" id="architecture" className="pt-20 pb-32">
+    <Section tone="glass" id="architecture">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             02 — Architecture
           </p>
         </div>
@@ -47,11 +47,11 @@ export function ArchitectureSection() {
             <li key={stage.index} className="relative min-w-0">
               <span
                 aria-hidden="true"
-                className={`absolute top-7 -left-[27px] h-[5px] w-[5px] rounded-full md:hidden ${stage.core ? 'bg-accent shadow-[0_0_10px_rgba(0,113,227,0.5)]' : 'bg-border'}`}
+                className={`absolute top-7 -left-[27px] h-[5px] w-[5px] rounded-full md:hidden ${stage.core ? 'bg-accent' : 'bg-border'}`}
               />
               <span
                 aria-hidden="true"
-                className={`absolute top-8 left-1/2 h-[7px] w-[7px] rounded-full -translate-x-1/2 md:block ${stage.core ? 'bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]' : 'bg-border'}`}
+                className={`absolute top-8 left-1/2 h-[7px] w-[7px] rounded-full -translate-x-1/2 md:block ${stage.core ? 'bg-accent' : 'bg-border'}`}
               />
 
               <article
@@ -62,7 +62,7 @@ export function ArchitectureSection() {
                     {stage.index}
                   </span>
                   {stage.core && (
-                    <span className="font-mono text-[8px] tracking-[0.18em] rounded-[1px] border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-accent uppercase">Core</span>
+                    <span className="font-mono text-[10px] tracking-[0.18em] rounded-[1px] border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-accent uppercase">Core</span>
                   )}
                 </div>
 
@@ -75,7 +75,7 @@ export function ArchitectureSection() {
           ))}
         </ol>
 
-        <p className="mt-10 hidden md:flex items-center gap-3 font-mono text-[9px] tracking-[0.18em] text-text-muted uppercase sm:text-[10px]">
+        <p className="mt-10 hidden md:flex items-center gap-3 font-mono text-[11px] tracking-[0.18em] text-text-muted uppercase ">
           <span className="h-[3px] w-[3px] rounded-full bg-accent" />
           One conduit — four transitions — one retained state
         </p>

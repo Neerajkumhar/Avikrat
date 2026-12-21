@@ -32,13 +32,13 @@ export function ValidationSection() {
         <table className="w-full border-collapse text-left">
           <thead>
             <tr className="border-b border-white/[0.1]">
-              <th className="pb-4 font-mono text-[9px] font-normal tracking-[0.25em] text-[#6E6E73] uppercase">
+              <th className="pb-4 font-mono text-[11px] font-normal tracking-[0.25em] text-[#6E6E73] uppercase">
                 Dimension
               </th>
-              <th className="pb-4 font-mono text-[9px] font-normal tracking-[0.25em] text-[#6E6E73] uppercase">
+              <th className="pb-4 font-mono text-[11px] font-normal tracking-[0.25em] text-[#6E6E73] uppercase">
                 Evaluation question
               </th>
-              <th className="pb-4 text-right font-mono text-[9px] font-normal tracking-[0.25em] text-[#6E6E73] uppercase">
+              <th className="pb-4 text-right font-mono text-[11px] font-normal tracking-[0.25em] text-[#6E6E73] uppercase">
                 Status
               </th>
             </tr>
@@ -91,7 +91,7 @@ export function ValidationSection() {
 
 function PendingPill() {
   return (
-    <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-dashed border-[#D2D2D7] px-2.5 py-1 font-mono text-[8px] tracking-[0.18em] text-[#86868B] uppercase">
+    <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-dashed border-[#D2D2D7] px-2.5 py-1 font-mono text-[10px] tracking-[0.18em] text-[#86868B] uppercase">
       <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#86868B]" />
       Pending validation
     </span>

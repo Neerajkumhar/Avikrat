@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 
-type Variant = 'primary' | 'secondary' | 'accent' | 'ghost' | 'brand' | 'outline'
+type Variant = 'primary' | 'secondary' | 'accent' | 'ghost' | 'glass' | 'brand' | 'outline'
 type Size = 'sm' | 'md' | 'lg'
 
 interface ButtonProps {
@@ -28,7 +28,7 @@ const base =
 const variants: Record<Variant, string> = {
   primary: 'btn-solid',
   secondary:
-    'border border-border-strong bg-white text-text-primary hover:bg-surface-sunken hover:border-text-primary',
+    'border border-border-strong bg-white text-text-primary hover:border-text-primary',
   accent: 'btn-accent',
   ghost: 'text-text-secondary hover:bg-surface-sunken hover:text-text-primary',
   glass: 'btn-glass text-text-primary hover:bg-black/5',
@@ -37,9 +37,9 @@ const variants: Record<Variant, string> = {
 }
 
 const sizes: Record<Size, string> = {
-  sm: 'min-h-9 px-3 text-sm',
-  md: 'min-h-11 px-5 text-sm',
-  lg: 'min-h-12 px-6 text-base',
+  sm: 'min-h-9 px-4 text-sm',
+  md: 'min-h-11 px-6 text-[15px]',
+  lg: 'min-h-[52px] px-8 text-[15px]',
 }
 
 export function Button({

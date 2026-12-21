@@ -32,8 +32,8 @@ const STAGES: { title: string; body: string; status: StageStatus; source: string
 
 function StatusTag({ status }: { status: StageStatus }) {
   const config: Record<StageStatus, { label: string; cls: string; dot: string }> = {
-    research: { label: 'Active research', cls: 'border-accent/40 bg-accent/10 text-accent', dot: 'bg-accent shadow-[0_0_8px_rgba(0,113,227,0.5)]' },
-    proof: { label: 'Proof of concept', cls: 'border-accent/40 bg-accent/10 text-accent', dot: 'bg-accent shadow-[0_0_8px_rgba(0,113,227,0.5)]' },
+    research: { label: 'Active research', cls: 'border-accent/40 bg-accent/10 text-accent', dot: 'bg-accent' },
+    proof: { label: 'Proof of concept', cls: 'border-accent/40 bg-accent/10 text-accent', dot: 'bg-accent' },
     pending: { label: 'Pending validation', cls: 'border-text-muted bg-black/5 text-text-muted', dot: 'bg-text-muted' },
     developing: { label: 'In development', cls: 'border-text-muted bg-black/5 text-text-muted', dot: 'bg-text-muted' },
   }
@@ -42,18 +42,18 @@ function StatusTag({ status }: { status: StageStatus }) {
   return (
     <span className={`inline-flex shrink-0 items-center gap-2 self-start rounded-[1px] border px-2.5 py-1 ${c.cls}`}>
       <span aria-hidden="true" className={`h-[5px] w-[5px] rounded-[1px] ${c.dot}`} />
-      <span className="font-mono text-[9px] tracking-[0.14em] uppercase">{c.label}</span>
+      <span className="font-mono text-[11px] tracking-[0.14em] uppercase">{c.label}</span>
     </span>
   )
 }
 
 export function ResearchStatusSection() {
   return (
-    <Section tone="sunken" id="research-status" className="pt-20 pb-32">
+    <Section tone="sunken" id="research-status">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             05 — Research status
           </p>
         </div>
@@ -72,19 +72,19 @@ export function ResearchStatusSection() {
             <li key={stage.title} className="relative flex flex-col gap-3 border-t border-border py-6 pl-8 first:border-t-0 first:pt-0 sm:flex-row sm:items-start sm:justify-between">
               <span
                 aria-hidden="true"
-                className={`absolute top-[24px] left-0 h-[9px] w-[9px] rounded-[1px] border ${stage.status === 'research' || stage.status === 'proof' ? 'border-transparent bg-accent shadow-[0_0_10px_rgba(0,113,227,0.5)]' : 'border-border bg-surface'}`}
+                className={`absolute top-[24px] left-0 h-[9px] w-[9px] rounded-[1px] border ${stage.status === 'research' || stage.status === 'proof' ? 'border-transparent bg-accent' : 'border-border bg-surface'}`}
               />
               <div className="min-w-0">
                 <h3 className="font-display text-[15px] leading-snug font-normal tracking-[-0.02em] text-text-primary sm:text-lg">{stage.title}</h3>
                 <p className="mt-2 max-w-[520px] text-[13px] leading-[1.6] text-text-secondary">{stage.body}</p>
-                <p className="mt-3 font-mono text-[8px] tracking-[0.14em] text-text-muted uppercase">{stage.source}</p>
+                <p className="mt-3 font-mono text-[10px] tracking-[0.14em] text-text-muted uppercase">{stage.source}</p>
               </div>
               <StatusTag status={stage.status} />
             </li>
           ))}
         </ol>
 
-        <p className="mt-8 max-w-[560px] font-mono text-[9px] leading-[1.7] tracking-[0.12em] text-text-muted uppercase">
+        <p className="mt-8 max-w-[560px] font-mono text-[11px] leading-[1.7] tracking-[0.12em] text-text-muted uppercase">
           Status key — active research · proof of concept · pending validation ·
           in development. None of these is "completed".
         </p>

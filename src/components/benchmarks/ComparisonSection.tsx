@@ -22,9 +22,9 @@ function PendingTag({ tone }: { tone: 'muted' | 'electric' | 'amber' }) {
 
   const dotClass =
     tone === 'electric'
-      ? 'bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.7)]'
+      ? 'bg-[#0071E3]'
       : tone === 'amber'
-        ? 'bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]'
+        ? 'bg-[#6E6E73]'
         : 'bg-[#6E6E73]'
 
   return (
@@ -32,7 +32,7 @@ function PendingTag({ tone }: { tone: 'muted' | 'electric' | 'amber' }) {
       className={`inline-flex items-center gap-2 rounded-[1px] border px-2.5 py-1 ${toneClass}`}
     >
       <span aria-hidden="true" className={`h-[5px] w-[5px] rounded-[1px] ${dotClass}`} />
-      <span className="font-mono text-[9px] tracking-[0.14em] uppercase">
+      <span className="font-mono text-[11px] tracking-[0.14em] uppercase">
         Pending validation
       </span>
     </span>
@@ -209,7 +209,7 @@ export function ComparisonSection() {
               </h3>
               <div className="mt-4 grid grid-cols-2 gap-3">
                 <div>
-                  <p className="font-mono text-[9px] tracking-[0.16em] text-[#6E6E73] uppercase">
+                  <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase">
                     Conventional baseline
                   </p>
                   <div className="mt-2">
@@ -222,7 +222,7 @@ export function ComparisonSection() {
                   </div>
                 </div>
                 <div>
-                  <p className="font-mono text-[9px] tracking-[0.16em] text-[#6E6E73] uppercase">
+                  <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase">
                     AVIKRAT
                   </p>
                   <div className="mt-2">
@@ -236,7 +236,7 @@ export function ComparisonSection() {
                 </div>
               </div>
               <div className="mt-4 flex items-center gap-3">
-                <p className="font-mono text-[9px] tracking-[0.16em] text-[#6E6E73] uppercase">
+                <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase">
                   Measurement status
                 </p>
                 <span className="font-mono text-[10px] tracking-[0.14em] text-[#6E6E73] uppercase">

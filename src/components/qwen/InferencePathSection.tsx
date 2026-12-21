@@ -48,11 +48,11 @@ export function InferencePathSection() {
               aria-hidden="true"
               className={`absolute top-[22px] left-0 h-[9px] w-[9px] rounded-[1px] border first:top-0 ${
                 step.core
-                  ? 'border-transparent bg-[#0071E3] shadow-[0_0_12px_rgba(57,143,255,0.7)]'
+                  ? 'border-transparent bg-[#0071E3]'
                   : 'border-[#0071E3]/60 bg-[#F5F5F7]'
               }`}
             />
-            <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
+            <p className="font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
               {String(i + 1).padStart(2, '0')}
             </p>
             <p
@@ -69,7 +69,7 @@ export function InferencePathSection() {
         ))}
       </ol>
 
-      <p className="mt-10 font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
+      <p className="mt-10 font-mono text-[11px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
         Conceptual representation of the persistent-state inference research
         direction — not a documented implementation detail.
       </p>
@@ -86,10 +86,6 @@ function InferenceGraph() {
       className="h-auto w-full"
     >
       <defs>
-        <linearGradient id="ip-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
       </defs>
 
       {/* column headers */}
@@ -111,7 +107,7 @@ function InferenceGraph() {
       <Arrow x1={240} y1={78} x2={306} y2={78} />
       <Node x={310} y={56} w={180} label="CONTEXT PROCESSING" fill="#0071E31F" stroke="#0071E380" textFill="#0071E3" />
       <Arrow x1={490} y1={78} x2={556} y2={78} />
-      <Node x={560} y={56} w={180} label="PERSISTENT STATE" stroke="url(#ip-core)" textFill="#0071E3" />
+      <Node x={560} y={56} w={180} label="PERSISTENT STATE" stroke="#0071E3" textFill="#0071E3" />
 
       {/* persistent state → decoding */}
       <line x1="650" y1="100" x2="650" y2="172" stroke="#0071E380" strokeWidth="1.5" />

@@ -30,28 +30,29 @@ const INSIGHT_STEPS = [
 
 export function InsightSection() {
   return (
-    <Section tone="glass" id="insight" className="pt-20 pb-32">
+    <Section tone="glass" id="insight">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
-        <header className="mx-auto mb-14 max-w-3xl text-center sm:mb-16">
-          <h2 className="font-display text-2xl font-normal leading-[0.98] tracking-[-0.02em] text-balance text-text-primary sm:text-3xl lg:text-[clamp(38px,4.6vw,56px)]">
+        <header className="mb-14 max-w-3xl sm:mb-16">
+          <p className="eyebrow mb-7">02 - The insight</p>
+          <h2 className="font-display font-semibold leading-[1.04] tracking-[-0.028em] text-balance text-text-primary text-[clamp(2rem,6vw,2.75rem)] lg:text-[clamp(2.75rem,4vw,3.75rem)]">
             Carry forward what matters, not the entire history.
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-text-secondary sm:text-base">
+          <p className="mt-6 max-w-2xl text-[16px] leading-[1.7] text-text-secondary sm:text-[17px]">
             Process historical information into a compact persistent state, so
             inference can focus on what is happening now.
           </p>
         </header>
 
-        <ol className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-5 lg:gap-10">
+        <ol className="border-t border-border">
           {INSIGHT_STEPS.map((step, index) => (
-            <li key={step.title} className="glass-panel p-8 sm:p-10">
-              <span className="font-mono text-2xl font-semibold tracking-tight text-accent sm:text-3xl">
+            <li key={step.title} className="grid gap-3 border-b border-border py-8 sm:grid-cols-[72px_minmax(0,1fr)_minmax(0,1.4fr)] sm:items-baseline sm:gap-8">
+              <span className="font-mono text-sm font-medium tracking-[0.14em] text-accent">
                 {String(index + 1).padStart(2, '0')}
               </span>
-              <h3 className="mt-6 text-lg font-medium tracking-tight text-text-primary sm:text-xl">
+              <h3 className="font-display text-xl font-semibold tracking-[-0.015em] text-text-primary sm:text-2xl">
                 {step.title}
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-text-secondary">
+              <p className="max-w-xl text-[15px] leading-[1.7] text-text-secondary sm:text-base">
                 {step.description}
               </p>
             </li>

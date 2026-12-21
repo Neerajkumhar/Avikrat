@@ -7,11 +7,11 @@ export function DemonstrationSection() {
   const model = models[0]
 
   return (
-    <Section tone="glass" id="demonstration" className="pt-20 pb-32">
+    <Section tone="glass" id="demonstration">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             05 — Demonstration
           </p>
         </div>
@@ -29,7 +29,7 @@ export function DemonstrationSection() {
             <ol className="grid grid-cols-1 gap-3 sm:gap-4 lg:grid-cols-3 lg:gap-4">
               <li className="relative min-w-0">
                 <article className="h-full rounded-xl border border-border bg-surface-raised p-5 sm:p-6">
-                  <p className="font-mono text-[9px] tracking-[0.2em] text-text-muted uppercase sm:text-[10px]">Base model</p>
+                  <p className="font-mono text-[11px] tracking-[0.2em] text-text-muted uppercase ">Base model</p>
                   <h3 className="mt-3 font-display text-xl leading-none font-normal text-text-primary sm:text-2xl">{model.baseModel}</h3>
                   <p className="mt-3 text-[13px] leading-[1.6] text-text-secondary">Open-weight language model with {model.parameters.value} parameters.</p>
                 </article>
@@ -37,7 +37,7 @@ export function DemonstrationSection() {
 
               <li className="min-w-0">
                 <div className="h-full rounded-xl border border-accent/25 bg-accent/5 p-5 sm:p-6">
-                  <p className="font-mono text-[9px] tracking-[0.2em] text-accent uppercase sm:text-[10px]">Research architecture</p>
+                  <p className="font-mono text-[11px] tracking-[0.2em] text-accent uppercase ">Research architecture</p>
                   <h3 className="mt-3 font-display text-xl leading-none font-normal text-accent bg-clip-text text-transparent sm:text-2xl">AVIKRAT</h3>
                   <p className="mt-3 text-[13px] leading-[1.6] text-text-secondary">Persistent-state inference applied to the base model.</p>
                 </div>
@@ -45,11 +45,11 @@ export function DemonstrationSection() {
 
               <li className="min-w-0">
                 <article className="h-full rounded-xl border border-border bg-surface-raised p-5 sm:p-6">
-                  <p className="font-mono text-[9px] tracking-[0.2em] text-text-muted uppercase sm:text-[10px]">Current stage</p>
+                  <p className="font-mono text-[11px] tracking-[0.2em] text-text-muted uppercase ">Current stage</p>
                   <h3 className="mt-3 font-display text-xl leading-none font-normal text-text-primary sm:text-2xl">Research &amp; validation</h3>
                   <div className="mt-3 inline-flex items-center gap-2 rounded-[1px] border border-border px-2 py-1">
-                    <span aria-hidden="true" className="h-[5px] w-[5px] rounded-[1px] bg-accent shadow-[0_0_8px_rgba(0,113,227,0.5)]" />
-                    <span className="font-mono text-[9px] tracking-[0.14em] text-text-muted uppercase">Pending validation</span>
+                    <span aria-hidden="true" className="h-[5px] w-[5px] rounded-[1px] bg-accent" />
+                    <span className="font-mono text-[11px] tracking-[0.14em] text-text-muted uppercase">Pending validation</span>
                   </div>
                 </article>
               </li>
@@ -69,7 +69,7 @@ export function DemonstrationSection() {
 
           <div className="lg:col-span-5 glass-panel p-6 md:p-8">
             <div className="border-b border-border px-4 py-3 sm:px-5">
-              <p className="font-mono text-[9px] tracking-[0.2em] text-text-muted uppercase sm:text-[10px]">Model sheet</p>
+              <p className="font-mono text-[11px] tracking-[0.2em] text-text-muted uppercase ">Model sheet</p>
             </div>
             <dl className="divide-y divide-border">
               <SheetRow label="Name"><span className="text-sm text-text-primary">{model.name}</span></SheetRow>
@@ -89,7 +89,7 @@ export function DemonstrationSection() {
 function SheetRow({ label, children }: { label: string; children: ReactNode }) {
   return (
     <div className="flex items-center justify-between gap-4 px-4 py-3 sm:px-5">
-      <dt className="font-mono text-[9px] tracking-[0.18em] text-text-muted uppercase sm:text-[10px]">{label}</dt>
+      <dt className="font-mono text-[11px] tracking-[0.18em] text-text-muted uppercase ">{label}</dt>
       <dd className="text-right">{children}</dd>
     </div>
   )
@@ -98,8 +98,8 @@ function SheetRow({ label, children }: { label: string; children: ReactNode }) {
 function ModelStatusTag({ children }: { children: ReactNode }) {
   return (
     <span className="inline-flex items-center gap-2 rounded-[1px] border border-border px-2 py-1">
-      <span aria-hidden="true" className="h-[5px] w-[5px] rounded-[1px] bg-accent shadow-[0_0_8px_rgba(0,113,227,0.5)]" />
-      <span className="font-mono text-[9px] tracking-[0.14em] text-text-muted uppercase">{children}</span>
+      <span aria-hidden="true" className="h-[5px] w-[5px] rounded-[1px] bg-accent" />
+      <span className="font-mono text-[11px] tracking-[0.14em] text-text-muted uppercase">{children}</span>
     </span>
   )
 }

@@ -2,12 +2,12 @@ import { Section } from '../layout/Section'
 
 export function ContactClosingSection() {
   return (
-    <Section tone="glass" className="pt-24 pb-32">
+    <Section tone="glass">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-3xl text-center">
           <div className="mb-7 flex items-center justify-center gap-3">
             <span className="h-px w-10 bg-accent/40" aria-hidden="true" />
-            <p className="font-mono text-[10px] tracking-[0.28em] text-accent uppercase">04 — Next steps</p>
+            <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase">04 — Next steps</p>
             <span className="h-px w-10 bg-accent/40" aria-hidden="true" />
           </div>
 
@@ -28,7 +28,7 @@ export function ContactClosingSection() {
 
           <div className="mx-auto mt-16 flex max-w-xs items-center gap-3">
             <span className="h-px flex-1 bg-border" />
-            <span className="h-[5px] w-[5px] rounded-full bg-accent" />
+            <span className="h-[2px] w-6 bg-accent" />
             <span className="h-px flex-1 bg-border" />
           </div>
         </div>

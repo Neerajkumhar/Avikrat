@@ -13,11 +13,11 @@ const AVIKRAT = [
 
 export function CoreIdeaSection() {
   return (
-    <Section tone="sunken" id="core-idea" className="pt-20 pb-32">
+    <Section tone="sunken" id="core-idea">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             01 — Core idea
           </p>
         </div>
@@ -35,7 +35,7 @@ export function CoreIdeaSection() {
           <div className="lg:col-span-5">
             <div className="flex items-center gap-3">
               <span className="h-[3px] w-[3px] rounded-full bg-text-muted" />
-              <p className="font-mono text-[9px] tracking-[0.22em] text-text-muted uppercase sm:text-[10px]">
+              <p className="font-mono text-[11px] tracking-[0.22em] text-text-muted uppercase ">
                 Conventional inference
               </p>
             </div>
@@ -62,8 +62,8 @@ export function CoreIdeaSection() {
 
           <div className="lg:col-span-5">
             <div className="flex items-center gap-3">
-              <span className="h-[3px] w-[3px] rounded-full bg-accent shadow-[0_0_8px_rgba(0,113,227,0.5)]" />
-              <p className="font-mono text-[9px] tracking-[0.22em] text-accent uppercase sm:text-[10px]">
+              <span className="h-[3px] w-[3px] rounded-full bg-accent" />
+              <p className="font-mono text-[11px] tracking-[0.22em] text-accent uppercase ">
                 AVIKRAT research
               </p>
             </div>
@@ -85,7 +85,7 @@ export function CoreIdeaSection() {
           </div>
         </div>
 
-        <p className="mt-10 font-mono text-[9px] tracking-[0.18em] text-text-muted uppercase sm:mt-12 sm:text-[10px]">
+        <p className="mt-10 font-mono text-[11px] tracking-[0.18em] text-text-muted uppercase sm:mt-12 ">
           The difference is architectural — a research direction, not a measured result.
         </p>
       </div>
@@ -113,19 +113,10 @@ function RetainedStateDiagram() {
   return (
     <svg viewBox="0 0 400 150" role="img" aria-label="Compact representation retained across inference" className="h-auto w-full">
       <defs>
-        <linearGradient id="cs-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071e3" />
-          <stop offset="100%" stopColor="#0071e3" />
-        </linearGradient>
-        <radialGradient id="cs-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071e3" stopOpacity="0.3" />
-          <stop offset="100%" stopColor="#0071e3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       <line x1="30" y1="78" x2="370" y2="78" stroke="rgba(0,113,227,0.4)" strokeWidth="1" />
 
-      <circle cx="96" cy="78" r="46" fill="url(#cs-glow)" />
       <circle cx="96" cy="78" r="22" fill="#0071e3" />
 
       {[0, 1, 2].map((i) => (
@@ -146,10 +137,6 @@ function ProcessOnceGlyph() {
   return (
     <svg viewBox="0 0 200 120" role="img" aria-label="Process once: history is condensed into a persistent state" className="mx-auto h-auto w-full max-w-[180px]">
       <defs>
-        <linearGradient id="po-grad" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stopColor="#0071e3" />
-          <stop offset="100%" stopColor="#0071e3" />
-        </linearGradient>
       </defs>
 
       <line x1="20" y1="60" x2="150" y2="60" stroke="rgba(0,113,227,0.3)" strokeWidth="1" />

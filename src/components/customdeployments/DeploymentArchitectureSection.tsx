@@ -31,7 +31,7 @@ export function DeploymentArchitectureSection() {
       <DeploymentArchitectureDiagram />
 
       <div className="mt-12">
-        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+        <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
           Component legend
         </p>
         <dl className="mt-5 grid gap-x-10 gap-y-6 sm:grid-cols-2">

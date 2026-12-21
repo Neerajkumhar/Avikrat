@@ -22,13 +22,6 @@ export function FeaturedResourceSection() {
       className="relative isolate overflow-hidden border-t border-border text-text-primary"
       style={{ backgroundColor: RESOURCES_SURFACE.base }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-60 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${RESOURCES_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${RESOURCES_SURFACE.accent}12 1px, transparent 1px)`,
-        }}
-      />
 
       <div
         ref={ref}
@@ -45,7 +38,7 @@ export function FeaturedResourceSection() {
                   boxShadow: `0 0 12px ${RESOURCES_SURFACE.violet}80`,
                 }}
               />
-              <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
+              <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase ">
                 Featured / Architecture
               </p>
             </div>
@@ -107,14 +100,6 @@ function FeaturedStateDiagram() {
       className="mx-auto h-auto w-full max-w-[500px]"
     >
       <defs>
-        <linearGradient id="feat-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
-        <radialGradient id="feat-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.3" />
-          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       {/* Conventional path */}
@@ -161,11 +146,10 @@ function FeaturedStateDiagram() {
         compact state carried forward
       </text>
 
-      <circle cx="120" cy="248" r="46" fill="url(#feat-glow)" />
       <polygon
         points="120,212 156,248 120,284 84,248"
         fill="#F5F5F7"
-        stroke="url(#feat-core)"
+        stroke="#0071E3"
         strokeWidth="1.5"
       />
       <text x="120" y="246" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#0071E3">

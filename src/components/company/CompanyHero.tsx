@@ -6,13 +6,13 @@ export function CompanyHero() {
     <Section id="company-hero" className="pt-20 pb-16">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             AVIKRAT / COMPANY
           </p>
         </div>
 
-        <h1 className="mt-8 font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(1.9rem,8.4vw,2.7rem)] text-text-primary text-balance sm:text-[clamp(2.4rem,6.4vw,3.6rem)] lg:text-[clamp(46px,4.4vw,64px)]">
+        <h1 className="mt-8 font-display font-semibold leading-[1.04] tracking-[-0.028em] text-[clamp(2.5rem,8.4vw,2.7rem)] text-text-primary text-balance sm:text-[clamp(2.4rem,6.4vw,3.6rem)] lg:text-[clamp(46px,4.4vw,64px)]">
           Built by people who question{' '}
           <span className="text-accent">how AI works.</span>
         </h1>
@@ -25,7 +25,7 @@ export function CompanyHero() {
               long-running AI workloads more efficient.
             </p>
 
-            <p className="mt-6 max-w-[600px] border-l border-accent/50 pl-5 text-sm leading-[1.75] text-text-secondary text-pretty sm:text-[15px]">
+            <p className="mt-6 max-w-[600px] border-l border-accent/50 pl-5 text-sm leading-[1.75] text-text-secondary text-pretty sm:text-[17px]">
               We investigate the systems behind inference: how information is retained,
               how computation evolves over time, and how performance should be measured.
             </p>

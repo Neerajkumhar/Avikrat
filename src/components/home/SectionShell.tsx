@@ -46,7 +46,7 @@ export function SectionShell({
   split = false,
   rule = true,
   tone = 'default',
-  glow = 'right',
+  glow: _glow = 'right',
   action,
 }: SectionShellProps) {
   const headerRef = useRef<HTMLDivElement>(null)
@@ -62,25 +62,10 @@ export function SectionShell({
         toneClasses[tone]
       } ${rule ? 'border-t border-border' : ''}`}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-[0.16] [background-image:linear-gradient(to_right,rgba(59,130,246,0.1)_1px,transparent_1px),linear-gradient(to_bottom,rgba(59,130,246,0.1)_1px,transparent_1px)] [background-size:72px_72px]"
-      />
 
-      {glow === 'left' ? (
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -left-40 top-16 h-[460px] w-[460px] rounded-full bg-blue-600/[0.07] blur-[140px]"
-        />
-      ) : null}
-      {glow === 'right' ? (
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-40 top-1/4 h-[520px] w-[520px] rounded-full bg-blue-500/[0.06] blur-[150px]"
-        />
       ) : null}
 
-      <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-28">
+      <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-20 sm:px-8 sm:py-28 lg:px-12 lg:py-32">
         <div className={split ? 'grid gap-12 lg:grid-cols-12 lg:gap-16' : undefined}>
           <div
             ref={headerRef}
@@ -91,23 +76,20 @@ export function SectionShell({
             <header>
               {index || label ? (
                 <div className="mb-6 flex items-center gap-3">
-                  <span
-                    aria-hidden="true"
-                    className="h-[5px] w-[5px] bg-[#0071E3] shadow-[0_0_12px_rgba(40,107,255,0.85)]"
-                  />
-                  <p className="font-mono text-[9px] tracking-[0.25em] text-blue-400 uppercase sm:text-[10px]">
+                  <span aria-hidden="true" className="h-[2px] w-6 bg-accent" />
+                  <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase">
                     {index ? <span>{index}</span> : null}
-                    {index && label ? <span className="text-text-muted"> / </span> : null}
-                    {label ? <span className="text-text-secondary">{label}</span> : null}
+                    {index && label ? <span className="text-text-muted"> - </span> : null}
+                    {label ? <span>{label}</span> : null}
                   </p>
                 </div>
               ) : null}
 
               <h2
-                className={`font-display font-normal tracking-[-0.02em] text-balance ${
+                className={`font-display font-semibold tracking-[-0.028em] text-balance ${
                   split
-                    ? 'text-3xl leading-[1.00] sm:text-4xl lg:text-5xl'
-                    : 'text-2xl leading-[0.98] sm:text-3xl lg:text-[clamp(40px,4.8vw,60px)]'
+                    ? 'text-3xl leading-[1.05] sm:text-4xl lg:text-[3.25rem]'
+                    : 'text-[2rem] leading-[1.05] sm:text-4xl lg:text-[clamp(44px,4.8vw,64px)]'
                 }`}
               >
                 {title}
@@ -115,7 +97,7 @@ export function SectionShell({
 
               {lede ? (
                 <p
-                  className={`mt-6 text-sm leading-6 text-slate-400 text-pretty sm:text-base sm:leading-7 ${
+                  className={`mt-6 text-[16px] leading-[1.7] text-text-secondary text-pretty sm:text-[17px] ${
                     split ? 'max-w-md' : 'max-w-2xl'
                   }`}
                 >

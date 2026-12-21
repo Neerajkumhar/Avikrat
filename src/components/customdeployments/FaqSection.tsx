@@ -27,7 +27,7 @@ export function FaqSection() {
             <li key={item.id}>
               <details className="group border-b border-white/[0.1]">
                 <summary className="flex cursor-pointer list-none items-center gap-4 py-5 transition-colors duration-150 hover:bg-white/[0.02] [&::-webkit-details-marker]:hidden">
-                  <span className="min-w-0 flex-1 font-display text-base leading-[1.2] tracking-[-0.01em] text-[#1D1D1F] transition-colors duration-150 group-hover:text-blue-200 sm:text-lg">
+                  <span className="min-w-0 flex-1 font-display text-base leading-[1.2] tracking-[-0.01em] text-[#1D1D1F] transition-colors duration-150 group-hover:text-accent sm:text-lg">
                     {item.question}
                   </span>
 
@@ -37,7 +37,7 @@ export function FaqSection() {
                     fill="none"
                     stroke="currentColor"
                     strokeWidth="1.5"
-                    className="h-2 w-4 shrink-0 text-white/40 transition-transform duration-200 group-hover:text-blue-400 group-open:rotate-90"
+                    className="h-2 w-4 shrink-0 text-text-muted transition-transform duration-200 group-hover:text-accent group-open:rotate-90"
                   >
                     <path d="M0 4 H12" />
                     <path d="M9 1 L14 4 L9 7" />

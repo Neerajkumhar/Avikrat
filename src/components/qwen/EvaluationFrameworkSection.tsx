@@ -43,17 +43,17 @@ const STATUS_CONFIG: Record<DataStatus, { label: string; cls: string; dot: strin
   available: {
     label: 'Verified',
     cls: 'border-[#0071E3]/40 bg-[#0071E3]/[0.06] text-[#0071E3]',
-    dot: 'bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.7)]',
+    dot: 'bg-[#0071E3]',
   },
   pending: {
     label: 'Pending validation',
     cls: 'border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] text-[#6E6E73]',
-    dot: 'bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]',
+    dot: 'bg-[#6E6E73]',
   },
   research: {
     label: 'Research stage',
     cls: 'border-[#0071E3]/40 bg-[#0071E3]/[0.06] text-[#C6B9FF]',
-    dot: 'bg-[#0071E3] shadow-[0_0_8px_rgba(134,87,255,0.7)]',
+    dot: 'bg-[#0071E3]',
   },
 }
 
@@ -76,7 +76,7 @@ function MetricCell({ m }: { m: Metric }) {
   return (
     <span className={`inline-flex items-center gap-2 rounded-[1px] border px-2.5 py-1 ${config.cls}`}>
       <span aria-hidden="true" className={`h-[5px] w-[5px] rounded-[1px] ${config.dot}`} />
-      <span className="font-mono text-[9px] tracking-[0.14em] uppercase">{config.label}</span>
+      <span className="font-mono text-[11px] tracking-[0.14em] uppercase">{config.label}</span>
     </span>
   )
 }
@@ -106,13 +106,13 @@ export function EvaluationFrameworkSection() {
         <table className="w-full border-collapse">
           <thead>
             <tr className="border-b border-white/[0.14]">
-              <th className="w-[26%] pb-4 text-left font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
+              <th className="w-[26%] pb-4 text-left font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
                 Metric
               </th>
-              <th className="w-[46%] pb-4 text-left font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
+              <th className="w-[46%] pb-4 text-left font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
                 What it evaluates
               </th>
-              <th className="w-[28%] pb-4 text-left font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
+              <th className="w-[28%] pb-4 text-left font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
                 Current status
               </th>
             </tr>
@@ -157,7 +157,7 @@ export function EvaluationFrameworkSection() {
       </ul>
 
       <div className="mt-12 flex flex-wrap items-center justify-between gap-6 border-t border-border pt-8">
-        <p className="max-w-[460px] font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
+        <p className="max-w-[460px] font-mono text-[11px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
           Full methodology, definitions, and measurement conditions live on the
           Benchmarks page.
         </p>

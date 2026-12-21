@@ -8,7 +8,7 @@ interface ModelCardProps {
 
 export function ModelCard({ model }: ModelCardProps) {
   return (
-    <article className="rounded-md border border-border bg-surface p-6">
+    <article className="rounded-[24px] border border-border bg-white p-7 shadow-[0_1px_2px_rgba(29,29,31,0.04)] transition duration-300 hover:-translate-y-0.5 hover:border-border-strong hover:shadow-[0_12px_32px_rgba(29,29,31,0.08)]">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h3 className="break-words text-lg font-semibold text-text-primary">{model.name}</h3>

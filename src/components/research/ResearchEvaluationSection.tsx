@@ -130,7 +130,7 @@ export function ResearchEvaluationSection() {
             Explore the evaluation framework
           </span>
         </Button>
-        <p className="max-w-[380px] font-mono text-[9px] leading-[1.9] tracking-[0.14em] text-[#6E6E73] uppercase sm:text-[10px]">
+        <p className="max-w-[380px] font-mono text-[11px] leading-[1.9] tracking-[0.14em] text-[#6E6E73] uppercase ">
           Unavailable results are labelled pending validation — never estimated.
         </p>
       </div>

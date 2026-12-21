@@ -52,10 +52,10 @@ function ControlPanel() {
   return (
     <div className="rounded-[2px] border border-[#D2D2D7] bg-[#F5F5F7]">
       <div className="flex items-center justify-between border-b border-border px-5 py-3.5">
-        <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
+        <p className="font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
           Evaluation control
         </p>
-        <p className="font-mono text-[9px] tracking-[0.2em] text-[#0071E3] uppercase">
+        <p className="font-mono text-[11px] tracking-[0.2em] text-[#0071E3] uppercase">
           Documented
         </p>
       </div>
@@ -63,7 +63,7 @@ function ControlPanel() {
       <div className="px-5 py-5">
         {/* The constraint that makes the comparison valid */}
         <div className="border border-[#0071E3]/40 bg-[#0071E3]/[0.06] px-4 py-3">
-          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
+          <p className="font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Constraint
           </p>
           <p className="mt-1.5 bg-[#0071E3] bg-clip-text font-display text-lg leading-none font-normal text-transparent">
@@ -79,10 +79,10 @@ function ControlPanel() {
           {KNOBS.map((knob) => (
             <div key={knob.label}>
               <div className="flex items-center justify-between gap-3">
-                <p className="font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
+                <p className="font-mono text-[11px] tracking-[0.14em] text-[#6E6E73] uppercase">
                   {knob.label}
                 </p>
-                <p className="font-mono text-[9px] tracking-[0.16em] text-[#6E6E73] uppercase">
+                <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase">
                   Fixed
                 </p>
               </div>
@@ -97,7 +97,7 @@ function ControlPanel() {
           ))}
         </div>
 
-        <p className="mt-5 font-mono text-[9px] leading-[1.6] tracking-[0.12em] text-[#6E6E73] uppercase">
+        <p className="mt-5 font-mono text-[11px] leading-[1.6] tracking-[0.12em] text-[#6E6E73] uppercase">
           Knobs are fixed before a run,
           <br />
           reported with the result.

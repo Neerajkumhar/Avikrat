@@ -31,17 +31,17 @@ function StatusTag({ status }: { status: MilestoneStatus }) {
     defined: {
       label: 'Defined',
       cls: 'border-[#0071E3]/40 bg-[#0071E3]/[0.06] text-[#0071E3]',
-      dot: 'bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.7)]',
+      dot: 'bg-[#0071E3]',
     },
     developing: {
       label: 'In development',
       cls: 'border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] text-[#6E6E73]',
-      dot: 'bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]',
+      dot: 'bg-[#6E6E73]',
     },
     pending: {
       label: 'Pending',
       cls: 'border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] text-[#6E6E73]',
-      dot: 'bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]',
+      dot: 'bg-[#6E6E73]',
     },
     planned: {
       label: 'Planned',
@@ -56,7 +56,7 @@ function StatusTag({ status }: { status: MilestoneStatus }) {
       className={`inline-flex shrink-0 items-center gap-2 rounded-[1px] border px-2.5 py-1 ${c.cls}`}
     >
       <span aria-hidden="true" className={`h-[5px] w-[5px] rounded-[1px] ${c.dot}`} />
-      <span className="font-mono text-[9px] tracking-[0.14em] uppercase">{c.label}</span>
+      <span className="font-mono text-[11px] tracking-[0.14em] uppercase">{c.label}</span>
     </span>
   )
 }
@@ -97,7 +97,7 @@ export function StatusSection() {
         ))}
       </ul>
 
-      <p className="mt-8 max-w-[560px] font-mono text-[9px] leading-[1.7] tracking-[0.12em] text-[#6E6E73] uppercase">
+      <p className="mt-8 max-w-[560px] font-mono text-[11px] leading-[1.7] tracking-[0.12em] text-[#6E6E73] uppercase">
         Status key — defined · in development · pending · planned.
         <br />
         Only the evaluation framework is marked complete.

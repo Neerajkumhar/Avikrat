@@ -60,7 +60,7 @@ export function EngagementModelSection() {
 
       <div className="mt-4 flex items-center gap-4" aria-hidden="true">
         <span className={`h-px w-16 bg-[#0071E34D] ${FLOW_PULSE}`} />
-        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+        <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
           A proposed framework · not a standardized service
         </p>
       </div>

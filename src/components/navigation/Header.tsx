@@ -30,8 +30,8 @@ export function Header() {
 
   const headerClassName = `sticky top-0 z-40 w-full border-b ${
     scrolled
-      ? 'border-black/10 bg-white/[0.92] shadow-[0_4px_16px_rgba(0,0,0,0.08)] backdrop-blur-[20px]'
-      : 'border-border-glass bg-glass-bg backdrop-blur-xl'
+      ? 'border-border bg-white/[0.88] backdrop-blur-[20px]'
+      : 'border-transparent bg-white/[0.72] backdrop-blur-[20px]'
   }`
 
   return (
@@ -65,10 +65,10 @@ export function Header() {
                   <NavLink
                     to={item.to}
                     className={({ isActive }) =>
-                      `inline-flex items-center gap-1.5 text-[12px] xl:text-[13px] font-medium uppercase tracking-[0.08em] transition-colors duration-150 ${
+                      `relative inline-flex items-center gap-1.5 text-[12px] xl:text-[13px] font-medium uppercase tracking-[0.08em] transition-colors duration-150 ${
                         isActive
-                          ? 'text-text-primary'
-                          : 'text-text-primary/80 hover:text-text-primary'
+                          ? 'text-text-primary after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:w-full after:bg-accent'
+                          : 'text-text-secondary hover:text-text-primary'
                       }`
                     }
                   >

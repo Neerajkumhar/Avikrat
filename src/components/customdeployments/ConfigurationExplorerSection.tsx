@@ -72,7 +72,7 @@ export function ConfigurationExplorerSection({ config, onChange }: Props) {
         <div className="space-y-9">
           {GROUPS.map((group) => (
             <fieldset key={group.id}>
-              <legend className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+              <legend className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
                 {group.title}
               </legend>
               <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
@@ -129,14 +129,14 @@ function ConfigurationSummary({ config }: { config: DeploymentConfig }) {
   return (
     <aside className="lg:sticky lg:top-24 lg:self-start">
       <div className="rounded-sm border border-white/[0.1] bg-[#F5F5F7] p-6">
-        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+        <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
           Selected requirements
         </p>
 
         <dl className="mt-5 space-y-4">
           {selected.map((row) => (
             <div key={row.title}>
-              <dt className="font-mono text-[9px] tracking-[0.18em] text-[#6E6E73] uppercase">
+              <dt className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
                 {row.title}
               </dt>
               <dd

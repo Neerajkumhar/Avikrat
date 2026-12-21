@@ -33,7 +33,7 @@ export function ModelOverviewSection() {
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-24">
           {/* Base model — the constant */}
           <div>
-            <p className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
+            <p className="font-mono text-[11px] tracking-[0.22em] text-[#6E6E73] uppercase">
               01 — Base model
             </p>
             <h3 className="mt-4 font-display text-xl leading-tight font-normal tracking-[-0.02em] text-[#1D1D1F] sm:text-[26px]">
@@ -45,7 +45,7 @@ export function ModelOverviewSection() {
             </p>
             <p className="mt-6 inline-flex items-center gap-2 border border-[#D2D2D7] bg-white/[0.02] px-2.5 py-1">
               <span aria-hidden="true" className="h-[5px] w-[5px] rounded-[1px] bg-[#6E6E73]" />
-              <span className="font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
+              <span className="font-mono text-[11px] tracking-[0.14em] text-[#6E6E73] uppercase">
                 Unchanged · trained externally
               </span>
             </p>
@@ -53,7 +53,7 @@ export function ModelOverviewSection() {
 
           {/* AVIKRAT architecture — the explored layer */}
           <div>
-            <p className="font-mono text-[9px] tracking-[0.22em] text-[#0071E3] uppercase">
+            <p className="font-mono text-[11px] tracking-[0.22em] text-[#0071E3] uppercase">
               02 — AVIKRAT architecture
             </p>
             <h3 className="mt-4 bg-[#0071E3] bg-clip-text font-display text-xl leading-tight font-normal tracking-[-0.02em] text-transparent sm:text-[26px]">
@@ -67,9 +67,9 @@ export function ModelOverviewSection() {
             <p className="mt-6 inline-flex items-center gap-2 border border-[#0071E3]/40 bg-[#0071E3]/[0.06] px-2.5 py-1">
               <span
                 aria-hidden="true"
-                className="h-[5px] w-[5px] rounded-[1px] bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.7)]"
+                className="h-[5px] w-[5px] rounded-[1px] bg-[#0071E3]"
               />
-              <span className="font-mono text-[9px] tracking-[0.14em] text-[#0071E3] uppercase">
+              <span className="font-mono text-[11px] tracking-[0.14em] text-[#0071E3] uppercase">
                 Explored · inference layer
               </span>
             </p>

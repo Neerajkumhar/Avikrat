@@ -114,7 +114,7 @@ function AreaRow({ area, flip }: { area: Area; flip: boolean }) {
           {area.description}
         </p>
 
-        <p className="mt-7 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+        <p className="mt-7 font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
           Potential value
         </p>
         <ul className="mt-3 space-y-2.5">
@@ -139,7 +139,7 @@ function AreaRow({ area, flip }: { area: Area; flip: boolean }) {
 function InstrumentFrame({ caption, children }: { caption: string; children: ReactNode }) {
   return (
     <div className="rounded-sm border border-white/[0.08] bg-[#F5F5F7] p-5 sm:p-7">
-      <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+      <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
         {caption}
       </p>
       <div className="mt-6">{children}</div>
@@ -170,7 +170,7 @@ function AgentsDiagram() {
         {steps.map((step, i) => (
           <Fragment key={step}>
             <div className="flex-1 rounded-sm border border-[#0071E359] bg-[#0071E30F] px-1 py-3 text-center">
-              <span className="font-mono text-[8px] tracking-wider text-[#0071E3] sm:text-[9px]">
+              <span className="font-mono text-[10px] tracking-wider text-[#0071E3] sm:text-[11px]">
                 {step}
               </span>
             </div>
@@ -180,17 +180,17 @@ function AgentsDiagram() {
       </div>
 
       <div className="mt-6 flex items-center gap-3">
-        <span className="font-mono text-[8px] tracking-[0.2em] text-[#6E6E73] uppercase">
+        <span className="font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase">
           State
         </span>
         <span className="h-1.5 flex-1 rounded-full bg-[#0071E3] opacity-80" />
       </div>
 
       <div className="mt-5 flex flex-wrap items-center gap-3">
-        <span className="rounded-sm border border-dashed border-[#0071E359] bg-[#0071E312] px-2.5 py-1 font-mono text-[8px] tracking-wider text-[#0071E3] uppercase">
+        <span className="rounded-sm border border-dashed border-[#0071E359] bg-[#0071E312] px-2.5 py-1 font-mono text-[10px] tracking-wider text-[#0071E3] uppercase">
           Local window
         </span>
-        <span className="font-mono text-[8px] tracking-wider text-[#6E6E73] uppercase">
+        <span className="font-mono text-[10px] tracking-wider text-[#6E6E73] uppercase">
           feeds each step
         </span>
       </div>
@@ -209,7 +209,7 @@ function LongContextDiagram() {
               <span key={i} className={`block h-px ${w} bg-[#0071E333]`} />
             ))}
           </div>
-          <p className="mt-4 font-mono text-[8px] tracking-[0.2em] text-[#6E6E73] uppercase">
+          <p className="mt-4 font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Historical context
           </p>
         </div>
@@ -217,7 +217,7 @@ function LongContextDiagram() {
         <FlowArrow />
 
         <div className="rounded-sm border border-[#0071E366] bg-[#0071E314] px-3 py-5 text-center">
-          <span className="font-mono text-[9px] tracking-wider text-[#0071E3] uppercase">
+          <span className="font-mono text-[11px] tracking-wider text-[#0071E3] uppercase">
             Process once
           </span>
         </div>
@@ -226,12 +226,12 @@ function LongContextDiagram() {
 
         <div className="flex flex-1 flex-col gap-2">
           <div className="rounded-sm border border-[#0071E380] bg-[#F5F5F7] px-3 py-2.5 text-center">
-            <span className="font-mono text-[9px] tracking-wider text-[#0071E3] uppercase">
+            <span className="font-mono text-[11px] tracking-wider text-[#0071E3] uppercase">
               Persistent state
             </span>
           </div>
           <div className="rounded-sm border border-dashed border-[#0071E359] bg-[#0071E312] px-3 py-2.5 text-center">
-            <span className="font-mono text-[9px] tracking-wider text-[#0071E3] uppercase">
+            <span className="font-mono text-[11px] tracking-wider text-[#0071E3] uppercase">
               Recent window
             </span>
           </div>
@@ -247,10 +247,10 @@ function MemoryDiagram() {
       <div className="space-y-6">
         <div>
           <div className="flex items-center justify-between gap-4">
-            <span className="font-mono text-[8px] tracking-[0.18em] text-[#6E6E73] uppercase sm:text-[9px]">
+            <span className="font-mono text-[10px] tracking-[0.18em] text-[#6E6E73] uppercase sm:text-[11px]">
               Active context · conventional
             </span>
-            <span className="font-mono text-[8px] tracking-[0.18em] text-[#6E6E73] uppercase">
+            <span className="font-mono text-[10px] tracking-[0.18em] text-[#6E6E73] uppercase">
               grows
             </span>
           </div>
@@ -259,10 +259,10 @@ function MemoryDiagram() {
 
         <div>
           <div className="flex items-center justify-between gap-4">
-            <span className="font-mono text-[8px] tracking-[0.18em] text-[#0071E3] uppercase sm:text-[9px]">
+            <span className="font-mono text-[10px] tracking-[0.18em] text-[#0071E3] uppercase sm:text-[11px]">
               Persistent state · research
             </span>
-            <span className="font-mono text-[8px] tracking-[0.18em] text-[#0071E3] uppercase">
+            <span className="font-mono text-[10px] tracking-[0.18em] text-[#0071E3] uppercase">
               bounded
             </span>
           </div>
@@ -270,7 +270,7 @@ function MemoryDiagram() {
         </div>
       </div>
 
-      <p className="mt-7 font-mono text-[8px] tracking-[0.2em] text-[#6E6E73] uppercase">
+      <p className="mt-7 font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase">
         Hardware-neutral pipeline
       </p>
     </InstrumentFrame>
@@ -286,7 +286,7 @@ function ContinuousDiagram() {
             key={n}
             className="rounded-sm border border-[#0071E359] bg-[#0071E30F] px-1 py-2.5 text-center"
           >
-            <span className="font-mono text-[8px] tracking-wider text-[#0071E3] uppercase">
+            <span className="font-mono text-[10px] tracking-wider text-[#0071E3] uppercase">
               Output
             </span>
           </div>
@@ -302,7 +302,7 @@ function ContinuousDiagram() {
           />
         ))}
       </div>
-      <div className="mt-1.5 grid grid-cols-4 font-mono text-[8px] tracking-wider text-[#6E6E73]">
+      <div className="mt-1.5 grid grid-cols-4 font-mono text-[10px] tracking-wider text-[#6E6E73]">
         <span>t0</span>
         <span>t1</span>
         <span>t2</span>
@@ -310,7 +310,7 @@ function ContinuousDiagram() {
       </div>
 
       <div className="mt-6 flex items-center gap-3">
-        <span className="font-mono text-[8px] tracking-[0.2em] text-[#6E6E73] uppercase">
+        <span className="font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase">
           State
         </span>
         <span className="h-1.5 flex-1 rounded-full bg-[#0071E3] opacity-80" />

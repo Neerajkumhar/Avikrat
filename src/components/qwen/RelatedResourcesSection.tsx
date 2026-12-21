@@ -46,7 +46,7 @@ export function RelatedResourcesSection() {
             className="group flex flex-col justify-between gap-8 bg-[#F5F5F7] p-7 transition-colors duration-200 hover:bg-[#F5F5F7] focus-visible:bg-[#F5F5F7] focus-visible:outline-none sm:p-8"
           >
             <div>
-              <p className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
+              <p className="font-mono text-[11px] tracking-[0.22em] text-[#6E6E73] uppercase">
                 {String(i + 1).padStart(2, '0')}
               </p>
               <h3 className="mt-4 font-display text-2xl leading-tight font-normal tracking-[-0.02em] text-[#1D1D1F] transition-colors duration-200 group-hover:text-[#0071E3]">
@@ -59,7 +59,7 @@ export function RelatedResourcesSection() {
 
             <span
               aria-hidden="true"
-              className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
+              className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
             >
               Open
               <svg

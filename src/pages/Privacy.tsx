@@ -11,11 +11,11 @@ export default function Privacy() {
 
   return (
     <div className="flex w-full flex-col bg-surface text-text-primary">
-      <Section tone="sunken" id="privacy" className="pt-20 pb-32">
+      <Section tone="sunken" id="privacy">
         <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
           <div className="mb-6 flex items-center gap-3">
-            <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-            <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+            <span className="h-[2px] w-6 bg-accent" />
+            <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
               Privacy
             </p>
           </div>

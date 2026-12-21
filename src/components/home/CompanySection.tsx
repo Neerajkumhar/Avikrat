@@ -36,25 +36,25 @@ function OriginMesh() {
 
 export function CompanySection() {
   return (
-    <Section tone="sunken" id="company" className="pt-20 pb-32">
+    <Section tone="sunken" id="company">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="grid gap-14 lg:grid-cols-[minmax(0,1.8fr)_minmax(0,1fr)] lg:items-start lg:gap-16 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
           <div className="min-w-0">
             <div className="mb-6 flex items-center gap-3">
-              <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-              <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+              <span className="h-[2px] w-6 bg-accent" />
+              <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
                 09 <span className="text-text-muted/50">— </span>
                 <span className="text-text-secondary">Company</span>
               </p>
             </div>
 
-            <h2 className="font-display text-balance font-normal leading-[1.08] tracking-[-0.02em] text-text-primary text-[clamp(1.75rem,6vw,2.125rem)] sm:text-[clamp(2.125rem,4vw,2.375rem)] lg:text-[clamp(2.25rem,3.3vw,2.625rem)] xl:text-[clamp(2.625rem,3vw,2.6875rem)]">
+            <h2 className="font-display text-balance font-semibold leading-[1.04] tracking-[-0.028em] text-text-primary text-[clamp(2rem,6vw,2.75rem)] lg:text-[clamp(2.75rem,4vw,3.75rem)] xl:text-[clamp(2.625rem,3vw,2.6875rem)]">
               Built in India.<br />
               Designed for the world's<br />
               <span className="hidden sm:block">AI infrastructure.</span>
             </h2>
 
-            <p className="mt-5 max-w-[560px] text-sm leading-[1.65] text-text-secondary sm:text-[15px]">
+            <p className="mt-6 max-w-[600px] text-[16px] leading-[1.7] text-text-secondary sm:text-[17px]">
               AVIKRAT is a deep-tech company researching how AI systems carry
               context, building inference infrastructure from India for
               globally relevant AI workloads.

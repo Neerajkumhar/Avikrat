@@ -23,19 +23,12 @@ export function DeploymentFinalCta() {
       className="relative isolate scroll-mt-20 overflow-hidden border-t border-border text-text-primary"
       style={{ backgroundColor: DEPLOY_SURFACE.base }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${accent}0D 1px, transparent 1px), linear-gradient(to bottom, ${accent}0D 1px, transparent 1px)`,
-        }}
-      />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-24 sm:px-8 sm:py-28 lg:px-12 lg:py-32">
         <div ref={revealRef} className={`mx-auto max-w-3xl text-center ${reveal}`}>
           <div className="mb-7 flex items-center justify-center gap-3">
             <span aria-hidden="true" className="h-px w-10" style={{ backgroundColor: `${accent}80` }} />
-            <p className="font-mono text-[10px] tracking-[0.28em] text-[#9BB1FF] uppercase">
+            <p className="font-mono text-[11px] tracking-[0.18em] text-[#9BB1FF] uppercase">
               Bring the workload
             </p>
             <span aria-hidden="true" className="h-px w-10" style={{ backgroundColor: `${accent}80` }} />

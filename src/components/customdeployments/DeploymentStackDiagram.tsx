@@ -22,14 +22,6 @@ export function DeploymentStackDiagram() {
       className="mx-auto h-auto w-full max-w-[520px]"
     >
       <defs>
-        <linearGradient id="dep-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
-        <radialGradient id="dep-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.22" />
-          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       <text x="24" y="18" fontSize="8" letterSpacing="2.5" fill="#6E6E73">
@@ -53,7 +45,6 @@ export function DeploymentStackDiagram() {
       <Connector y1={142} y2={164} />
 
       {/* avikrat inference architecture */}
-      <circle cx="260" cy="248" r="118" fill="url(#dep-glow)" />
       <rect
         x="64"
         y="164"
@@ -61,7 +52,7 @@ export function DeploymentStackDiagram() {
         height="140"
         rx="2"
         fill="#0071E31A"
-        stroke="url(#dep-core)"
+        stroke="#0071E3"
         strokeWidth="1.5"
       />
       <text x="260" y="190" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="#0071E3">

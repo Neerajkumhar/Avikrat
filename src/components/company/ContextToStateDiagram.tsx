@@ -17,14 +17,6 @@ export function ContextToStateDiagram() {
       className="mx-auto h-auto w-full max-w-[460px]"
     >
       <defs>
-        <linearGradient id="ci-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
-        <radialGradient id="ci-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.28" />
-          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       {/* inputs */}
@@ -45,8 +37,7 @@ export function ContextToStateDiagram() {
         PROCESSED ONCE
       </text>
 
-      <circle cx="120" cy="152" r="54" fill="url(#ci-glow)" />
-      <polygon points="160,152 140,117.4 100,117.4 80,152 100,186.6 140,186.6" fill="#F5F5F7" stroke="url(#ci-core)" strokeWidth="1.5" />
+      <polygon points="160,152 140,117.4 100,117.4 80,152 100,186.6 140,186.6" fill="#F5F5F7" stroke="#0071E3" strokeWidth="1.5" />
       <text x="120" y="149" textAnchor="middle" fontSize="8.5" letterSpacing="1" fill="#0071E3">
         PERSISTENT
       </text>

@@ -10,22 +10,22 @@ export function Footer() {
   return (
     <footer className="border-t border-border bg-[#F5F5F7] text-text-primary">
       <div className="mx-auto w-full max-w-[1280px] px-6 sm:px-8 lg:px-12">
-        <div className="grid gap-x-10 gap-y-12 py-14 lg:grid-cols-12 lg:py-16">
+        <div className="grid gap-x-10 gap-y-12 py-16 lg:grid-cols-12 lg:py-20">
           <div className="lg:col-span-4">
             <Logo />
-            <p className="mt-5 max-w-xs text-sm leading-6 text-text-secondary text-pretty">
+            <p className="mt-6 max-w-sm text-[15px] leading-7 text-text-secondary text-pretty">
               {brand.positioning}
             </p>
             <p className="mt-6 font-deva text-sm text-text-muted">{brand.tagline}</p>
 
             {contact.email && (
               <div className="mt-8">
-                <p className="font-display uppercase tracking-[0.24em] text-[10px] text-text-muted mb-3">
+                <p className="font-mono uppercase tracking-[0.18em] text-[11px] text-text-muted mb-3">
                   Contact
                 </p>
                 <a
                   href={`mailto:${contact.email}`}
-                  className="text-sm text-text-secondary transition-colors duration-150 hover:text-accent"
+                  className="text-[15px] text-text-secondary transition-colors duration-150 hover:text-accent"
                 >
                   {contact.email}
                 </a>
@@ -33,17 +33,17 @@ export function Footer() {
             )}
 
             {contact.profiles.length > 0 && (
-              <div className="mt-6 flex gap-3">
+              <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2">
                 {contact.profiles.map((profile) => (
                   <a
                     key={profile.label}
                     href={profile.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex h-9 w-9 items-center justify-center rounded-full border border-border bg-white text-text-secondary transition-colors hover:border-accent hover:text-accent"
-                    aria-label={profile.label}
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-text-secondary transition-colors hover:text-accent"
                   >
-                    <ExternalLink className="h-5 w-5" aria-hidden="true" />
+                    {profile.label}
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                   </a>
                 ))}
               </div>
@@ -56,15 +56,15 @@ export function Footer() {
               aria-label={group.title}
               className="lg:col-span-2"
             >
-              <h2 className="font-display uppercase tracking-[0.24em] text-[10px] text-text-muted">
+              <h2 className="font-mono uppercase tracking-[0.18em] text-[11px] text-text-muted">
                 {group.title}
               </h2>
-              <ul className="mt-4 space-y-2.5">
+              <ul className="mt-5 space-y-3">
                 {group.links.map((link) => (
                   <li key={link.label}>
                     <Link
                       to={link.to}
-                      className="text-sm text-text-secondary transition-colors duration-150 hover:text-accent"
+                      className="text-[15px] text-text-secondary transition-colors duration-150 hover:text-accent"
                     >
                       {link.label}
                     </Link>

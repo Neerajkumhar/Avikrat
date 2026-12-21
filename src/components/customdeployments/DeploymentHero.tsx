@@ -17,13 +17,6 @@ export function DeploymentHero() {
       className="relative isolate overflow-hidden border-b border-border text-text-primary"
       style={{ backgroundColor: DEPLOY_SURFACE.base }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-70 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${DEPLOY_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${DEPLOY_SURFACE.accent}12 1px, transparent 1px)`,
-        }}
-      />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pt-16 pb-14 sm:px-8 sm:pt-24 sm:pb-16 lg:px-12 lg:pt-28 lg:pb-20">
         <div className="flex items-center gap-3">
@@ -35,14 +28,14 @@ export function DeploymentHero() {
               boxShadow: `0 0 12px ${DEPLOY_SURFACE.accent}80`,
             }}
           />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
+          <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase ">
             AVIKRAT / Custom Deployments
           </p>
         </div>
 
         <div className="mt-8 grid gap-14 lg:grid-cols-12 lg:items-center lg:gap-16">
           <div className="lg:col-span-6">
-            <h1 className="font-display font-normal leading-[1.06] tracking-[-0.02em] text-[clamp(1.9rem,7.4vw,2.6rem)] text-[#1D1D1F] text-balance sm:text-[clamp(2.4rem,6vw,3.4rem)] lg:text-[clamp(40px,4vw,58px)]">
+            <h1 className="font-display font-semibold leading-[1.06] tracking-[-0.028em] text-[clamp(2.5rem,7.4vw,2.6rem)] text-[#1D1D1F] text-balance sm:text-[clamp(2.4rem,6vw,3.4rem)] lg:text-[clamp(40px,4vw,58px)]">
               Your workload. Your constraints. A deployment designed{' '}
               <span className="bg-[#0071E3] bg-clip-text text-transparent">
                 around them.
@@ -55,7 +48,7 @@ export function DeploymentHero() {
               make the same demands as one that answers a single question.
             </p>
 
-            <p className="mt-5 max-w-[600px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
+            <p className="mt-5 max-w-[600px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[17px]">
               AVIKRAT investigates a persistent-state inference architecture for
               those workloads — and approaches each deployment as a set of
               constraints, an environment, and an evidence requirement to be
@@ -81,7 +74,7 @@ export function DeploymentHero() {
                 className="h-[5px] w-[5px]"
                 style={{ backgroundColor: DEPLOY_SURFACE.accent }}
               />
-              <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+              <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
                 A proposed engagement framework · not measured results
               </p>
             </div>
@@ -94,7 +87,7 @@ export function DeploymentHero() {
 
         <div className="mt-14 hidden items-center gap-4 lg:flex" aria-hidden="true">
           <span className={`h-px flex-1 bg-[#0071E333] ${FLOW_PULSE}`} />
-          <span className="font-mono text-[8px] tracking-[0.28em] text-[#6E6E73] uppercase">
+          <span className="font-mono text-[10px] tracking-[0.28em] text-[#6E6E73] uppercase">
             Workload → architecture → environment → evidence
           </span>
           <span className={`h-px flex-1 bg-[#0071E333] ${FLOW_PULSE}`} />

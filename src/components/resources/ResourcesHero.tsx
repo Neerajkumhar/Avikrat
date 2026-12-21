@@ -16,13 +16,6 @@ export function ResourcesHero() {
       className="relative isolate overflow-hidden border-b border-border text-text-primary"
       style={{ backgroundColor: RESOURCES_SURFACE.base }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-70 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${RESOURCES_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${RESOURCES_SURFACE.accent}12 1px, transparent 1px)`,
-        }}
-      />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pt-16 pb-14 sm:px-8 sm:pt-24 sm:pb-16 lg:px-12 lg:pt-28 lg:pb-20">
         <div className="flex items-center gap-3">
@@ -34,12 +27,12 @@ export function ResourcesHero() {
               boxShadow: `0 0 12px ${RESOURCES_SURFACE.accent}80`,
             }}
           />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
+          <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase ">
             AVIKRAT / Resources
           </p>
         </div>
 
-        <h1 className="mt-8 font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(1.9rem,8.4vw,2.7rem)] text-[#1D1D1F] text-balance sm:text-[clamp(2.4rem,6.4vw,3.6rem)] lg:text-[clamp(46px,4.4vw,64px)]">
+        <h1 className="mt-8 font-display font-semibold leading-[1.04] tracking-[-0.028em] text-[clamp(2.5rem,8.4vw,2.7rem)] text-[#1D1D1F] text-balance sm:text-[clamp(2.4rem,6.4vw,3.6rem)] lg:text-[clamp(46px,4.4vw,64px)]">
           Explore the thinking behind{' '}
           <span className="bg-[#0071E3] bg-clip-text text-transparent">
             inference.
@@ -53,7 +46,7 @@ export function ResourcesHero() {
               technical material: architecture, research, benchmarks, and demonstrations.
             </p>
 
-            <p className="mt-5 max-w-[600px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
+            <p className="mt-5 max-w-[600px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[17px]">
               Every entry routes to the page where a subject is actually
               explained. No papers, reports, or downloads are published yet, so
               nothing here pretends to be one.
@@ -78,7 +71,7 @@ export function ResourcesHero() {
                 className="h-[5px] w-[5px]"
                 style={{ backgroundColor: RESOURCES_SURFACE.accent }}
               />
-              <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+              <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
                 A navigational index · not a document library
               </p>
             </div>
@@ -116,10 +109,10 @@ function ResourceIndexInstrument() {
       className="mx-auto w-full max-w-[500px] border border-white/[0.08] bg-[#F5F5F7]/70 p-6 sm:p-7"
     >
       <div className="flex items-center justify-between border-b border-border pb-4">
-        <span className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
+        <span className="font-mono text-[11px] tracking-[0.22em] text-[#6E6E73] uppercase">
           Resource index
         </span>
-        <span className="font-mono text-[9px] tracking-[0.22em] text-[#0071E3] uppercase">
+        <span className="font-mono text-[11px] tracking-[0.22em] text-[#0071E3] uppercase">
           06 areas
         </span>
       </div>
@@ -158,7 +151,7 @@ function ResourceIndexInstrument() {
           className="h-px flex-1"
           style={{ backgroundColor: `${RESOURCES_SURFACE.accent}59` }}
         />
-        <span className="font-mono text-[8px] tracking-[0.2em] text-[#6E6E73] uppercase">
+        <span className="font-mono text-[10px] tracking-[0.2em] text-[#6E6E73] uppercase">
           Every entry links to a live page
         </span>
       </div>

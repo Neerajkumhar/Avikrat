@@ -16,13 +16,6 @@ export function BenchmarksHero() {
       className="relative isolate overflow-hidden border-b border-border text-text-primary"
       style={{ backgroundColor: BM_SURFACE.base }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-70 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${BM_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${BM_SURFACE.accent}12 1px, transparent 1px)`,
-        }}
-      />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pt-16 pb-14 sm:px-8 sm:pt-24 sm:pb-16 lg:px-12 lg:pt-28 lg:pb-20">
         <div className="flex items-center gap-3">
@@ -34,14 +27,14 @@ export function BenchmarksHero() {
               boxShadow: `0 0 12px ${BM_SURFACE.accent}80`,
             }}
           />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
+          <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase ">
             AVIKRAT / Benchmarks
           </p>
         </div>
 
         <div className="mt-8 grid gap-10 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <div className="lg:col-span-8">
-            <h1 className="font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(1.6rem,6vw,2.75rem)] text-[#1D1D1F] sm:text-[clamp(2.5rem,6.2vw,3.5rem)] lg:text-[clamp(48px,5.4vw,72px)]">
+            <h1 className="font-display font-semibold leading-[1.04] tracking-[-0.028em] text-[clamp(2.5rem,6vw,2.75rem)] text-[#1D1D1F] sm:text-[clamp(2.5rem,6.2vw,3.5rem)] lg:text-[clamp(48px,5.4vw,72px)]">
               Benchmarks,
               <br />
               published when{' '}
@@ -50,7 +43,7 @@ export function BenchmarksHero() {
               </span>
             </h1>
 
-            <p className="mt-7 max-w-[620px] text-sm leading-[1.7] text-[#555555] text-pretty sm:mt-8 sm:text-[15px]">
+            <p className="mt-7 max-w-[620px] text-sm leading-[1.7] text-[#555555] text-pretty sm:mt-8 sm:text-[17px]">
               We evaluate persistent-state inference against conventional
               inference using the same underlying model and transparent
               evaluation methods. Results are published as measurements become
@@ -70,13 +63,13 @@ export function BenchmarksHero() {
               className="h-[5px] w-[5px]"
               style={{ backgroundColor: BM_SURFACE.accent }}
             />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+            <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
               Evaluation framework — research series
             </p>
           </div>
           <div className="flex items-center gap-3">
             <span aria-hidden="true" className="h-px w-8 bg-white/10" />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+            <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
               Same model · Transparent method
             </p>
           </div>
@@ -95,14 +88,6 @@ function HeroBenchSchematic() {
       className="h-auto w-full max-w-[520px]"
     >
       <defs>
-        <linearGradient id="bm-grad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
-        <radialGradient id="bm-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.30" />
-          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       {/* single source — one model, both configurations */}
@@ -225,7 +210,6 @@ function HeroBenchSchematic() {
       <line x1="310" y1="216" x2="258" y2="248" stroke="#0071E359" strokeWidth="1.5" />
 
       {/* gate — six tick read-outs, still locked */}
-      <circle cx="220" cy="274" r="56" fill="url(#bm-glow)" />
       <rect
         x="150"
         y="250"

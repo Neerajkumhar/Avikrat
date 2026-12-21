@@ -34,19 +34,11 @@ export default function Products() {
         id="whispertype"
         className="relative isolate overflow-hidden border-b border-border bg-surface"
       >
-        <div
-          className="absolute inset-0 opacity-40 [background-image:linear-gradient(to_right,rgba(0,113,227,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(0,113,227,0.05)_1px,transparent_1px)] [background-size:72px_72px]"
-          aria-hidden="true"
-        />
-        <div
-          className="absolute -right-44 top-0 h-[540px] w-[540px] rounded-full bg-blue-500/10 blur-[150px]"
-          aria-hidden="true"
-        />
 
         <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pt-16 pb-14 sm:px-8 sm:pt-24 sm:pb-16 lg:px-12 lg:pt-28 lg:pb-20">
           <div className="flex items-center gap-3">
-            <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-            <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+            <span className="h-[2px] w-6 bg-accent" />
+            <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
               {brand.name} / Products
             </p>
           </div>
@@ -73,12 +65,12 @@ export default function Products() {
                 </div>
               </div>
 
-              <h1 className="mt-6 font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(2rem,6.4vw,3.5rem)] text-text-primary lg:text-[clamp(48px,5vw,68px)]">
+              <h1 className="mt-6 font-display font-semibold leading-[1.04] tracking-[-0.028em] text-[clamp(2.5rem,6.4vw,3.5rem)] text-text-primary lg:text-[clamp(48px,5vw,68px)]">
                 {product.name}
                 <span className="mt-2 block text-accent">{product.tagline}</span>
               </h1>
 
-              <p className="mt-6 max-w-[600px] text-sm leading-[1.7] text-text-secondary text-pretty sm:text-[15px]">
+              <p className="mt-6 max-w-[600px] text-[16px] leading-[1.7] text-text-secondary text-pretty sm:text-[17px]">
                 {product.description}
               </p>
 
@@ -86,20 +78,22 @@ export default function Products() {
                 Created by {product.creator} · Powered by {product.poweredBy}
               </p>
 
-              <div className="mt-10 flex flex-col items-center justify-center gap-4">
+              <figure className="mt-12">
+                <div className="rounded-[24px] border border-border bg-[#F5F5F7] p-4 sm:p-6">
                 <img
                   src="/img/05-whispertype-how-it-works.svg"
                   alt="How WhisperType works: push-to-talk dictation processed locally on your device."
                   width={1600}
                   height={700}
-                  className="w-full max-w-[720px] shrink-0 opacity-90 hover:opacity-100 transition-opacity"
+                  className="w-full"
                   loading="lazy"
                   decoding="async"
                 />
-                <p className="mt-3 text-[11px] leading-relaxed text-text-muted text-center sm:text-[12px]">
-                  WhisperType is AVIKRAT's offline voice-typing product, built by Neeraj Kumhar. It runs entirely on your device.
-                </p>
-              </div>
+                </div>
+                <figcaption className="mt-3 text-[12px] leading-relaxed text-text-muted">
+                  Fig. 01 - WhisperType is AVIKRAT's offline voice-typing product, built by Neeraj Kumhar. It runs entirely on your device.
+                </figcaption>
+              </figure>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
@@ -191,12 +185,12 @@ export default function Products() {
       {/* Capabilities */}
       <Section tone="raised" id="highlights">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             01 — Capabilities
           </p>
         </div>
-        <h2 className="font-display text-balance font-normal leading-[1.08] tracking-[-0.02em] text-text-primary text-[clamp(1.5rem,4.5vw,2.6rem)]">
+        <h2 className="font-display text-balance font-semibold leading-[1.06] tracking-[-0.025em] text-text-primary text-[clamp(2rem,4.5vw,3rem)]">
           Built for instant offline dictation.
         </h2>
 
@@ -223,14 +217,14 @@ export default function Products() {
       {/* Included Models */}
       <Section tone="default" id="bundled-models">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             02 — Balanced Model Pack
           </p>
         </div>
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 className="font-display text-balance font-normal leading-[1.08] tracking-[-0.02em] text-text-primary text-[clamp(1.5rem,4.5vw,2.6rem)]">
+            <h2 className="font-display text-balance font-semibold leading-[1.06] tracking-[-0.025em] text-text-primary text-[clamp(2rem,4.5vw,3rem)]">
               6 local AI models included inside setup.
             </h2>
             <p className="mt-3 max-w-[600px] text-sm leading-6 text-text-secondary sm:text-[15px]">
@@ -260,7 +254,7 @@ export default function Products() {
                 <h3 className="mt-4 font-display text-lg font-medium text-text-primary">
                   {model.name}
                   {model.isDefault && (
-                    <span className="ml-2 rounded border border-border bg-surface-raised px-2 py-0.5 align-middle font-mono text-[9px] tracking-[0.12em] text-text-secondary uppercase">
+                    <span className="ml-2 rounded border border-border bg-surface-raised px-2 py-0.5 align-middle font-mono text-[11px] tracking-[0.12em] text-text-secondary uppercase">
                       Default
                     </span>
                   )}

@@ -77,7 +77,7 @@ export function BenchDemoSection() {
                   aria-hidden="true"
                   className={`relative z-10 mx-auto block h-[9px] w-[9px] rounded-[1px] border ${
                     stage.core
-                      ? 'border-transparent bg-[#0071E3] shadow-[0_0_14px_rgba(57,143,255,0.75)]'
+                      ? 'border-transparent bg-[#0071E3]'
                       : stage === STAGES[0]
                         ? 'border-[#6E6E73] bg-[#D2D2D7]'
                         : 'border-[#0071E3]/60 bg-[#F5F5F7]'
@@ -108,7 +108,7 @@ export function BenchDemoSection() {
                   aria-hidden="true"
                   className={`absolute top-[3px] -left-7 h-[9px] w-[9px] rounded-[1px] border ${
                     stage.core
-                      ? 'border-transparent bg-[#0071E3] shadow-[0_0_14px_rgba(57,143,255,0.75)]'
+                      ? 'border-transparent bg-[#0071E3]'
                       : stage === STAGES[0]
                         ? 'border-[#6E6E73] bg-[#D2D2D7]'
                         : 'border-[#0071E3]/60 bg-[#F5F5F7]'
@@ -133,7 +133,7 @@ export function BenchDemoSection() {
       {/* Model vs architecture — the distinction kept explicit */}
       <div className="mt-12 grid gap-6 border-t border-border pt-8 sm:grid-cols-3 lg:mt-14">
         <div>
-          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
+          <p className="font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Language model
           </p>
           <p className="mt-2 text-[15px] leading-snug text-[#1D1D1F]">
@@ -141,7 +141,7 @@ export function BenchDemoSection() {
           </p>
         </div>
         <div>
-          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
+          <p className="font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Inference architecture
           </p>
           <p className="mt-2 bg-[#0071E3] bg-clip-text text-[15px] leading-snug font-medium text-transparent">
@@ -149,7 +149,7 @@ export function BenchDemoSection() {
           </p>
         </div>
         <div>
-          <p className="font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase">
+          <p className="font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase">
             Stage
           </p>
           <p className="mt-2 text-[15px] leading-snug text-[#1D1D1F]">
@@ -157,9 +157,9 @@ export function BenchDemoSection() {
             <span className="ml-2 inline-flex items-center gap-2 rounded-[1px] border border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] px-2 py-0.5 align-middle">
               <span
                 aria-hidden="true"
-                className="h-[5px] w-[5px] rounded-[1px] bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]"
+                className="h-[5px] w-[5px] rounded-[1px] bg-[#6E6E73]"
               />
-              <span className="font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
+              <span className="font-mono text-[11px] tracking-[0.14em] text-[#6E6E73] uppercase">
                 Pending validation
               </span>
             </span>

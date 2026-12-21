@@ -44,9 +44,9 @@ export function DemonstrationStatusSection() {
                 <span className="inline-flex items-center gap-2 rounded-[1px] border border-[#6E6E73]/40 bg-[#6E6E73]/[0.06] px-2.5 py-1">
                   <span
                     aria-hidden="true"
-                    className="h-[5px] w-[5px] rounded-[1px] bg-[#6E6E73] shadow-[0_0_8px_rgba(185,164,92,0.7)]"
+                    className="h-[5px] w-[5px] rounded-[1px] bg-[#6E6E73]"
                   />
-                  <span className="font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
+                  <span className="font-mono text-[11px] tracking-[0.14em] text-[#6E6E73] uppercase">
                     Pending
                   </span>
                 </span>
@@ -66,7 +66,7 @@ export function DemonstrationStatusSection() {
         ))}
       </dl>
 
-      <p className="mt-8 max-w-[600px] font-mono text-[9px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
+      <p className="mt-8 max-w-[600px] font-mono text-[11px] leading-[1.8] tracking-[0.12em] text-[#6E6E73] uppercase">
         No release date, deployment target, or performance figure is implied by
         this status.
       </p>

@@ -17,7 +17,7 @@ export function MetricCard({ label, metric }: MetricCardProps) {
   }
 
   return (
-    <div className="rounded-md border border-border bg-surface p-5">
+    <div className="rounded-[20px] border border-border bg-white p-6">
       <p className="font-mono text-xs tracking-wide text-text-muted uppercase">{label}</p>
       <p className="mt-3 flex items-baseline gap-2">
         <span className="font-mono text-3xl font-semibold text-text-primary tabular-nums">

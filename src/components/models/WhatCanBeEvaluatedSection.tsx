@@ -11,11 +11,11 @@ const DIMENSIONS = [
 
 export function WhatCanBeEvaluatedSection() {
   return (
-    <Section tone="sunken" id="what-can-be-evaluated" className="pt-20 pb-32">
+    <Section tone="sunken" id="what-can-be-evaluated">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             03 — Evaluation scope
           </p>
         </div>
@@ -39,7 +39,7 @@ export function WhatCanBeEvaluatedSection() {
         </div>
 
         <div className="mt-12 flex flex-wrap items-center justify-between gap-6 border-t border-border pt-8">
-          <p className="max-w-[440px] font-mono text-[9px] leading-[1.7] tracking-[0.12em] text-text-muted uppercase">
+          <p className="max-w-[440px] font-mono text-[11px] leading-[1.7] tracking-[0.12em] text-text-muted uppercase">
             The framework and current measurement status live on the Benchmarks page.
           </p>
         </div>

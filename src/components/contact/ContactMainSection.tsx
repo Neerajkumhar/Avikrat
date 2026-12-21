@@ -5,13 +5,13 @@ import { Section } from '../layout/Section'
 
 export function ContactMainSection() {
   return (
-    <Section tone="sunken" id="contact" className="pt-20 pb-32">
+    <Section tone="sunken" id="contact">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <div className="flex items-center gap-3">
-              <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-              <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+              <span className="h-[2px] w-6 bg-accent" />
+              <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
                 01 — Start the right conversation
               </p>
             </div>
@@ -38,7 +38,7 @@ export function ContactMainSection() {
             </ul>
 
             <div className="mt-10">
-              <p className="font-mono text-[9px] tracking-[0.25em] text-text-muted uppercase">
+              <p className="font-mono text-[11px] tracking-[0.18em] text-text-muted uppercase">
                 Contact channel
               </p>
 

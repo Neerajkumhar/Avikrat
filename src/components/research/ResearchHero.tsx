@@ -19,13 +19,6 @@ export function ResearchHero() {
       className="relative isolate overflow-hidden border-b border-border text-text-primary"
       style={{ backgroundColor: RESEARCH_SURFACE.base }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-70 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${RESEARCH_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${RESEARCH_SURFACE.accent}12 1px, transparent 1px)`,
-        }}
-      />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pt-16 pb-14 sm:px-8 sm:pt-24 sm:pb-16 lg:px-12 lg:pt-28 lg:pb-20">
         <div className="flex items-center gap-3">
@@ -37,14 +30,14 @@ export function ResearchHero() {
               boxShadow: `0 0 12px ${RESEARCH_SURFACE.accent}80`,
             }}
           />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
+          <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase ">
             Avikrat / Research
           </p>
         </div>
 
         <div className="mt-8 grid gap-12 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <div className="lg:col-span-8">
-            <h1 className="font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(1.6rem,7.2vw,2.1rem)] text-[#1D1D1F] sm:text-[clamp(2.8rem,7.4vw,3.6rem)] lg:text-[clamp(52px,4.2vw,64px)]">
+            <h1 className="font-display font-semibold leading-[1.04] tracking-[-0.028em] text-[clamp(2.5rem,7.2vw,2.1rem)] text-[#1D1D1F] sm:text-[clamp(2.8rem,7.4vw,3.6rem)] lg:text-[clamp(52px,4.2vw,64px)]">
               The architecture{' '}
               <br className="sm:hidden" />
               is the{' '}
@@ -60,7 +53,7 @@ export function ResearchHero() {
               cost-efficient.
             </p>
 
-            <p className="mt-8 max-w-[560px] border-l border-[#0071E3]/50 pl-5 text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
+            <p className="mt-8 max-w-[560px] border-l border-[#0071E3]/50 pl-5 text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[17px]">
               We focus on the architecture, the measurements, and the
               limitations—not claims ahead of evidence.
             </p>
@@ -91,13 +84,13 @@ export function ResearchHero() {
               className="h-[5px] w-[5px]"
               style={{ backgroundColor: RESEARCH_SURFACE.accent }}
             />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+            <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
               Direction · persistent state
             </p>
           </div>
           <div className="flex items-center gap-3">
             <span aria-hidden="true" className="h-px w-8 bg-white/10" />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+            <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
               Evidence · measured, not claimed
             </p>
           </div>
@@ -129,14 +122,6 @@ function ResearchFieldDiagram() {
       className="mx-auto h-auto w-full max-w-[480px]"
     >
       <defs>
-        <linearGradient id="rs-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
-        <radialGradient id="rs-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.28" />
-          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       {/* latent field */}
@@ -210,7 +195,6 @@ function ResearchFieldDiagram() {
       />
 
       {/* persistent state — the retained core */}
-      <circle cx="240" cy="232" r="46" fill="url(#rs-glow)" />
       <g transform="translate(240 232)">
         <rect
           x="-34"
@@ -219,10 +203,10 @@ function ResearchFieldDiagram() {
           height="68"
           transform="rotate(45)"
           fill="#F5F5F7"
-          stroke="url(#rs-core)"
+          stroke="#0071E3"
           strokeWidth="1.5"
         />
-        <rect x="-4" y="-4" width="8" height="8" transform="rotate(45)" fill="url(#rs-core)" />
+        <rect x="-4" y="-4" width="8" height="8" transform="rotate(45)" fill="#0071E3" />
       </g>
       <text
         x="240"

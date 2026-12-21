@@ -48,7 +48,7 @@ export function StartingPointSection() {
                 key={row.label}
                 className="grid gap-1 border-b border-border py-5 sm:grid-cols-[180px_1fr] sm:gap-6"
               >
-                <dt className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:pt-0.5">
+                <dt className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase sm:pt-0.5">
                   {row.label}
                 </dt>
                 <dd className="text-sm leading-[1.6] text-[#1D1D1F] text-pretty">
@@ -58,14 +58,14 @@ export function StartingPointSection() {
             ))}
 
             <div className="grid gap-1 border-b border-border py-5 sm:grid-cols-[180px_1fr] sm:gap-6">
-              <dt className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:pt-0.5">
+              <dt className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase sm:pt-0.5">
                 Status
               </dt>
               <dd className="flex flex-wrap items-center gap-3">
                 <span className="text-sm leading-[1.6] text-[#1D1D1F]">
                   Research and validation
                 </span>
-                <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-dashed border-[#D2D2D7] px-2.5 py-1 font-mono text-[8px] tracking-[0.18em] text-[#86868B] uppercase">
+                <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-dashed border-[#D2D2D7] px-2.5 py-1 font-mono text-[10px] tracking-[0.18em] text-[#86868B] uppercase">
                   <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#86868B]" />
                   Pending validation
                 </span>
@@ -106,14 +106,6 @@ function ModelLayerDiagram() {
       className="mx-auto h-auto w-full max-w-[360px]"
     >
       <defs>
-        <linearGradient id="sol-layer" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
-        <radialGradient id="sol-layer-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.22" />
-          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       {/* base model */}
@@ -137,8 +129,7 @@ function ModelLayerDiagram() {
       <path d="M175 104 L180 112 L185 104 Z" fill="#0071E399" />
 
       {/* research layer — highlighted */}
-      <circle cx="180" cy="146" r="70" fill="url(#sol-layer-glow)" />
-      <rect x="40" y="116" width="280" height="60" rx="3" fill="#F5F5F7" stroke="url(#sol-layer)" />
+      <rect x="40" y="116" width="280" height="60" rx="3" fill="#F5F5F7" stroke="#0071E3" />
       <text x="180" y="140" textAnchor="middle" fontSize="8" letterSpacing="2.5" fill="#0071E3">
         RESEARCH LAYER
       </text>

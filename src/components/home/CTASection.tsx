@@ -3,7 +3,7 @@ import { Section } from '../layout/Section'
 
 export function CTASection() {
   return (
-    <Section className="pt-24 pb-32">
+    <Section>
       <div className="glass-panel p-10 md:p-16 text-center">
         <h2 className="font-display font-normal text-3xl md:text-5xl leading-tight text-text-primary mb-6">
           Ready to rethink inference?

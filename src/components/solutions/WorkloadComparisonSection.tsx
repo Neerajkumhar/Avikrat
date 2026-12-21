@@ -75,7 +75,7 @@ export function WorkloadComparisonSection() {
       <div className="mt-12 grid gap-8 border-t border-border pt-10 sm:grid-cols-3 sm:gap-10">
         {DIMENSIONS.map((dim) => (
           <div key={dim.label}>
-            <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+            <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
               {dim.label}
             </p>
             <p className="mt-3 max-w-[360px] text-sm leading-[1.7] text-[#555555] text-pretty">
@@ -114,7 +114,7 @@ function Lane({
             backgroundColor: isAvikrat ? SOLUTIONS_SURFACE.accent : '#D2D2D7',
           }}
         />
-        <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">{label}</p>
+        <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">{label}</p>
       </div>
 
       <div className="mt-5 flex flex-col items-stretch gap-3 md:flex-row md:items-center md:gap-2">
@@ -128,7 +128,7 @@ function Lane({
               }`}
             >
               <span
-                className={`font-mono text-[9px] tracking-wider uppercase ${
+                className={`font-mono text-[11px] tracking-wider uppercase ${
                   isAvikrat ? 'text-[#0071E3]' : 'text-[#86868B]'
                 }`}
               >

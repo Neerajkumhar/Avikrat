@@ -24,7 +24,7 @@ export function TechCtaBrand({
         <div className="mx-auto max-w-3xl text-center">
           <div className="mb-7 flex items-center justify-center gap-3">
             <span className="h-px w-10 bg-accent/40" aria-hidden="true" />
-            <p className="font-mono text-[10px] tracking-[0.28em] text-accent uppercase">{eyebrowTitle}</p>
+            <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase">{eyebrowTitle}</p>
             <span className="h-px w-10 bg-accent/40" aria-hidden="true" />
           </div>
 
@@ -45,7 +45,7 @@ export function TechCtaBrand({
 
           <div className="mx-auto mt-16 flex max-w-xs items-center gap-3">
             <span className="h-px flex-1 bg-border" />
-            <span className="h-[5px] w-[5px] rounded-full bg-accent" />
+            <span className="h-[2px] w-6 bg-accent" />
             <span className="h-px flex-1 bg-border" />
           </div>
         </div>

@@ -190,7 +190,7 @@ export function ResourceExplorerSection() {
                     className="group grid gap-3 border-b border-border py-6 transition-colors duration-200 hover:bg-white/[0.02] focus-visible:bg-[#F5F5F7] sm:grid-cols-12 sm:gap-6 sm:px-3"
                   >
                     <div className="sm:col-span-5">
-                      <p className="font-mono text-[9px] tracking-[0.18em] text-[#6E6E73] uppercase">
+                      <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
                         {resourceCategoryLabels[item.category]} · {resourceTypeLabels[item.type]}
                       </p>
                       <h3 className="mt-2 font-display text-lg leading-snug font-normal tracking-[-0.01em] text-[#1D1D1F] text-balance transition-colors duration-200 group-hover:text-[#0071E3]">
@@ -204,7 +204,7 @@ export function ResourceExplorerSection() {
                       </p>
                       <span
                         aria-hidden="true"
-                        className="mt-4 inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
+                        className="mt-4 inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
                       >
                         Open
                         <svg

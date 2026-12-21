@@ -93,10 +93,6 @@ function DemonstrationDiagram({ baseModel }: { baseModel: string }) {
       className="mx-auto h-auto w-full max-w-[460px]"
     >
       <defs>
-        <linearGradient id="rd-grad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
       </defs>
 
       {/* base model — the constant */}
@@ -120,7 +116,7 @@ function DemonstrationDiagram({ baseModel }: { baseModel: string }) {
         height="66"
         rx="3"
         fill="#0071E314"
-        stroke="url(#rd-grad)"
+        stroke="#0071E3"
       />
       <text x="230" y="145" textAnchor="middle" fontSize="12" letterSpacing="1.5" fill="#0071E3">
         AVIKRAT

@@ -18,13 +18,6 @@ export function QwenHero() {
       className="relative isolate overflow-hidden border-b border-border text-text-primary"
       style={{ backgroundColor: QWEN_SURFACE.base }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-70 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${QWEN_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${QWEN_SURFACE.accent}12 1px, transparent 1px)`,
-        }}
-      />
 
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 pt-16 pb-14 sm:px-8 sm:pt-24 sm:pb-16 lg:px-12 lg:pt-28 lg:pb-20">
         <div className="flex items-center gap-3">
@@ -36,14 +29,14 @@ export function QwenHero() {
               boxShadow: `0 0 12px ${QWEN_SURFACE.accent}80`,
             }}
           />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
+          <p className="font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase ">
             Model demonstration / 001
           </p>
         </div>
 
         <div className="mt-8 grid gap-12 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <div className="lg:col-span-7">
-            <h1 className="font-display font-normal leading-[1.02] tracking-[-0.02em] text-[clamp(2rem,9vw,2.6rem)] text-[#1D1D1F] sm:text-[clamp(2.6rem,7vw,3.4rem)] lg:text-[clamp(52px,4.6vw,68px)]">
+            <h1 className="font-display font-semibold leading-[1.02] tracking-[-0.028em] text-[clamp(2.5rem,9vw,2.6rem)] text-[#1D1D1F] sm:text-[clamp(2.6rem,7vw,3.4rem)] lg:text-[clamp(52px,4.6vw,68px)]">
               Qwen3-1.7B
               <br />
               <span className="text-[#6E6E73]">×</span>{' '}
@@ -57,7 +50,7 @@ export function QwenHero() {
               language model.
             </p>
 
-            <p className="mt-5 max-w-[600px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[15px]">
+            <p className="mt-5 max-w-[600px] text-sm leading-[1.75] text-[#555555] text-pretty sm:text-[17px]">
               Qwen3-1.7B provides the base language model. AVIKRAT explores an
               alternative inference architecture for processing historical
               context and retaining state across long-running interactions.
@@ -89,13 +82,13 @@ export function QwenHero() {
               className="h-[5px] w-[5px]"
               style={{ backgroundColor: QWEN_SURFACE.accent }}
             />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+            <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
               Base model · open-weight
             </p>
           </div>
           <div className="flex items-center gap-3">
             <span aria-hidden="true" className="h-px w-8 bg-white/10" />
-            <p className="font-mono text-[8px] tracking-[0.22em] text-[#6E6E73] uppercase sm:text-[9px]">
+            <p className="font-mono text-[11px] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[11px]">
               Architecture · research and validation
             </p>
           </div>
@@ -114,14 +107,6 @@ function ModelStatePipeline() {
       className="mx-auto h-auto w-full max-w-[440px]"
     >
       <defs>
-        <linearGradient id="qw-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
-        <radialGradient id="qw-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.30" />
-          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       {/* base model — the constant, neutral */}
@@ -170,8 +155,7 @@ function ModelStatePipeline() {
       <path d="M215 158 L220 166 L225 158 Z" fill="#0071E380" />
 
       {/* persistent state — the compact, glowing core */}
-      <circle cx="220" cy="196" r="34" fill="url(#qw-glow)" />
-      <rect x="120" y="178" width="200" height="36" rx="2" fill="#F5F5F7" stroke="url(#qw-core)" />
+      <rect x="120" y="178" width="200" height="36" rx="2" fill="#F5F5F7" stroke="#0071E3" />
       <text x="220" y="200" textAnchor="middle" fontSize="10" letterSpacing="1.2" fill="#0071E3">
         PERSISTENT STATE
       </text>

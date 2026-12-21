@@ -104,7 +104,7 @@ export function ResearchStatusPanelSection() {
 
                 <span
                   aria-hidden="true"
-                  className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
+                  className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.2em] text-[#6E6E73] uppercase transition-colors duration-200 group-hover:text-[#0071E3]"
                 >
                   Where this lives
                   <svg

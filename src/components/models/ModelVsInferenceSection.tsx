@@ -2,11 +2,11 @@ import { Section } from '../layout/Section'
 
 export function ModelVsInferenceSection() {
   return (
-    <Section tone="sunken" id="model-vs-inference" className="pt-20 pb-32">
+    <Section tone="sunken" id="model-vs-inference">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             01 — Model vs inference
           </p>
         </div>
@@ -17,14 +17,14 @@ export function ModelVsInferenceSection() {
 
         <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:gap-12">
           <div className="border-t border-border pt-6">
-            <p className="font-mono text-[9px] tracking-[0.2em] text-text-muted uppercase">The base model</p>
+            <p className="font-mono text-[11px] tracking-[0.2em] text-text-muted uppercase">The base model</p>
             <p className="mt-3 max-w-[420px] text-sm leading-[1.7] text-text-secondary text-pretty sm:text-[15px]">
               An existing language model provides the learned parameters and
               generates tokens.
             </p>
           </div>
           <div className="border-t border-border pt-6">
-            <p className="font-mono text-[9px] tracking-[0.2em] text-accent uppercase">The inference architecture</p>
+            <p className="font-mono text-[11px] tracking-[0.2em] text-accent uppercase">The inference architecture</p>
             <p className="mt-3 max-w-[420px] text-sm leading-[1.7] text-text-secondary text-pretty sm:text-[15px]">
               AVIKRAT researches how historical context can be processed into a
               compact persistent representation and used alongside recent context
@@ -35,7 +35,7 @@ export function ModelVsInferenceSection() {
 
         <div className="mt-14">
           <TwoPathSchematic />
-          <p className="mt-8 font-mono text-[9px] tracking-[0.18em] text-text-muted uppercase sm:text-[10px]">
+          <p className="mt-8 font-mono text-[11px] tracking-[0.18em] text-text-muted uppercase ">
             Both paths begin from the same model. The difference is the
             inference architecture.
           </p>

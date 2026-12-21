@@ -41,11 +41,11 @@ const COLUMNS = [
 
 export function ChangesSection() {
   return (
-    <Section tone="sunken" id="what-changes" className="pt-20 pb-32">
+    <Section tone="sunken" id="what-changes">
       <div className="mx-auto max-w-[1280px] px-6 sm:px-8 lg:px-12">
         <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
+          <span className="h-[2px] w-6 bg-accent" />
+          <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase ">
             03 — What changes
           </p>
         </div>
@@ -77,10 +77,10 @@ export function ChangesSection() {
             <article key={col.index} className="lg:pr-10 lg:pl-10 lg:first:pl-0 lg:last:pr-0">
               <div className="flex items-center gap-3">
                 <span
-                  className={`h-[3px] w-[3px] rounded-full ${col.tone === 'electric' ? 'bg-accent shadow-[0_0_8px_rgba(0,113,227,0.5)]' : 'bg-border'}`}
+                  className={`h-[3px] w-[3px] rounded-full ${col.tone === 'electric' ? 'bg-accent' : 'bg-border'}`}
                 />
                 <p
-                  className={`font-mono text-[9px] tracking-[0.22em] uppercase sm:text-[10px] ${col.tone === 'electric' ? 'text-accent' : 'text-text-muted'}`}
+                  className={`font-mono text-[11px] tracking-[0.22em] uppercase  ${col.tone === 'electric' ? 'text-accent' : 'text-text-muted'}`}
                 >
                   {col.index} — {col.kicker}
                 </p>
@@ -104,7 +104,7 @@ export function ChangesSection() {
           ))}
         </div>
 
-        <p className="mt-10 font-mono text-[9px] tracking-[0.18em] text-text-muted uppercase sm:text-[10px]">
+        <p className="mt-10 font-mono text-[11px] tracking-[0.18em] text-text-muted uppercase ">
           Maps to two research axes — memory efficiency and inference economics
         </p>
       </div>

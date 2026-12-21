@@ -33,13 +33,6 @@ export function PortraitPlate({
       className={`relative overflow-hidden rounded-sm border border-white/[0.1] ${aspectClass} ${className}`}
       style={{ backgroundColor: COMPANY_SURFACE.raised }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-60 [background-size:40px_40px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${COMPANY_SURFACE.accent}12 1px, transparent 1px), linear-gradient(to bottom, ${COMPANY_SURFACE.accent}12 1px, transparent 1px)`,
-        }}
-      />
 
       {photo ? (
         <img
@@ -60,7 +53,7 @@ export function PortraitPlate({
       <figcaption
         className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 border-t border-white/[0.1] bg-[#FFFFFF]/80 px-4 py-3 backdrop-blur-sm"
       >
-        <span className="font-mono text-[8.5px] tracking-[0.22em] text-[#8A93AD] uppercase sm:text-[9px]">
+        <span className="font-mono text-[8.5px] tracking-[0.22em] text-[#8A93AD] uppercase sm:text-[11px]">
           {caption}
         </span>
         <span aria-hidden="true" className="h-[5px] w-[5px] shrink-0 rotate-45" style={{ backgroundColor: COMPANY_SURFACE.accent }} />
@@ -79,17 +72,8 @@ function EmblemPlate() {
       preserveAspectRatio="xMidYMid slice"
     >
       <defs>
-        <linearGradient id="cp-core" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
-        <radialGradient id="cp-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#0071E3" stopOpacity="0.22" />
-          <stop offset="100%" stopColor="#0071E3" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
-      <circle cx="200" cy="235" r="118" fill="url(#cp-glow)" />
 
       {/* outer + inner hexagons */}
       <polygon
@@ -123,7 +107,7 @@ function EmblemPlate() {
       <circle cx="122" cy="280" r="3.5" fill="#0071E366" />
 
       {/* core */}
-      <polygon points="200,213 219,235 200,257 181,235" fill="#F5F5F7" stroke="url(#cp-core)" strokeWidth="1.5" />
+      <polygon points="200,213 219,235 200,257 181,235" fill="#F5F5F7" stroke="#0071E3" strokeWidth="1.5" />
       <circle cx="200" cy="235" r="3" fill="#0071E3" />
 
       {/* baseline scan */}

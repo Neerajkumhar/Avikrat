@@ -295,7 +295,7 @@ export function DeploymentEnquiryForm({ config }: Props) {
       ) : null}
 
       <fieldset className="space-y-5">
-        <legend className="mb-1 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+        <legend className="mb-1 font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
           Your details
         </legend>
         <div className="grid gap-5 sm:grid-cols-2">
@@ -360,7 +360,7 @@ export function DeploymentEnquiryForm({ config }: Props) {
       </fieldset>
 
       <fieldset className="mt-8 space-y-5 border-t border-white/[0.08] pt-8">
-        <legend className="mb-1 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+        <legend className="mb-1 font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
           The workload
         </legend>
         <div className="grid gap-5 sm:grid-cols-2">
@@ -457,7 +457,7 @@ export function DeploymentEnquiryForm({ config }: Props) {
       </fieldset>
 
       <fieldset className="mt-8 space-y-5 border-t border-white/[0.08] pt-8">
-        <legend className="mb-1 font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase">
+        <legend className="mb-1 font-mono text-[11px] tracking-[0.18em] text-[#6E6E73] uppercase">
           The detail
         </legend>
 
@@ -534,7 +534,7 @@ export function DeploymentEnquiryForm({ config }: Props) {
           type="submit"
           disabled={submitting}
           aria-label={submitting ? 'Submitting enquiry' : undefined}
-          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#0071E3] px-7 py-3 text-white transition-[filter,box-shadow,transform] duration-150 hover:brightness-110 hover:shadow-[0_0_40px_rgba(134,87,255,0.28)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:brightness-100 disabled:hover:shadow-none"
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#0071E3] px-7 py-3 text-white transition-[filter,box-shadow,transform] duration-150 hover:brightness-110 hover: active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:brightness-100 disabled:hover:shadow-none"
         >
           {submitting ? (
             <span

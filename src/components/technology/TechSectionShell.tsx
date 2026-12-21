@@ -40,7 +40,7 @@ export function TechSectionShell({
   tone = 'default',
   split = false,
   titleClassName = '',
-  surface = { base: '#050711', raised: '#0A0D1B', accent: '#0071E3' },
+  surface = { base: '#FFFFFF', raised: '#F5F5F7', accent: '#0071E3' },
 }: TechSectionShellProps) {
   const headerRef = useRef<HTMLDivElement>(null)
   const bodyRef = useRef<HTMLDivElement>(null)
@@ -55,38 +55,28 @@ export function TechSectionShell({
       className={`relative isolate scroll-mt-20 overflow-hidden border-t border-border text-text-primary`}
       style={{ backgroundColor: tone === 'raised' ? raised : base }}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-60 [background-size:72px_72px]"
-        style={{
-          backgroundImage: `linear-gradient(to right, ${accent}14 1px, transparent 1px), linear-gradient(to bottom, ${accent}14 1px, transparent 1px)`,
-        }}
-      />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-28">
+      <div className="relative z-10 mx-auto w-full max-w-[1280px] px-6 py-20 sm:px-8 sm:py-28 lg:px-12 lg:py-32">
         <div ref={headerRef} className={`${split ? 'lg:max-w-[540px]' : 'max-w-[880px]'} ${headerReveal}`}>
-          <div className="mb-6 flex items-center gap-3">
+          <div className="mb-7 flex items-center gap-3">
             <span
               aria-hidden="true"
-              className="h-[5px] w-[5px]"
-              style={{
-                backgroundColor: accent,
-                boxShadow: `0 0 12px ${accent}80`,
-              }}
+              className="h-[2px] w-6"
+              style={{ backgroundColor: accent }}
             />
-            <p className="font-mono text-[9px] tracking-[0.25em] text-[#6E6E73] uppercase sm:text-[10px]">
-              {index} — {label}
+            <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase">
+              {index} - {label}
             </p>
           </div>
 
           <h2
-            className={`font-display text-balance font-normal leading-[1.02] tracking-[-0.02em] text-[clamp(1.5rem,4.6vw,4rem)] text-text-primary ${titleClassName}`}
+            className={`font-display text-balance font-normal leading-[1.04] font-semibold tracking-[-0.028em] text-[clamp(2rem,4.6vw,3.5rem)] text-text-primary ${titleClassName}`}
           >
             {title}
           </h2>
 
           {lede ? (
-            <p className="mt-6 max-w-[620px] text-sm leading-[1.7] text-[#A5ADC4] text-pretty sm:text-[15px]">
+            <p className="mt-6 max-w-[640px] text-[16px] leading-[1.7] text-text-secondary text-pretty sm:text-[17px]">
               {lede}
             </p>
           ) : null}

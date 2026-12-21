@@ -14,7 +14,7 @@ export function DeploymentArchitectureDiagram() {
   return (
     <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-10">
       <div className="rounded-sm border border-white/[0.08] bg-[#F5F5F7] p-6 sm:p-8">
-        <p className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
+        <p className="font-mono text-[11px] tracking-[0.22em] text-[#6E6E73] uppercase">
           AVIKRAT path
         </p>
 
@@ -26,14 +26,14 @@ export function DeploymentArchitectureDiagram() {
           <Connector label="routed through" />
 
           <HighlightNode>
-            <p className="font-mono text-[9px] tracking-[0.2em] text-[#0071E3] uppercase">
+            <p className="font-mono text-[11px] tracking-[0.2em] text-[#0071E3] uppercase">
               AVIKRAT Inference Architecture
             </p>
             <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
               <Chip title="Persistent state" sub="Carried across steps" accent />
               <Chip title="Recent context" sub="Bounded local window" dashed />
             </div>
-            <p className="mt-3 font-mono text-[8px] tracking-[0.16em] text-[#6E6E73] uppercase">
+            <p className="mt-3 font-mono text-[10px] tracking-[0.16em] text-[#6E6E73] uppercase">
               Context processed once · state carried forward
             </p>
           </HighlightNode>
@@ -55,7 +55,7 @@ export function DeploymentArchitectureDiagram() {
       </div>
 
       <aside className="rounded-sm border border-dashed border-white/[0.12] bg-white/[0.015] p-6">
-        <p className="font-mono text-[9px] tracking-[0.22em] text-[#6E6E73] uppercase">
+        <p className="font-mono text-[11px] tracking-[0.22em] text-[#6E6E73] uppercase">
           Conventional path · baseline
         </p>
 
@@ -82,7 +82,7 @@ export function DeploymentArchitectureDiagram() {
 function FlowNode({ code, label, sub }: { code: string; label: string; sub: string }) {
   return (
     <div className="w-full rounded-sm border border-[#0071E359] bg-[#0071E30F] px-4 py-3.5 text-center">
-      <p className="font-mono text-[8px] tracking-[0.18em] text-[#6E6E73] uppercase">{code}</p>
+      <p className="font-mono text-[10px] tracking-[0.18em] text-[#6E6E73] uppercase">{code}</p>
       <p className="mt-1 font-mono text-[10px] tracking-[0.12em] text-[#0071E3] uppercase sm:text-[11px]">
         {label}
       </p>
@@ -124,7 +124,7 @@ function Chip({
       }`}
     >
       <p
-        className={`font-mono text-[9px] tracking-[0.12em] uppercase ${
+        className={`font-mono text-[11px] tracking-[0.12em] uppercase ${
           accent ? 'text-[#1D1D1F]' : 'text-[#0071E3]'
         }`}
       >
@@ -148,7 +148,7 @@ function Connector({ label }: { label?: string }) {
         <path d="M0 0 L5 6 L10 0 Z" />
       </svg>
       {label ? (
-        <span className="mt-1.5 font-mono text-[8px] tracking-[0.18em] text-[#6E6E73] uppercase">
+        <span className="mt-1.5 font-mono text-[10px] tracking-[0.18em] text-[#6E6E73] uppercase">
           {label}
         </span>
       ) : null}

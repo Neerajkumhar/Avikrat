@@ -59,7 +59,7 @@ export function CentralQuestionSection() {
           </div>
         </div>
 
-        <p className="mt-8 max-w-[720px] font-mono text-[9px] leading-[1.9] tracking-[0.16em] text-[#6E6E73] uppercase sm:text-[10px]">
+        <p className="mt-8 max-w-[720px] font-mono text-[11px] leading-[1.9] tracking-[0.16em] text-[#6E6E73] uppercase ">
           Both paths produce the next token. The difference is what the inference
           path carries between steps — and what it re-processes.
         </p>
@@ -77,10 +77,6 @@ function QuestionComparison() {
       className="h-auto w-full"
     >
       <defs>
-        <linearGradient id="rq-grad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#0071E3" />
-          <stop offset="100%" stopColor="#0071E3" />
-        </linearGradient>
       </defs>
 
       {/* lane A — conventional */}
@@ -138,7 +134,7 @@ function Node({
   core?: boolean
 }) {
   const fill = core ? '#0071E31F' : muted ? '#F5F5F7' : '#F5F5F7'
-  const stroke = core ? 'url(#rq-grad)' : muted ? '#D2D2D7' : '#0071E359'
+  const stroke = core ? '#0071E3' : muted ? '#D2D2D7' : '#0071E359'
   const textFill = core ? '#1D1D1F' : muted ? '#6E6E73' : '#B6C2FF'
   return (
     <>
@@ -197,12 +193,12 @@ function ComparisonRail({
           aria-hidden="true"
           className={`h-[3px] w-[3px] ${
             electric
-              ? 'bg-[#0071E3] shadow-[0_0_8px_rgba(57,143,255,0.9)]'
+              ? 'bg-[#0071E3]'
               : 'bg-[#D2D2D7]'
           }`}
         />
         <p
-          className={`font-mono text-[9px] tracking-[0.22em] uppercase sm:text-[10px] ${
+          className={`font-mono text-[11px] tracking-[0.22em] uppercase  ${
             electric ? 'text-[#0071E3]' : 'text-[#67728C]'
           }`}
         >
@@ -219,7 +215,7 @@ function ComparisonRail({
                 aria-hidden="true"
                 className={`absolute top-[3px] -left-5 h-[9px] w-[9px] rounded-[1px] border ${
                   isCore
-                    ? 'border-transparent bg-[#0071E3] shadow-[0_0_14px_rgba(57,143,255,0.75)]'
+                    ? 'border-transparent bg-[#0071E3]'
                     : electric
                       ? 'border-[#0071E3]/60 bg-[#F5F5F7]'
                       : 'border-[#D2D2D7] bg-[#F5F5F7]'
@@ -237,7 +233,7 @@ function ComparisonRail({
                 >
                   {step}
                 </p>
-                <p className="mt-1 font-mono text-[9px] tracking-[0.14em] text-[#6E6E73] uppercase">
+                <p className="mt-1 font-mono text-[11px] tracking-[0.14em] text-[#6E6E73] uppercase">
                   Step {String(i + 1).padStart(2, '0')}
                 </p>
               </div>
