@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom'
-import { Hero3D } from './Hero3D'
 
 export function HeroSection() {
   return (
     <section className="w-full bg-white">
-      <div className="mx-auto w-full max-w-[1280px] px-6 pt-20 pb-16 sm:px-8 sm:pt-28 lg:px-12 lg:pt-36 lg:pb-24">
+      <div className="mx-auto w-full max-w-[1280px] px-6 pt-24 pb-20 sm:px-8 sm:pt-32 lg:px-12 lg:pt-44 lg:pb-28">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <p className="eyebrow">AI inference infrastructure</p>
@@ -38,20 +37,14 @@ export function HeroSection() {
           </div>
         </div>
 
-        <figure className="mt-16 lg:mt-20">
-          <div className="rounded-[28px] border border-border bg-[#F5F5F7] p-4 sm:p-8 lg:p-12">
-            <Hero3D />
-          </div>
-          <figcaption className="mt-4 flex flex-wrap items-baseline justify-between gap-2 text-[12px] text-text-muted">
-            <span>
-              Fig. 01 - Conventional inference vs. persistent state (interactive).
-            </span>
-            <span className="font-mono tracking-[0.14em] uppercase">
-              Conceptual comparison · Proof of concept · Validation in
-              progress
-            </span>
-          </figcaption>
-        </figure>
+        <div className="mt-20 flex flex-wrap items-baseline justify-between gap-3 border-t border-border pt-6 lg:mt-28">
+          <p className="font-mono text-[11px] tracking-[0.14em] text-text-muted uppercase">
+            Persistent-state architecture
+          </p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-text-muted uppercase">
+            Proof of concept · Validation in progress
+          </p>
+        </div>
       </div>
     </section>
   )
