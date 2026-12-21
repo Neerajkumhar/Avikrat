@@ -1,15 +1,7 @@
-import { useState } from 'react'
 import {
-  Check,
-  Copy,
-  Download,
-  ExternalLink,
-  HardDrive,
   Languages,
   Mic,
   Monitor,
-  ShieldCheck,
-  Terminal,
 } from 'lucide-react'
 import { useSeo } from '../hooks/useSeo'
 import { brand } from '../data/brand'
@@ -26,24 +18,12 @@ const HIGHLIGHT_ICONS: Record<ProductHighlight['icon'], typeof Mic> = {
 
 export default function Products() {
   const product = whisperTypeProduct
-  const [copiedSha, setCopiedSha] = useState(false)
-  const [shaPlatform, setShaPlatform] = useState<'windows' | 'linux'>('windows')
-  const activeSha = shaPlatform === 'windows' ? product.pakSha256 : product.linuxPakSha256
 
   useSeo({
     title: `Products — ${product.name}`,
-    description: `${product.name}: ${product.tagline} Created by ${product.creator}, powered by ${brand.name}. Download Windows or Linux installers with 6 offline Whisper & Hinglish models.`,
+    description: `${product.name}: ${product.tagline} Created by ${product.creator}, powered by ${brand.name}. A proof of the AVIKRAT inference architecture, not yet released for public use.`,
     path: '/products',
   })
-
-  function handleCopySha() {
-    if (navigator.clipboard?.writeText) {
-      navigator.clipboard.writeText(activeSha).then(() => {
-        setCopiedSha(true)
-        setTimeout(() => setCopiedSha(false), 1800)
-      })
-    }
-  }
 
   return (
     <div className="flex w-full flex-col bg-surface text-text-primary">
@@ -102,39 +82,26 @@ export default function Products() {
                 Created by {product.creator} · Powered by {product.poweredBy}
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3.5">
+              <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
-                  href={product.installerUrl}
-                  download={product.installerFileName}
+                  href="/contact"
                   className="btn-solid inline-flex min-h-12 items-center justify-center gap-2.5 px-6 text-sm font-medium shadow-[0_6px_22px_rgba(0,0,0,0.16)] active:scale-[0.98]"
                 >
-                  <Download className="h-4 w-4" aria-hidden="true" />
-                  <span>Download for Windows ({product.installerSize})</span>
+                  <span>Request beta access</span>
                 </a>
 
                 <a
-                  href={product.linuxInstallerUrl}
-                  download={product.linuxInstallerFileName}
-                  className="btn-accent inline-flex min-h-12 items-center justify-center gap-2.5 px-6 text-sm font-medium shadow-[0_6px_22px_rgba(0,113,227,0.22)] active:scale-[0.98]"
-                >
-                  <Terminal className="h-4 w-4" aria-hidden="true" />
-                  <span>Download for Linux ({product.linuxInstallerSize})</span>
-                </a>
-
-                <a
-                  href={product.repoUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/research"
                   className="btn-glass inline-flex min-h-12 items-center justify-center gap-2 px-5 text-sm font-medium active:scale-[0.98]"
                 >
-                  <span>View on HuggingFace</span>
-                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                  <span>Read the research</span>
                 </a>
               </div>
 
               <p className="mt-3 text-xs text-text-muted">
-                Windows: <span className="font-mono text-text-secondary">{product.installerFileName}</span> ({product.installerSize}) · Linux:{' '}
-                <span className="font-mono text-text-secondary">chmod +x {product.linuxInstallerFileName} &amp;&amp; ./{product.linuxInstallerFileName}</span>
+                WhisperType is not yet released for public use. It is a proof of
+                the AVIKRAT inference architecture. To request private beta
+                access, contact engineering.
               </p>
             </div>
 
@@ -151,15 +118,15 @@ export default function Products() {
                   />
                   <div>
                     <p className="font-mono text-[10px] tracking-[0.2em] text-accent uppercase">
-                      Release Specification
+                      Status
                     </p>
                     <h2 className="mt-1 font-display text-xl font-medium text-text-primary">
                       {product.name} Desktop Kit
                     </h2>
                   </div>
                 </div>
-                <span className="rounded-full border border-border bg-surface-raised px-3 py-1 font-mono text-[10px] text-text-primary uppercase">
-                  Ready
+                <span className="rounded-full border border-border bg-surface-raised px-3 py-1 font-mono text-[10px] text-text-secondary uppercase">
+                  Coming soon
                 </span>
               </div>
 
@@ -170,33 +137,6 @@ export default function Products() {
                     Platform
                   </dt>
                   <dd className="font-medium text-text-primary">{product.platform}</dd>
-                </div>
-                <div className="flex items-center justify-between py-3">
-                  <dt className="flex items-center gap-2 text-text-secondary">
-                    <Download className="h-4 w-4 text-accent" aria-hidden="true" />
-                    Windows Installer
-                  </dt>
-                  <dd className="font-mono text-xs font-medium text-text-primary">
-                    {product.installerFileName} ({product.installerSize})
-                  </dd>
-                </div>
-                <div className="flex items-center justify-between py-3">
-                  <dt className="flex items-center gap-2 text-text-secondary">
-                    <Terminal className="h-4 w-4 text-accent" aria-hidden="true" />
-                    Linux Installer
-                  </dt>
-                  <dd className="font-mono text-xs font-medium text-text-primary">
-                    {product.linuxInstallerFileName} ({product.linuxInstallerSize})
-                  </dd>
-                </div>
-                <div className="flex items-center justify-between py-3">
-                  <dt className="flex items-center gap-2 text-text-secondary">
-                    <HardDrive className="h-4 w-4 text-accent" aria-hidden="true" />
-                    Offline AI Pack
-                  </dt>
-                  <dd className="font-medium text-text-primary">
-                    {product.fullPackSize} Win / {product.linuxFullPackSize} Linux (6 Models)
-                  </dd>
                 </div>
                 <div className="flex items-center justify-between py-3">
                   <dt className="flex items-center gap-2 text-text-secondary">
@@ -214,58 +154,6 @@ export default function Products() {
                   </dd>
                 </div>
               </dl>
-
-              <div className="mt-5 rounded-xl border border-border bg-surface-raised p-3.5">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex items-center gap-1.5">
-                    <span className="font-mono text-[10px] tracking-[0.16em] text-text-muted uppercase">
-                      Pack SHA-256
-                    </span>
-                    <button
-                      type="button"
-                      onClick={() => setShaPlatform('windows')}
-                      className={`rounded px-1.5 py-0.5 font-mono text-[10px] transition-colors ${
-                        shaPlatform === 'windows'
-                          ? 'bg-accent text-white'
-                          : 'border border-border bg-white text-text-secondary hover:text-text-primary'
-                      }`}
-                    >
-                      Win
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setShaPlatform('linux')}
-                      className={`rounded px-1.5 py-0.5 font-mono text-[10px] transition-colors ${
-                        shaPlatform === 'linux'
-                          ? 'bg-accent text-white'
-                          : 'border border-border bg-white text-text-secondary hover:text-text-primary'
-                      }`}
-                    >
-                      Linux
-                    </button>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={handleCopySha}
-                    className="inline-flex items-center gap-1 rounded-md border border-border bg-white px-2 py-0.5 font-mono text-[10px] text-text-secondary transition-colors hover:text-text-primary"
-                  >
-                    {copiedSha ? (
-                      <>
-                        <Check className="h-3 w-3 text-accent" aria-hidden="true" />
-                        Copied
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="h-3 w-3" aria-hidden="true" />
-                        Copy
-                      </>
-                    )}
-                  </button>
-                </div>
-                <p className="mt-1.5 break-all font-mono text-[11px] leading-relaxed text-text-secondary">
-                  {activeSha}
-                </p>
-              </div>
             </div>
           </div>
         </div>
@@ -320,24 +208,12 @@ export default function Products() {
               Switch between speed, high-accuracy multilingual transcription, or Roman-script Hinglish anytime without extra downloads.
             </p>
           </div>
-          <div className="flex flex-wrap items-center gap-3">
-            <a
-              href={product.installerUrl}
-              download={product.installerFileName}
-              className="btn-solid inline-flex min-h-11 items-center gap-2 px-5 text-sm font-medium"
-            >
-              <Download className="h-4 w-4" aria-hidden="true" />
-              <span>Windows Kit</span>
-            </a>
-            <a
-              href={product.linuxInstallerUrl}
-              download={product.linuxInstallerFileName}
-              className="btn-accent inline-flex min-h-11 items-center gap-2 px-5 text-sm font-medium"
-            >
-              <Terminal className="h-4 w-4" aria-hidden="true" />
-              <span>Linux Kit</span>
-            </a>
-          </div>
+          <a
+            href="/contact"
+            className="btn-accent inline-flex min-h-11 items-center gap-2 px-5 text-sm font-medium"
+          >
+            <span>Request beta access</span>
+          </a>
         </div>
 
         <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -368,41 +244,12 @@ export default function Products() {
         </div>
       </Section>
 
-      {/* Install Steps */}
-      <Section tone="glass" id="how-to-install">
-        <div className="mb-6 flex items-center gap-3">
-          <span className="h-[5px] w-[5px] rounded-full bg-accent shadow-[0_0_12px_rgba(0,113,227,0.5)]" />
-          <p className="font-mono text-[9px] tracking-[0.25em] text-accent uppercase sm:text-[10px]">
-            03 — Installation
-          </p>
-        </div>
-        <h2 className="font-display text-balance font-normal leading-[1.08] tracking-[-0.02em] text-text-primary text-[clamp(1.5rem,4.5vw,2.6rem)]">
-          Ready in three steps.
-        </h2>
-
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          {product.installSteps.map((step) => (
-            <div key={step.step} className="rounded-2xl border border-border bg-white p-6">
-              <p className="font-mono text-xs tracking-[0.2em] text-accent uppercase">
-                Step {step.step}
-              </p>
-              <h3 className="mt-3 font-display text-lg font-medium text-text-primary">
-                {step.title}
-              </h3>
-              <p className="mt-2 text-sm leading-6 text-text-secondary">
-                {step.description}
-              </p>
-            </div>
-          ))}
-        </div>
-      </Section>
-
       <TechCtaBrand
         eyebrowTitle="Get started"
-        title="Dictate locally on Windows & Linux."
-        lede={`Download ${product.name} v${product.version} for Windows (${product.installerSize}) or Linux (${product.linuxInstallerSize}) — crafted by ${product.creator} and powered by ${brand.name}.`}
+        title="Request private beta access."
+        lede={`WhisperType is a proof of the AVIKRAT inference architecture, not yet released for public use. Contact ${product.creator} to request beta access.`}
         primary={{ to: '/contact', label: 'Contact Engineering' }}
-        secondary={{ to: '/models', label: 'Explore Models' }}
+        secondary={{ to: '/research', label: 'Read the Research' }}
         titleClassName="text-[clamp(1.25rem,5.4vw,1.5rem)] sm:text-4xl lg:text-[clamp(42px,4vw,52px)]"
       />
     </div>

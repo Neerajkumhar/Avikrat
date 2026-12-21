@@ -46,11 +46,11 @@ export function BenchmarksHero() {
         <div className="mt-8 grid gap-10 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <div className="lg:col-span-8">
             <h1 className="font-display font-normal leading-[1.04] tracking-[-0.02em] text-[clamp(1.6rem,6vw,2.75rem)] text-[#F7F8FF] sm:text-[clamp(2.5rem,6.2vw,3.5rem)] lg:text-[clamp(48px,5.4vw,72px)]">
-              Proof lives
+              The numbers
               <br />
-              in the{' '}
+              will speak for{' '}
               <span className="bg-gradient-to-r from-[#398BFF] to-[#8657FF] bg-clip-text text-transparent">
-                numbers.
+                themselves.
               </span>
             </h1>
 

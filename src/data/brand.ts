@@ -8,7 +8,7 @@ import type { DataStatus } from '../types'
 export const brand = {
   name: 'AVIKRAT',
   tagline: 'प्रज्ञाया नवीनं रूपम्',
-  positioning: 'AI inference, fundamentally more efficient.',
+  positioning: 'Toward fundamentally more efficient AI inference.',
   supportingStatement:
     'AVIKRAT is building inference infrastructure that changes how AI systems carry context — reducing the memory and compute burden of long-running workloads.',
   keyMessage: "Long context shouldn't require growing infrastructure.",
@@ -22,7 +22,7 @@ export const brand = {
     // measured. Promote them only when real numbers exist.
     {
       id: 'efficient-inference',
-      text: 'AI inference, fundamentally more efficient.',
+      text: 'Toward fundamentally more efficient AI inference.',
       status: 'pending' as DataStatus,
     },
     {

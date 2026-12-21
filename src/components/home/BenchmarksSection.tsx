@@ -76,7 +76,7 @@ export function BenchmarksSection() {
           </p>
         </div>
         <h2 className="font-display text-balance font-normal leading-[1.08] tracking-[-0.02em] text-text-primary text-[clamp(1.75rem,6vw,2.125rem)] sm:text-[clamp(2.125rem,4vw,2.375rem)] lg:text-[clamp(2.25rem,3.3vw,2.625rem)]">
-          Proof lives in the numbers.
+          The numbers will speak for themselves.
         </h2>
         <p className="mt-5 max-w-[560px] text-sm leading-[1.65] text-text-secondary sm:text-[15px]">
           We evaluate AVIKRAT against conventional inference on the same model,

@@ -3,7 +3,7 @@ import { TechCtaBrand } from './TechCtaBrand'
 export function TechCtaSection() {
   return (
     <TechCtaBrand
-      eyebrowTitle="07 — Next steps"
+      eyebrowTitle="06 — Next steps"
       title={
         <>
           Rethink how AI<br />carries context.

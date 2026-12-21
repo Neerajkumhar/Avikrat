@@ -15,13 +15,12 @@ export function HeroSection() {
         </div>
 
         <h1 className="font-display font-normal leading-[1.02] tracking-tight text-text-primary text-balance text-[clamp(2.5rem,6vw,4.5rem)] sm:text-[clamp(3rem,5vw,5rem)] lg:text-[clamp(3.5rem,4vw,5.5rem)]">
-          AI inference,<br />
-          <span className="text-text-primary">fundamentally</span> <br />
-          <span className="text-accent">more efficient</span>.
+          Toward fundamentally more efficient<br />
+          <span className="text-text-primary">AI inference</span>.
         </h1>
 
         <p className="mt-8 max-w-[560px] text-[17px] leading-relaxed text-text-secondary text-center sm:text-base lg:text-lg">
-          AVIKRAT is building inference infrastructure that changes how AI
+          AVIKRAT is researching inference infrastructure that changes how AI
           systems carry context — reducing the memory and compute burden of
           long-running workloads.
         </p>
@@ -32,7 +31,7 @@ export function HeroSection() {
             <span className="ml-2 transition-transform duration-200 group-hover:translate-x-1">→</span>
           </button>
           <button className="btn-glass px-8 py-3.5 text-sm font-medium">
-            Try AVIKRAT
+            Explore the research
           </button>
         </div>
       </div>

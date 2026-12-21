@@ -68,8 +68,8 @@ export const navItems: NavItem[] = [
  * than implying a working inference endpoint.
  */
 export const primaryCta = {
-  label: 'Try AVIKRAT',
-  to: '/models/qwen3-1.7b',
+  label: 'Explore the research',
+  to: '/research',
   status: 'pending' as const,
 }
 
@@ -102,7 +102,6 @@ export const footerGroups: FooterGroup[] = [
     links: [
       { label: 'Products', to: '/products' },
       { label: 'Solutions', to: '/solutions' },
-      { label: 'Deploy with AVIKRAT', to: '/contact' },
     ],
   },
   {

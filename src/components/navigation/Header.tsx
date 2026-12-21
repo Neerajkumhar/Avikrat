@@ -48,7 +48,7 @@ export function Header() {
           <Link
             to="/"
             aria-label="AVIKRAT home"
-            className="flex shrink-0 items-center justify-self-start transition-opacity duration-150 hover:opacity-90"
+            className="flex shrink-0 items-center justify-self-start min-w-[180px] transition-opacity duration-150 hover:opacity-90"
           >
             <Logo imgClassName="h-6 sm:h-7 md:h-8" />
           </Link>
@@ -124,19 +124,6 @@ export function Header() {
                 className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-text-primary/80 transition-colors hover:bg-black/5 hover:text-text-primary"
               >
                 <Search className="h-[18px] w-[18px]" strokeWidth={1.8} aria-hidden="true" />
-              </button>
-
-              {/* Side nav button — opens the side drawer menu on all screen sizes */}
-              <button
-                type="button"
-                onClick={() => setMenuOpen(true)}
-                aria-label="Open side navigation menu"
-                aria-haspopup="dialog"
-                aria-expanded={menuOpen}
-                aria-controls="mobile-navigation"
-                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-text-primary/80 transition-colors hover:bg-black/5 hover:text-text-primary"
-              >
-                <Menu size={20} aria-hidden="true" />
               </button>
 
               {/* Try AVIKRAT Button with Wave Graphic */}

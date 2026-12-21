@@ -33,7 +33,7 @@ export const benchmarks: Benchmark[] = [
     unit: 'tokens/sec',
     baseline: null,
     avikrat: null,
-    status: 'pending',
+    status: 'planned',
     category: 'throughput',
   },
   {
@@ -43,7 +43,7 @@ export const benchmarks: Benchmark[] = [
     unit: 'ms',
     baseline: null,
     avikrat: null,
-    status: 'pending',
+    status: 'planned',
     category: 'latency',
   },
   {
@@ -65,7 +65,7 @@ export const benchmarks: Benchmark[] = [
     unit: null,
     baseline: null,
     avikrat: null,
-    status: 'pending',
+    status: 'planned',
     category: 'quality',
   },
 ]

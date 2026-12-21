@@ -46,8 +46,8 @@ const SEARCH_DATA: SearchEntry[] = [
     icon: Cpu,
   },
   {
-    title: 'Benchmarks Suite',
-    description: 'Empirical throughput, TTFT, and context scaling performance',
+    title: 'Benchmarks Framework',
+    description: 'Evaluation dimensions and methodology — results pending validation.',
     category: 'Benchmarks',
     to: '/benchmarks',
     icon: BarChart2,
@@ -60,8 +60,8 @@ const SEARCH_DATA: SearchEntry[] = [
     icon: BookOpen,
   },
   {
-    title: 'Enterprise Solutions',
-    description: 'Dedicated high-concurrency inference infrastructure and private cloud',
+    title: 'Solutions & Applications',
+    description: 'Workload areas where efficient inference may matter — areas of investigation, not shipped products.',
     category: 'Solutions',
     to: '/solutions',
     icon: Layers,

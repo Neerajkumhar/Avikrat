@@ -50,7 +50,9 @@ export function useSeo({
   ogType = 'website',
 }: SeoInput): void {
   useEffect(() => {
-    const fullTitle = `${title} — ${brand.name}`
+    const fullTitle = title.includes(brand.name)
+      ? title
+      : `${title} — ${brand.name}`
     const url = `${SITE_URL}${path}`
 
     document.title = fullTitle

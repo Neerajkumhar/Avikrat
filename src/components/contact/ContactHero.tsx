@@ -26,9 +26,9 @@ export function ContactHero() {
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
-              <Button to="/contact" variant="primary" size="lg">
+              <Button to="/technology" variant="primary" size="lg">
                 <span className="font-display text-xs tracking-[0.22em] uppercase">
-                  Start a Conversation
+                  Explore the Architecture
                 </span>
               </Button>
               <Button to="/research" variant="glass" size="lg">

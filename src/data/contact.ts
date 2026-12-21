@@ -77,6 +77,10 @@ export const contact: {
   email: string | null
   profiles: { label: string; href: string }[]
 } = {
-  email: null,
-  profiles: [],
+  email: 'contact@avikrat.com',
+  profiles: [
+    { label: 'View AVIKRAT\'s LinkedIn profile', href: 'https://www.linkedin.com/company/avikrat-ai' },
+    { label: 'View AVIKRAT\'s GitHub profile', href: 'https://github.com/avikrat-ai' },
+    { label: 'View AVIKRAT\'s Hugging Face profile', href: 'https://huggingface.co/AVIKRAT' },
+  ],
 }

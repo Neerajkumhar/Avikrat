@@ -43,8 +43,7 @@ export function ContactMainSection() {
               </p>
 
               <p className="mt-3 max-w-[420px] text-sm leading-[1.7] text-text-secondary text-pretty">
-                A direct email address is not published yet — the form is the
-                primary contact channel.
+                Reach us directly at <a href="mailto:contact@avikrat.com" className="text-accent underline underline-offset-4 hover:text-accent-hover">contact@avikrat.com</a>, or use the form below.
               </p>
 
               <div className="mt-6 flex items-center gap-3">
